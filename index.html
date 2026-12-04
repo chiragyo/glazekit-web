@@ -2,65 +2,433 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GlazeKit — Glass widgets for Android</title>
-  <meta name="description" content="GlazeKit is a studio of premium glass home-screen widgets for Android. One purchase, no ads, no account.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GlazeKit — Glass Home Screen Widgets for Android</title>
+  <meta name="description" content="GlazeKit is a studio of 100+ premium glass home screen widgets for Android: clocks, calendars, photos, battery, notes and tools, each one yours to design. One-time purchase. No ads, no account.">
+  <link rel="canonical" href="https://chiragyo.github.io/glazekit-web/">
+  <meta name="theme-color" content="#070807">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GlazeKit">
+  <meta property="og:title" content="GlazeKit — Glass Home Screen Widgets for Android">
+  <meta property="og:description" content="100+ premium glass widgets you design yourself. One-time purchase. No ads, no account.">
+  <meta property="og:url" content="https://chiragyo.github.io/glazekit-web/">
+  <!-- PLACEHOLDER: replace with a 1200×630 share image (assets/og-image.png) when one is designed. -->
+  <meta property="og:image" content="https://chiragyo.github.io/glazekit-web/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+
   <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="preload" href="assets/fonts/outfit-300.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/site.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GlazeKit",
+    "alternateName": "GlazeKit: Glass Home Widgets",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Android 8.0 or later",
+    "description": "A one-time-purchase studio of premium glass home screen widgets for Android. Clocks, calendars, photos, battery, notes and tools, each one customisable.",
+    "url": "https://chiragyo.github.io/glazekit-web/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.glazekit.app",
+    "image": "https://chiragyo.github.io/glazekit-web/assets/icon-512.png",
+    "inLanguage": ["en", "es", "pt-BR", "de", "fr", "hi"],
+    "author": { "@type": "Person", "name": "Chirag Prajapati" }
+  }
+  </script>
 </head>
 <body>
-  <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">GlazeKit</a>
+  <a class="sr-only" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="" width="30" height="30">GlazeKit</a>
       <nav class="site-nav" aria-label="Site">
-        <a href="privacy/">Privacy</a>
-        <a href="terms/">Terms</a>
+        <a class="nav-link" href="#widgets">Widgets</a>
+        <a class="nav-link" href="#studio">Studio</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app">Get the app</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero">
-        <img src="assets/icon.png" alt="GlazeKit app icon" width="96" height="96">
-        <h1>GlazeKit</h1>
-        <p>A studio of premium glass widgets for your Android home screen. Design each widget your way. One purchase, no ads, no account.</p>
-        <a class="cta" href="https://play.google.com/store/apps/details?id=com.glazekit.app">Get it on Google Play</a>
-      </section>
+  <main id="main">
 
-      <section class="cards" aria-label="Highlights">
-        <div class="card">
-          <h2>Designed, not templated</h2>
-          <p>Clocks, calendars, photos, notes, habits, battery and shortcuts, each with hand-made layouts.</p>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Glass widgets for Android</p>
+          <h1>Your home screen,<br><b class="grad">beautifully glazed.</b></h1>
+          <p class="lead">100+ premium glass widgets for clocks, calendars, photos, battery, notes and tools. Every one is yours to design, and each widget you place can look different.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+              Get it on Google Play
+            </a>
+            <a class="btn btn-ghost" href="#studio">Try the Studio</a>
+          </div>
+          <p class="hero-note">One-time purchase. Everything included.</p>
+          <ul class="pills" aria-label="Highlights">
+            <li>No ads</li>
+            <li>No account</li>
+            <li>No subscription</li>
+            <li>Works offline</li>
+          </ul>
         </div>
-        <div class="card">
-          <h2>Your content stays on your phone</h2>
-          <p>No account and no sign-in. Your designs, notes and photos are stored only on your device.</p>
-        </div>
-        <div class="card">
-          <h2>Works offline</h2>
-          <p>Every widget works without internet. Anonymous crash and usage reports are optional.</p>
-        </div>
-      </section>
 
-      <section class="cards" aria-label="Legal">
-        <a class="card" href="privacy/">
-          <h2>Privacy Policy</h2>
-          <p>What the app stores, what it sends, and the choices you have.</p>
-          <span class="go">Read the policy →</span>
-        </a>
-        <a class="card" href="terms/">
-          <h2>Terms &amp; Conditions</h2>
-          <p>The rules for using GlazeKit and this website.</p>
-          <span class="go">Read the terms →</span>
-        </a>
-      </section>
-    </main>
+        <div class="stage" aria-hidden="true">
+          <div class="phone" id="phone">
+            <div class="screen">
+              <div class="status"><span data-clock="short">9:41</span><span>● ● ▮</span></div>
 
-    <footer class="site-footer">
-      <div class="row">
-        <span>© 2026 Chirag Prajapati. All rights reserved.</span>
-        <span>Support: <a href="mailto:team.mrityonjayagames@gmail.com">team.mrityonjayagames@gmail.com</a></span>
+              <div class="gw w-clock">
+                <div class="t" data-clock="time">09:41</div>
+                <div class="d"><span data-clock="date">Thursday, 3 December</span><span>Alarm <b>6:30</b></span></div>
+              </div>
+
+              <div class="w-row">
+                <div class="gw w-batt" style="--tint: rgba(20, 44, 78, .55); --acc: #7fd6ff;">
+                  <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="9"/><circle cx="50" cy="50" r="42" fill="none" stroke="#7fd6ff" stroke-width="9" stroke-linecap="round" stroke-dasharray="216 264"/></svg>
+                  <div class="v">82%<small>~9 h left</small></div>
+                </div>
+                <div class="gw w-cal" style="--tint: rgba(52, 30, 74, .55); --acc: #d4b2ff;">
+                  <div class="m" data-cal="month">December</div>
+                  <div class="g" data-cal="grid"></div>
+                </div>
+              </div>
+
+              <div class="gw w-habit">
+                <div class="n">Read 20 pages<small>12-day streak, keep going</small></div>
+                <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i></div>
+              </div>
+
+              <div class="gw w-note" style="--tint: rgba(70, 46, 16, .5);">Small steps, every single day.<small>Note</small></div>
+
+              <div class="dock"><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="below">
+      <div class="wrap">
+        <div class="stats reveal">
+          <div class="stat"><b>100+</b><span>designed widgets</span></div>
+          <div class="stat"><b>7</b><span>categories</span></div>
+          <div class="stat"><b>2–4</b><span>layouts per widget</span></div>
+          <div class="stat"><b>6</b><span>languages</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORIES ============ -->
+    <section class="section below" id="widgets">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="eyebrow">The collection</p>
+          <h2 class="h2">Designed, <b>not templated.</b></h2>
+          <p class="lead">Each widget has its own hand-made layouts and a signature detail, from typographic clocks to a live day-and-night map. Every style works with every widget.</p>
+        </div>
+
+        <div class="cats">
+          <article class="cat feature reveal">
+            <span class="num" aria-hidden="true">01</span>
+            <h3>Clock <b>&amp; Date</b></h3>
+            <p>Digital, hero, analog, word and orbit clocks, alarms, timers and bedtime.</p>
+            <ul class="chips"><li>Hero Clock</li><li>Word Clock</li><li>Display Clock</li><li>Next Alarm</li><li>Bedtime</li></ul>
+          </article>
+          <article class="cat reveal">
+            <span class="num" aria-hidden="true">02</span>
+            <h3>World <b>&amp; Sky</b></h3>
+            <p>World time, meeting planner, sun and moon, golden hour and prayer times, calculated on your phone.</p>
+            <ul class="chips"><li>Day &amp; Night Map</li><li>Sun &amp; Moon</li><li>Golden Hour</li><li>World Clock</li></ul>
+          </article>
+          <article class="cat reveal">
+            <span class="num" aria-hidden="true">03</span>
+            <h3>Battery <b>&amp; Device</b></h3>
+            <p>Battery rings, history, forecast and health, charge alerts, storage and a device dashboard.</p>
+            <ul class="chips"><li>Battery History</li><li>Charge Target</li><li>Battery Health</li><li>Status Strip</li></ul>
+          </article>
+          <article class="cat reveal">
+            <span class="num" aria-hidden="true">04</span>
+            <h3>Calendar <b>&amp; Productivity</b></h3>
+            <p>Agenda, week and month views, countdowns, habits, focus sessions, water and mood.</p>
+            <ul class="chips"><li>Month Calendar</li><li>Habit Heatmap</li><li>Event Countdown</li><li>Water</li></ul>
+          </article>
+          <article class="cat reveal">
+            <span class="num" aria-hidden="true">05</span>
+            <h3>Photo <b>&amp; Memories</b></h3>
+            <p>Frames, collages, photo calendar, film strip, shape art and memories.</p>
+            <ul class="chips"><li>Photo Calendar</li><li>Film Strip</li><li>Shape Frames</li><li>Memories</li></ul>
+          </article>
+          <article class="cat reveal">
+            <span class="num" aria-hidden="true">06</span>
+            <h3>Text <b>&amp; Notes</b></h3>
+            <p>Notes, checklists, word of the day, flashcards, doodles, journal, gratitude and QR cards.</p>
+            <ul class="chips"><li>Word of the Day</li><li>Flashcards</li><li>One Line a Day</li><li>QR Card</li></ul>
+          </article>
+          <article class="cat reveal">
+            <span class="num" aria-hidden="true">07</span>
+            <h3>Shortcuts <b>&amp; Tools</b></h3>
+            <p>App folders, quick settings, torch, media and sound controls, focus mode and quick capture.</p>
+            <ul class="chips"><li>Quick Settings</li><li>Torch</li><li>Media Remote</li><li>Screen Time</li></ul>
+          </article>
+          <article class="cat reveal" style="display:flex;flex-direction:column;justify-content:center;">
+            <h3>And many <b>more inside.</b></h3>
+            <p>At least 15 widgets in every category, with every style included in the one purchase.</p>
+            <a class="btn btn-ghost btn-sm" style="align-self:flex-start" href="https://play.google.com/store/apps/details?id=com.glazekit.app">See them on Google Play</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STUDIO DEMO ============ -->
+    <section class="section below" id="studio">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="eyebrow">The Studio</p>
+          <h2 class="h2">Make it <b>unmistakably yours.</b></h2>
+          <p class="lead">Pick a glass style, choose a layout, tune the corners and the glass. The live preview shows exactly what lands on your home screen. Try a small taste of it here.</p>
+        </div>
+
+        <div class="studio reveal">
+          <div class="studio-preview" id="studioPreview">
+            <span class="label">Live preview</span>
+            <div class="gw demo" id="demo" data-tpl="stacked">
+              <div class="t" data-clock="time">09:41</div>
+              <div class="meta"><div class="day" data-clock="weekday">Thursday</div><div class="date" data-clock="longdate">3 December 2026</div></div>
+            </div>
+          </div>
+
+          <div class="controls">
+            <div>
+              <div class="ctl-label"><span>Glass style</span><output id="presetName">Emerald</output></div>
+              <div class="seg" id="presets" role="group" aria-label="Glass style">
+                <button type="button" data-preset="emerald" aria-pressed="true"><span class="swatch" style="background:#1d7a5c"></span>Emerald</button>
+                <button type="button" data-preset="ocean" aria-pressed="false"><span class="swatch" style="background:#1f5b94"></span>Ocean</button>
+                <button type="button" data-preset="amethyst" aria-pressed="false"><span class="swatch" style="background:#6a3fa0"></span>Amethyst</button>
+                <button type="button" data-preset="amber" aria-pressed="false"><span class="swatch" style="background:#a36a1c"></span>Amber</button>
+                <button type="button" data-preset="smoke" aria-pressed="false"><span class="swatch" style="background:#4a4a50"></span>Smoke</button>
+                <button type="button" data-preset="clear" aria-pressed="false"><span class="swatch" style="background:rgba(255,255,255,.35)"></span>Clear</button>
+              </div>
+            </div>
+            <div>
+              <div class="ctl-label"><span>Layout</span></div>
+              <div class="seg" id="templates" role="group" aria-label="Layout">
+                <button type="button" data-tpl="stacked" aria-pressed="true">Stacked</button>
+                <button type="button" data-tpl="inline" aria-pressed="false">Inline</button>
+                <button type="button" data-tpl="pill" aria-pressed="false">Pill</button>
+              </div>
+            </div>
+            <div>
+              <div class="ctl-label"><span>Theme</span></div>
+              <div class="seg" id="themes" role="group" aria-label="Theme">
+                <button type="button" data-theme="dark" aria-pressed="true">Dark glass</button>
+                <button type="button" data-theme="light" aria-pressed="false">Light glass</button>
+              </div>
+            </div>
+            <div>
+              <label class="ctl-label" for="radius"><span>Corners</span><output id="radiusOut">26</output></label>
+              <input type="range" id="radius" min="4" max="40" value="26">
+            </div>
+            <div>
+              <label class="ctl-label" for="opacity"><span>Glass opacity</span><output id="opacityOut">60%</output></label>
+              <input type="range" id="opacity" min="20" max="95" value="60">
+            </div>
+            <p class="ctl-hint">In the app you also get fonts, weights, colours, accents, padding, alignment and more, for every widget you place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section below">
+      <div class="wrap">
+        <div class="reveal center">
+          <p class="eyebrow">Three taps</p>
+          <h2 class="h2">From idea to home screen <b>in seconds.</b></h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><h3>Pick a widget</h3><p>Browse seven calm categories and choose what you want to see at a glance.</p></li>
+          <li class="reveal"><h3>Style it</h3><p>Start from a polished glass preset, or fine-tune layout, type, colour and corners.</p></li>
+          <li class="reveal"><h3>Place it</h3><p>Add it straight to your home screen. Change it any time; it updates in place.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section below" id="features">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="eyebrow">Made with care</p>
+          <h2 class="h2">Beautiful outside. <b>Thoughtful inside.</b></h2>
+        </div>
+        <div class="features">
+          <div class="feat reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+            <h3>Looks right everywhere</h3>
+            <p>Layouts adapt to every size, follow light and dark mode, and keep text readable on any wallpaper.</p>
+          </div>
+          <div class="feat reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2.5"/><path d="M22 11v2"/><path d="M6 10.5v3M9.5 10.5v3"/></svg></div>
+            <h3>Easy on your battery</h3>
+            <p>Clocks tick on their own using Android's built-in clock, and widgets refresh only when they need to.</p>
+          </div>
+          <div class="feat reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <h3>Private by design</h3>
+            <p>No account and no sign-in. Your notes, photos and designs stay on your phone.</p>
+          </div>
+          <div class="feat reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-9"/><path d="M8 14l4-4 4 4"/><path d="M20 16.5A4.5 4.5 0 0 0 17.5 8h-.6A7 7 0 1 0 4 15.3"/></svg></div>
+            <h3>Back up and move phones</h3>
+            <p>Save every widget, style, journal and habit to one file, and restore it on your next phone.</p>
+          </div>
+          <div class="feat reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/><path d="M17 3h4v4"/><path d="M21 3l-5 5"/></svg></div>
+            <h3>Works offline</h3>
+            <p>Every widget works without internet, including sun, moon and prayer times calculated on your phone.</p>
+          </div>
+          <div class="feat reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></div>
+            <h3>Speaks your language</h3>
+            <p>English, Español, Português, Deutsch, Français and हिन्दी.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREENS (placeholders) ============ -->
+    <!-- To add real screenshots: put 1080×2340 WebP files in assets/screens/ and replace each
+         <div class="ph">…</div> with <img src="assets/screens/NAME.webp" alt="…" width="1080" height="2340" loading="lazy" decoding="async">. -->
+    <section class="section below" id="screens">
+      <div class="wrap">
+        <div class="reveal center">
+          <p class="eyebrow">Inside the app</p>
+          <h2 class="h2">Calm to browse. <b>A joy to design.</b></h2>
+        </div>
+        <div class="shots reveal" tabindex="0" aria-label="App screenshots">
+          <figure class="shot"><div class="frame"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Screenshot coming soon</div></div><figcaption>Discover<span>Seven calm categories</span></figcaption></figure>
+          <figure class="shot"><div class="frame"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Screenshot coming soon</div></div><figcaption>The Studio<span>Live preview as you design</span></figcaption></figure>
+          <figure class="shot"><div class="frame"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Screenshot coming soon</div></div><figcaption>Glass styles<span>Presets for every mood</span></figcaption></figure>
+          <figure class="shot"><div class="frame"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Screenshot coming soon</div></div><figcaption>My widgets<span>Everything you placed</span></figcaption></figure>
+          <figure class="shot"><div class="frame"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Screenshot coming soon</div></div><figcaption>Your home screen<span>Glass, made yours</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROMISE ============ -->
+    <section class="section below">
+      <div class="wrap">
+        <div class="promise reveal">
+          <div>
+            <p class="eyebrow">One price</p>
+            <h2 class="h2">Pay once. <b>Everything included.</b></h2>
+            <p class="lead">No subscription to remember, no ads in your way, no features locked behind another payment.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app">Get GlazeKit on Google Play</a>
+            </div>
+          </div>
+          <ul class="ticks">
+            <li>Every widget and every glass style</li>
+            <li>Customise each widget you place on its own</li>
+            <li>No ads, no subscription, no in-app purchases</li>
+            <li>No account or sign-in</li>
+            <li>Updates at no extra cost</li>
+            <li>Backup and restore to a new phone</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section below" id="faq">
+      <div class="wrap narrow">
+        <div class="reveal center">
+          <p class="eyebrow">Questions</p>
+          <h2 class="h2">Good to <b>know.</b></h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Is GlazeKit really a one-time purchase?</summary>
+            <p>Yes. You buy it once on Google Play and get every widget and every style. There are no subscriptions, no in-app purchases and no ads.</p>
+          </details>
+          <details>
+            <summary>Which phones does it work on?</summary>
+            <p>Android 8.0 or newer. It works with the home screen apps on Pixel, Samsung, vivo and most other phones, plus popular third-party launchers. Some launchers place, size or round widgets a little differently.</p>
+          </details>
+          <details>
+            <summary>Will widgets drain my battery?</summary>
+            <p>No. Clocks tick on their own using Android's built-in clock views, and other widgets update only when something changes or on a gentle schedule. The app runs no background services.</p>
+          </details>
+          <details>
+            <summary>Does it need the internet?</summary>
+            <p>No widget needs an internet connection. The app can send anonymous crash and usage reports to help fix problems, and you can turn that off in Settings.</p>
+          </details>
+          <details>
+            <summary>What happens to my notes and photos?</summary>
+            <p>They stay on your phone, inside the app. There is no account and nothing you create is uploaded. Read the <a href="privacy/">Privacy Policy</a> for the details.</p>
+          </details>
+          <details>
+            <summary>Can every widget look different?</summary>
+            <p>Yes. Each widget you place has its own design, so you can have an Emerald clock and an Amber calendar side by side, or two copies of the same widget styled two ways.</p>
+          </details>
+          <details>
+            <summary>How do I move my widgets to a new phone?</summary>
+            <p>Open Settings → Back up to a file, keep the file somewhere safe such as Google Drive, then choose Restore from a file on your new phone.</p>
+          </details>
+          <details>
+            <summary>How do refunds work?</summary>
+            <p>Purchases and refunds are handled by Google Play under the <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play refund policy</a>.</p>
+          </details>
+          <details>
+            <summary>How can I get help?</summary>
+            <p>Use Settings → Send feedback in the app, or email <a href="mailto:team.mrityonjayagames@gmail.com">team.mrityonjayagames@gmail.com</a>. Tell us your phone model and we'll help.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final below">
+      <div class="wrap reveal">
+        <img class="app-icon" src="assets/icon.png" alt="GlazeKit app icon" width="88" height="88" loading="lazy" decoding="async">
+        <h2 class="h2">Give your home screen<br><b class="grad">the glow-up it deserves.</b></h2>
+        <p class="lead">Start with a polished preset today, and make it yours whenever you like.</p>
+        <div class="hero-ctas" style="justify-content:center">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+            Get it on Google Play
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="cols">
+        <a class="brand" href="./"><img src="assets/icon.png" alt="" width="30" height="30" loading="lazy">GlazeKit</a>
+        <nav aria-label="Footer">
+          <a href="#widgets">Widgets</a>
+          <a href="#studio">Studio</a>
+          <a href="#faq">FAQ</a>
+          <a href="privacy/">Privacy Policy</a>
+          <a href="terms/">Terms &amp; Conditions</a>
+          <a href="mailto:team.mrityonjayagames@gmail.com">Support</a>
+        </nav>
+      </div>
+      <p class="fine">© 2026 Chirag Prajapati. Made in Ahmedabad, India. Google Play is a trademark of Google LLC.</p>
+    </div>
+  </footer>
 </body>
 </html>
