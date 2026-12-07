@@ -1,0 +1,58 @@
+<!--meta {
+"order": 19,
+"title": "Golden Hour Widget: When Is Golden Hour Today?",
+"description": "When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.",
+"keyword": "golden hour widget",
+"cluster": "sun-moon-sky",
+"date": "2026-12-07",
+"hero": "k_golden_hour",
+"lead": "Golden hour is the short window after sunrise and before sunset when light is warm, soft and flattering. It changes every day and depends on where you are, which makes it perfect for a widget. Here is how golden hour is defined and how to use a widget to never miss it.",
+"answer": "Golden hour is when the sun is low, roughly between 6° above and 4° below the horizon, giving warm, soft light just after sunrise and just before sunset. Its exact time and length depend on your location and the date. A golden hour widget calculates both windows for your city on your phone and shows a countdown to the next one.",
+"faqs": [
+ ["How long does golden hour last?", "Near the equator it can be 20–30 minutes; at higher latitudes it can last more than an hour, especially in winter. In summer far from the equator, the sun may never get high enough for a clear separation."],
+ ["What is blue hour?", "Blue hour is the twilight just before sunrise and after sunset, when the sun is a little further below the horizon (commonly about 4° to 6° below) and the sky turns deep blue."],
+ ["Is golden hour the same as sunset?", "No. Sunset is a single moment; golden hour is the period around it while the sun is low. The evening golden hour starts before sunset and ends shortly after."],
+ ["Does a golden hour widget need GPS?", "Not necessarily. It needs your latitude and longitude, which can come from a city you choose. GlazeKit uses a city picked from an offline list."]
+],
+"related": ["sunrise-sunset-widget-android", "moon-phase-widget-android", "world-clock-widget-android"],
+"cta": {"title": "Golden hour, counted down", "text": "GlazeKit's Golden Hour widget shows the next golden and blue hour for your city with a countdown, today's light bands or the sun's direction, all calculated on your phone.", "widgets": ["k_golden_hour", "k_sun_position"]}
+} -->
+
+<h2>How golden hour is defined</h2>
+<p>There is no single official definition, but photographers and astronomy apps use the sun's <strong>elevation</strong>, its angle above the horizon. A common definition, and the one GlazeKit uses, is:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Light</th><th>Sun elevation</th><th>Look</th></tr></thead>
+  <tbody>
+    <tr><td>Golden hour</td><td>From +6° down to −4°</td><td>Warm, soft, long shadows</td></tr>
+    <tr><td>Blue hour</td><td>From −4° down to −6°</td><td>Deep blue sky, city lights</td></tr>
+    <tr><td>Sunrise / sunset</td><td>About −0.83° (upper edge of the sun on the horizon)</td><td>The moment the sun appears or disappears</td></tr>
+  </tbody>
+</table></div>
+<p>Because the definition is an angle, the clock time changes every day and in every city. That is why a fixed "one hour after sunrise" rule is unreliable.</p>
+
+[[w:k_golden_hour|A golden hour widget counting down to the evening window, with the sun's arc and the start and end times.]]
+
+<h2>Why golden hour changes with place and season</h2>
+<p>Near the equator the sun rises and sets steeply, so it passes through the golden band quickly: golden hour can be well under an hour. Further from the equator the sun's path is shallower, so golden hour lasts longer, especially in winter. In high-latitude summers, the sun may never get far enough below the horizon for a proper blue hour, and a good widget will tell you so instead of showing wrong times.</p>
+
+<h2>Using a golden hour widget</h2>
+<ol>
+  <li>Choose your city in the widget's settings so it calculates for your latitude and longitude.</li>
+  <li>Glance at the countdown: "Golden hour in 1 h 20 m".</li>
+  <li>Check today's timeline view to see blue, golden, day, golden and blue bands at once.</li>
+  <li>Use the direction view to know where the sun will be, so you can plan the angle of your shot.</li>
+</ol>
+
+[[cta]]
+
+<h2>Golden hour photography tips</h2>
+<ul>
+  <li><strong>Arrive early.</strong> The best light can be the first or last ten minutes.</li>
+  <li><strong>Backlight for glow,</strong> side-light for texture, front-light for even colour.</li>
+  <li><strong>Watch the clouds.</strong> A clear horizon gives the cleanest golden light; high clouds can light up after sunset.</li>
+  <li><strong>Stay for blue hour.</strong> Just after golden hour ends, cityscapes with lights on look best.</li>
+  <li><strong>Check the moon,</strong> a rising full moon near sunset is a bonus. See [[a:moon-phase-widget-android|moon phase widgets]].</li>
+</ul>
+
+<h2>Calculated on your phone</h2>
+<p>Golden hour depends only on the sun's position, which follows precise formulas from the date, time and your coordinates. A widget can work it out entirely offline, with no account and no location tracking. For sunrise, sunset and day length, see [[a:sunrise-sunset-widget-android|sunrise and sunset widgets]].</p>

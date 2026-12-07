@@ -1,0 +1,62 @@
+<!--meta {
+"order": 12,
+"title": "Do Widgets Drain Battery on Android? What Actually Uses Power",
+"description": "Do Android widgets drain battery? What really costs power (network, location, frequent wake-ups), what doesn't, and how to spot a battery-hungry widget.",
+"keyword": "do widgets drain battery android",
+"cluster": "widget-guides",
+"date": "2026-12-07",
+"hero": "k_device_dashboard",
+"lead": "Widgets get blamed for battery drain, but a widget sitting on your home screen costs almost nothing. What costs power is the work an app does to update it. Here is how to tell a light widget from a hungry one.",
+"answer": "A widget itself uses almost no battery: the launcher draws it like a picture. Battery drain comes from how its app updates it, mainly frequent network requests, GPS location checks and waking the phone often. Widgets that update only when something changes, and clocks that use Android's own self-updating clock views, have a negligible effect.",
+"faqs": [
+ ["Does having many widgets drain the battery?", "The number matters less than what each one does. Ten offline widgets that update a few times an hour use less power than one widget that fetches data from the internet every few minutes."],
+ ["Do clock widgets drain battery?", "Clocks that use Android's built-in clock views are updated by the system and add essentially nothing. Clocks drawn as images must wake their app every minute, which costs a little more."],
+ ["Do weather widgets use more battery?", "Usually yes, because they download data and often check your location. Lowering their update frequency helps."],
+ ["How can I see which widget app uses battery?", "Open Settings → Battery → Battery usage (the name varies by phone) and look for the widget's app in the list for the last 24 hours."]
+],
+"related": ["android-widgets-not-updating", "battery-widget-android", "dark-android-home-screen"],
+"cta": {"title": "Widgets built to stay light", "text": "No GlazeKit widget uses the internet. Clocks tick with Android's own clock views, other widgets update when something changes, and the app runs no background service.", "widgets": ["k_battery_ring", "k_battery_vial"]}
+} -->
+
+<h2>How a widget actually works</h2>
+<p>An Android widget is not a little app running on your home screen. The widget's app prepares a description of what to show (text, images, layout), hands it to the launcher, and goes back to sleep. The launcher then draws it like any other part of the home screen. While it sits there unchanged, it costs about as much as a wallpaper.</p>
+<p>Power is only used when the app <em>wakes up to update</em> the widget. So the real question is: how often does it wake up, and what does it do when it does?</p>
+
+<h2>What costs battery</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Activity</th><th>Cost</th><th>Typical widgets</th></tr></thead>
+  <tbody>
+    <tr><td>Downloading data over mobile data or Wi-Fi</td><td>High</td><td>Weather, news, stocks, social feeds</td></tr>
+    <tr><td>Checking GPS location</td><td>High</td><td>Weather, local times based on your position</td></tr>
+    <tr><td>Waking the phone very often (every minute)</td><td>Medium</td><td>Custom-font clocks, live counters</td></tr>
+    <tr><td>Updating when something changes</td><td>Low</td><td>Battery, calendar, notes, habits</td></tr>
+    <tr><td>System-driven clock views</td><td>Negligible</td><td>Clocks using Android's own clock</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Clocks: the biggest difference</h2>
+<p>Android offers built-in clock views that widgets can use. The system updates them each minute as part of drawing the home screen, without waking the widget's app. A clock built this way is essentially free.</p>
+<p>Clocks drawn as images, often to use a decorative font, need their app to redraw them every minute. Good apps limit this to when the screen is on, but it still costs more than a system clock view.</p>
+
+[[ws:k_digital_clock,k_analog_clock|Clock widgets that use Android's own clock views tick without waking their app.]]
+
+<h2>Offline widgets are naturally light</h2>
+<p>Widgets that calculate everything on the phone, such as sunrise and sunset from a saved city, a moon phase, a countdown or the day of the year, need no network and no location. They update a few times a day or when you change something.</p>
+
+[[cta]]
+
+<h2>How to spot a battery-hungry widget</h2>
+<ol>
+  <li>Open <strong>Settings → Battery → Battery usage</strong> and check the list for the last 24 hours.</li>
+  <li>Look for the widget's app. A widget app near the top, with high background usage, is suspicious.</li>
+  <li>Check the widget's settings for an update interval and lower it.</li>
+  <li>Check whether it uses precise location; switch it to a fixed city if possible.</li>
+  <li>Remove the widget for a day and compare.</li>
+</ol>
+
+<h2>Does a dark home screen save battery?</h2>
+<p>On OLED and AMOLED screens, dark pixels use less power than bright ones, so a dark wallpaper and dark widgets can help a little when the screen is on. On LCD screens the difference is negligible. See [[a:dark-android-home-screen|dark home screen ideas]].</p>
+
+<h2>Don't over-restrict widget apps</h2>
+<p>A common reaction is to put every app to sleep. For a light widget app this makes widgets go stale without saving meaningful power. If your widgets freeze, see [[a:android-widgets-not-updating|how to fix widgets that don't update]].</p>
+<p>Want to keep an eye on your battery itself? Our [[a:battery-widget-android|battery widget guide]] covers rings, history and charge alerts.</p>

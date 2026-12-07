@@ -1,0 +1,343 @@
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">114 glass widgets for Android</p>
+      <h1 class="display hero-title">Glass widgets <span class="y">for your home screen</span></h1>
+      <p class="lead">Clocks, calendars, battery, photos, notes, sky and tools, each designed with care and each one yours
+        to style. Place two of the same widget and make them look completely different.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg" href="{{play:hero}}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get it on Google Play</a>
+        <a class="btn btn-ghost btn-lg" href="{{base}}/widgets/">See all 114 widgets</a>
+      </div>
+      <ul class="promise-row" aria-label="What you get">
+        <li><b>Pay once</b></li><li>No ads</li><li>No subscription</li><li>No account</li><li>Works offline</li>
+      </ul>
+    </div>
+
+    <div class="hero-stage" aria-hidden="true">
+      <div class="float f1">[[w:k_orbit_clock]]</div>
+      <div class="float f2">[[w:k_word_clock]]</div>
+      <div class="float f3">[[w:k_battery_vial]]</div>
+      <div class="device">
+        <div class="device-screen wp-dusk">
+          <div class="status"><span>7:21</span><span>● ● ▮</span></div>
+          <div class="home-grid">
+            <div class="c4">[[w:p_glass_crystal_tube]]</div>
+            <div class="c2">[[w:k_battery_ring]]</div>
+            <div class="c2">[[w:k_mini_month]]</div>
+            <div class="c4">[[w:k_quote]]</div>
+            <div class="c4">[[w:k_status_strip]]</div>
+          </div>
+          <div class="dock"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACTS ============ -->
+<section class="facts-band">
+  <div class="wrap">
+    <dl class="facts reveal">
+      <div><dt>114</dt><dd>designed widgets</dd></div>
+      <div><dt>8</dt><dd>categories</dd></div>
+      <div><dt>7</dt><dd>glass looks</dd></div>
+      <div><dt>6</dt><dd>languages</dd></div>
+      <div><dt>1</dt><dd>payment, everything included</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ GLASS LOOKS (interactive, real renders) ============ -->
+<section class="section" id="looks">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Glass looks</p>
+      <h2 class="display">Seven glass looks. <span class="y">Your wallpaper shows through.</span></h2>
+      <p class="lead">These are real renders from the app, not mock-ups. Pick a look and a wallpaper: the widgets are
+        translucent, so the colours behind them come through just like on your phone.</p>
+    </div>
+    <div class="looks reveal">
+      <div class="looks-stage wp-dusk" id="looksStage">
+        <div class="looks-grid">
+          <div class="c4"><img data-look="tube" src="{{base}}/assets/img/w/p_glass_crystal_tube.webp" width="624" height="344" alt="Tube display clock in the selected glass look" loading="lazy" decoding="async"></div>
+          <div class="c2"><img data-look="analog" src="{{base}}/assets/img/w/p_glass_crystal_analog.webp" width="304" height="344" alt="Analog clock in the selected glass look" loading="lazy" decoding="async"></div>
+          <div class="c2"><img data-look="battery" src="{{base}}/assets/img/w/p_glass_crystal_battery.webp" width="304" height="344" alt="Battery ring in the selected glass look" loading="lazy" decoding="async"></div>
+          <div class="c4"><img data-look="heatmap" src="{{base}}/assets/img/w/p_glass_crystal_heatmap.webp" width="624" height="344" alt="Habit heatmap in the selected glass look" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+      <div class="looks-controls">
+        <div>
+          <p class="ctl-label">Glass look <output id="lookName">Crystal</output></p>
+          <div class="seg" id="lookPicker" role="group" aria-label="Glass look">
+            <button type="button" data-v="crystal" aria-pressed="true"><span class="sw" style="background:linear-gradient(135deg,#e9eef5,#8e9bb0)"></span>Crystal</button>
+            <button type="button" data-v="emerald" aria-pressed="false"><span class="sw" style="background:#1d7a5c"></span>Emerald</button>
+            <button type="button" data-v="ocean" aria-pressed="false"><span class="sw" style="background:#1f5b94"></span>Ocean</button>
+            <button type="button" data-v="smoke" aria-pressed="false"><span class="sw" style="background:#3a3a40"></span>Smoke</button>
+            <button type="button" data-v="amethyst" aria-pressed="false"><span class="sw" style="background:#6a3fa0"></span>Amethyst</button>
+            <button type="button" data-v="amber" aria-pressed="false"><span class="sw" style="background:#a36a1c"></span>Amber</button>
+            <button type="button" data-v="clear" aria-pressed="false"><span class="sw" style="background:rgba(255,255,255,.35)"></span>Clear</button>
+          </div>
+        </div>
+        <div>
+          <p class="ctl-label">Sample wallpaper</p>
+          <div class="seg" id="wallPicker" role="group" aria-label="Sample wallpaper">
+            <button type="button" data-v="dusk" aria-pressed="true">Dusk</button>
+            <button type="button" data-v="ocean" aria-pressed="false">Deep sea</button>
+            <button type="button" data-v="bloom" aria-pressed="false">Bloom</button>
+            <button type="button" data-v="black" aria-pressed="false">Black</button>
+          </div>
+        </div>
+        <p class="ctl-hint">In the app you also choose the accent colour, opacity, corners, fonts, text size, alignment and
+          layout for every widget you place, with a live preview over your own wallpaper.</p>
+        <a class="btn btn-primary" href="{{play:looks}}">Style yours in GlazeKit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES (bento) ============ -->
+<section class="section" id="widgets">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">The collection</p>
+      <h2 class="display">Designed, <span class="y">not templated</span></h2>
+      <p class="lead">Every widget has its own hand-made layouts, from typographic clocks to a live day-and-night map,
+        and shows more as you make it bigger.</p>
+    </div>
+    <div class="bento">
+      <a class="tile t-wide reveal" href="{{base}}/widgets/#clock">
+        <div class="tile-art">[[ws:p_glass_amber_slash,k_word_clock]]</div>
+        <div class="tile-copy"><h3>Clock &amp; Date <span>17</span></h3><p>Display-font, word, orbit, analog and hero clocks, dates, alarms, timers and bedtime.</p></div>
+      </a>
+      <a class="tile reveal" href="{{base}}/widgets/#battery">
+        <div class="tile-art">[[ws:k_battery_vial,k_battery_dots]]</div>
+        <div class="tile-copy"><h3>Battery &amp; Device <span>17</span></h3><p>Rings, vials, 24-hour history, forecast, health, charge-to-80% alerts and storage.</p></div>
+      </a>
+      <a class="tile reveal" href="{{base}}/widgets/#calendar">
+        <div class="tile-art">[[w:k_habit_heatmap]]</div>
+        <div class="tile-copy"><h3>Calendar &amp; Productivity <span>15</span></h3><p>Month, week and agenda views, countdowns, habits, focus, water and mood.</p></div>
+      </a>
+      <a class="tile t-wide reveal" href="{{base}}/widgets/#world">
+        <div class="tile-art">[[w:k_day_night_map]]</div>
+        <div class="tile-copy"><h3>World &amp; Sky <span>15</span></h3><p>World time, meeting planner, golden hour, moon and prayer times, calculated on your phone.</p></div>
+      </a>
+      <a class="tile reveal" href="{{base}}/widgets/#text">
+        <div class="tile-art">[[w:k_word_of_the_day]]</div>
+        <div class="tile-copy"><h3>Text &amp; Notes <span>15</span></h3><p>Sticky notes, checklists, word of the day, flashcards, doodles and a five-year journal.</p></div>
+      </a>
+      <a class="tile reveal" href="{{base}}/widgets/#shortcuts">
+        <div class="tile-art">[[w:k_quick_settings]]</div>
+        <div class="tile-copy"><h3>Shortcuts &amp; Tools <span>16</span></h3><p>App folders, search, quick settings, torch, media, calculator and quick capture.</p></div>
+      </a>
+      <a class="tile t-wide reveal" href="{{base}}/widgets/#photo">
+        <div class="tile-art">[[w:k_film_strip]]</div>
+        <div class="tile-copy"><h3>Photo &amp; Memories <span>15</span></h3><p>Frames, polaroids, photo calendar, film strip, shape frames and on-this-day memories.</p></div>
+      </a>
+      <a class="tile t-wide reveal" href="{{base}}/widgets/#fun">
+        <div class="tile-art">[[ws:k_tic_tac_toe,k_decision_dice]]</div>
+        <div class="tile-copy"><h3>Fun &amp; Games <span>4</span></h3><p>Tic-tac-toe against your phone, spin wheel, decision dice and truth or dare.</p></div>
+      </a>
+    </div>
+    <p class="center-row reveal"><a class="btn btn-ghost" href="{{base}}/widgets/">Browse the full catalogue</a></p>
+  </div>
+</section>
+
+<!-- ============ IN THE APP ============ -->
+<section class="section" id="app">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Inside the app</p>
+      <h2 class="display">Calm to browse. <span class="y">Quick to place.</span></h2>
+      <p class="lead">Real screens from GlazeKit on a phone: browse by category, filter by size, save favourites and
+        style each widget before it lands on your home screen.</p>
+    </div>
+    <div class="shots reveal" tabindex="0" role="region" aria-label="App screenshots, scroll sideways">
+      [[app:03-discover|Discover<span>Eight calm categories</span>]]
+      [[app:01-clock-digital|Clock &amp; Date<span>Filter by type and size</span>]]
+      [[app:04-world-sky|World &amp; Sky<span>Sun, moon and world time</span>]]
+      [[app:06-calendar|Calendar<span>Dates, months and plans</span>]]
+      [[app:08-notes|Text &amp; Notes<span>Notes, words and journals</span>]]
+      [[app:07-tools|Shortcuts &amp; Tools<span>One tap to what you need</span>]]
+      [[app:09-games|Fun &amp; Games<span>Play on the home screen</span>]]
+      [[app:05-favorites|Favourites<span>Your shortlist</span>]]
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="steps-wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Three steps</p>
+        <h2 class="display">Pick. Style. <span class="y">Place.</span></h2>
+        <p class="lead">The Studio shows a live preview over your own wallpaper, so what you see is what lands on your
+          home screen. Change it later and the placed widget updates in place.</p>
+        <ol class="steps">
+          <li class="reveal"><h3>Pick a widget</h3><p>Browse eight categories, filter by size and preview every layout.</p></li>
+          <li class="reveal"><h3>Style it</h3><p>Start from a glass look, then tune accent, opacity, corners, fonts and content.</p></li>
+          <li class="reveal"><h3>Place it</h3><p>Add it straight to your home screen. A built-in guide covers Samsung, Pixel, Xiaomi, OnePlus and more.</p></li>
+        </ol>
+      </div>
+      <figure class="studio-shot reveal">
+        <img src="{{base}}/assets/img/play/02-studio-720.webp" srcset="{{base}}/assets/img/play/02-studio-360.webp 360w, {{base}}/assets/img/play/02-studio-720.webp 720w" sizes="(min-width: 940px) 380px, 80vw" width="720" height="1280" alt="GlazeKit Studio editing a display clock, with seven glass looks, accent colours and size options" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ USEFUL AT A GLANCE ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Useful at a glance</p>
+      <h2 class="display">Pretty, and <span class="y">actually useful</span></h2>
+      <p class="lead">Widgets show real information and taps do the obvious thing, like opening your calendar on that day
+        or starting a timer in your clock app.</p>
+    </div>
+    <div class="uses">
+      <article class="use reveal">[[w:k_golden_hour]]<h3>For photographers</h3><p>Golden and blue hour countdowns for your city, worked out on your phone.</p><a href="{{base}}/blog/golden-hour-widget/">Golden hour guide</a></article>
+      <article class="use reveal">[[w:k_meeting_planner]]<h3>For remote teams</h3><p>Aligned 24-hour ribbons show when your cities share working hours.</p><a href="{{base}}/blog/world-clock-widget-android/">World clock guide</a></article>
+      <article class="use reveal">[[w:k_habit_tracker]]<h3>For better habits</h3><p>Tap to tick a habit, keep a streak and see 20 weeks as a heatmap.</p><a href="{{base}}/blog/habit-tracker-widget-android/">Habit widget guide</a></article>
+      <article class="use reveal">[[w:k_prayer_times]]<h3>For daily prayer</h3><p>Five prayer times with your chosen calculation method and Asr convention, offline.</p><a href="{{base}}/blog/prayer-times-widget-android/">Prayer times guide</a></article>
+      <article class="use reveal">[[w:k_charge_target]]<h3>For battery care</h3><p>Charge to 80% and get an alert when you reach it, plus history and health.</p><a href="{{base}}/blog/battery-widget-android/">Battery widget guide</a></article>
+      <article class="use reveal">[[w:k_flashcards]]<h3>For students</h3><p>Your own flashcard decks, a focus timer and exam countdowns on one screen.</p><a href="{{base}}/blog/countdown-widget-android/">Countdown guide</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST ============ -->
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Made with care</p>
+      <h2 class="display">Beautiful outside. <span class="y">Thoughtful inside.</span></h2>
+    </div>
+    <div class="features">
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+        <h3>Private by design</h3><p>No account, no sign-in, no ads. Notes, journals, habits and photos stay on your phone. Optional anonymous crash and usage reports can be turned off in Settings.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2.5"/><path d="M22 11v2"/><path d="M6 10.5v3M9.5 10.5v3"/></svg></div>
+        <h3>Light on your battery</h3><p>Clocks tick using Android's own clock views and other widgets refresh only when something changes. No background service stays running.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Works offline</h3><p>No widget uses the internet. Sunrise, moon phases, golden hour and prayer times are calculated on your phone for a city you pick.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+        <h3>Looks right everywhere</h3><p>Layouts adapt to their size, follow light and dark mode, and the glass doubles as a scrim so text stays readable.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-9"/><path d="M8 14l4-4 4 4"/><path d="M20 16.5A4.5 4.5 0 0 0 17.5 8h-.6A7 7 0 1 0 4 15.3"/></svg></div>
+        <h3>Back up and move phones</h3><p>Save every widget, style, journal and habit to one file and restore it on your next phone.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></div>
+        <h3>Speaks your language</h3><p>English, Español, Português, Deutsch, Français and हिन्दी.</p></div>
+    </div>
+    <p class="honest reveal"><b>Good to know:</b> Android widgets can't blur the wallpaper behind them, so GlazeKit's glass
+      is a crafted tint, highlight and rim rather than real blur. Resizing and corner shapes depend on your launcher.</p>
+  </div>
+</section>
+
+<!-- ============ PAY ONCE ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="pay reveal">
+      <div>
+        <p class="eyebrow">One price</p>
+        <h2 class="display">Pay once. <span class="y">Own it all.</span></h2>
+        <p class="lead">No subscription to remember, no ads in your way, no widgets locked behind another payment.
+          Purchases and refunds are handled by Google Play.</p>
+        <a class="btn btn-primary btn-lg" href="{{play:pay-once}}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get GlazeKit on Google Play</a>
+      </div>
+      <ul class="ticks">
+        <li>All 114 widgets and every glass look</li>
+        <li>Style each widget you place on its own</li>
+        <li>No ads, no subscription, no in-app purchases</li>
+        <li>No account or sign-in</li>
+        <li>Future widget drops at no extra cost</li>
+        <li>Backup and restore to a new phone</li>
+        <li>Eligible for Google Play Family Library</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Guides</p>
+      <h2 class="display">Make your home screen <span class="y">work for you</span></h2>
+      <p class="lead">Practical, honest guides to Android widgets, whichever app you use.</p>
+    </div>
+    <div class="post-grid">
+<!--GUIDES-->
+    </div>
+    <p class="center-row"><a class="btn btn-ghost" href="{{base}}/blog/">All guides</a></p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Questions</p>
+      <h2 class="display">Good to <span class="y">know</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is GlazeKit really a one-time purchase?</summary>
+        <p>Yes. You buy it once on Google Play and get every widget and every style, including future widget drops. There are no subscriptions, no in-app purchases and no ads.</p>
+      </details>
+      <details>
+        <summary>Which phones does it work on?</summary>
+        <p>Android 8.0 or newer, on phones and tablets. It works with the home screen apps on Pixel, Samsung, Xiaomi, OnePlus, vivo and most other phones, plus popular third-party launchers. Some launchers place, size or round widgets a little differently.</p>
+      </details>
+      <details>
+        <summary>Is GlazeKit available for iPhone?</summary>
+        <p>No. GlazeKit is an Android app, available on Google Play.</p>
+      </details>
+      <details>
+        <summary>Will the widgets drain my battery?</summary>
+        <p>They are built not to. Clocks tick using Android's own clock views, and other widgets update only when something changes or on a gentle schedule. The app runs no background service.</p>
+      </details>
+      <details>
+        <summary>Does it need the internet?</summary>
+        <p>No widget needs an internet connection. The app can send anonymous crash and usage reports to help fix problems, and you can turn that off in Settings.</p>
+      </details>
+      <details>
+        <summary>Do the glass widgets really blur my wallpaper?</summary>
+        <p>No Android widget can blur the wallpaper behind it. GlazeKit's glass is a crafted tint, highlight and rim with adjustable opacity, so your wallpaper's colours show through while text stays readable.</p>
+      </details>
+      <details>
+        <summary>What happens to my notes and photos?</summary>
+        <p>They stay on your phone, inside the app. There is no account and nothing you create is uploaded. The Privacy Policy has the details.</p>
+      </details>
+      <details>
+        <summary>Can every widget look different?</summary>
+        <p>Yes. Each widget you place has its own design, so you can have an Emerald clock and an Amber calendar side by side, or two copies of the same widget styled two ways.</p>
+      </details>
+      <details>
+        <summary>How do I move my widgets to a new phone?</summary>
+        <p>Open Settings, back up to a file, keep the file somewhere safe such as Google Drive, then restore from that file on your new phone.</p>
+      </details>
+      <details>
+        <summary>How do refunds work?</summary>
+        <p>Purchases and refunds are handled by Google Play under the Google Play refund policy.</p>
+      </details>
+      <details>
+        <summary>How can I get help?</summary>
+        <p>Use Settings, Send feedback in the app, or email team.mrityonjayagames@gmail.com. Tell us your phone model and launcher and we will help.</p>
+      </details>
+    </div>
+    <p class="faq-links">More: <a href="{{base}}/privacy/">Privacy Policy</a> · <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play refund policy</a> · <a href="mailto:team.mrityonjayagames@gmail.com">Email support</a></p>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <div class="wrap reveal">
+    <img class="app-icon" src="{{base}}/assets/icon.png" alt="GlazeKit app icon" width="88" height="88" loading="lazy" decoding="async">
+    <h2 class="display">Give your home screen <span class="y">the glow-up it deserves</span></h2>
+    <p class="lead">Start with a polished glass look today, and make every widget yours whenever you like.</p>
+    <div class="hero-ctas center-row">
+      <a class="btn btn-primary btn-lg" href="{{play:final}}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get it on Google Play</a>
+    </div>
+  </div>
+</section>

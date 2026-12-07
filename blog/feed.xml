@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>GlazeKit guides</title><link>https://chiragyo.github.io/glazekit-web/blog/</link>
+<atom:link href="https://chiragyo.github.io/glazekit-web/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Android home screen and widget guides from the makers of GlazeKit.</description><language>en</language>
+<item><title>How to Make an Aesthetic Android Home Screen</title><link>https://chiragyo.github.io/glazekit-web/blog/aesthetic-android-home-screen/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/aesthetic-android-home-screen/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>A step-by-step guide to an aesthetic Android home screen: pick a wallpaper, set a palette, choose a few good widgets and lay them out on a calm grid.</description></item>
+<item><title>Glass Widgets on Android: How the Glassmorphism Look Works</title><link>https://chiragyo.github.io/glazekit-web/blog/glass-widgets-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/glass-widgets-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>What glass (glassmorphism) widgets are, why Android widgets can&#x27;t truly blur your wallpaper, and how to get a glass look that stays readable.</description></item>
+<item><title>How to Get Transparent Widgets on Android</title><link>https://chiragyo.github.io/glazekit-web/blog/transparent-widgets-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/transparent-widgets-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>Make your Android widgets transparent without losing readability: built-in transparency settings, launcher limits, and the opacity levels that work.</description></item>
+<item><title>Minimalist Android Home Screen: 9 Rules for a Calm Setup</title><link>https://chiragyo.github.io/glazekit-web/blog/minimalist-android-home-screen/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/minimalist-android-home-screen/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>Nine practical rules for a minimalist Android home screen: fewer icons, one focal widget, monochrome colour and a layout that keeps you off your phone.</description></item>
+<item><title>Dark Android Home Screen Ideas: Widgets for Black Wallpapers</title><link>https://chiragyo.github.io/glazekit-web/blog/dark-android-home-screen/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/dark-android-home-screen/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>Dark Android home screen ideas: black and near-black wallpapers, widgets that glow without glaring, accent colours that work, and setups for night use.</description></item>
+<item><title>How to Match Widgets to Your Wallpaper</title><link>https://chiragyo.github.io/glazekit-web/blog/match-widgets-to-wallpaper/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/match-widgets-to-wallpaper/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>Match your Android widgets to your wallpaper: pull a palette from the image, choose the right widget tint and accent, and keep text readable.</description></item>
+<item><title>Android Home Screen Layout Ideas: 7 Grid Plans</title><link>https://chiragyo.github.io/glazekit-web/blog/android-home-screen-layout-ideas/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/android-home-screen-layout-ideas/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Home screen design</category><description>Seven Android home screen layout ideas with exact widget sizes for a 4×5 or 4×6 grid: focus, planner, photo, traveller, student, night and gamer setups.</description></item>
+<item><title>How to Add Widgets on Android: Pixel, Samsung, Xiaomi &amp; More</title><link>https://chiragyo.github.io/glazekit-web/blog/how-to-add-widgets-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/how-to-add-widgets-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Widget guides &amp; fixes</category><description>How to add widgets to your Android home screen on Pixel, Samsung, Xiaomi, OnePlus, vivo and other launchers, plus what to do when a widget won&#x27;t add.</description></item>
+<item><title>How to Resize Widgets on Android (and When You Can&#x27;t)</title><link>https://chiragyo.github.io/glazekit-web/blog/how-to-resize-widgets-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/how-to-resize-widgets-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Widget guides &amp; fixes</category><description>Resize Android widgets on Pixel, Samsung and other launchers, and fix widgets that won&#x27;t resize, look cropped or leave gaps because of launcher padding.</description></item>
+<item><title>Customize Widgets on Samsung Galaxy (One UI)</title><link>https://chiragyo.github.io/glazekit-web/blog/samsung-widget-customization/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/samsung-widget-customization/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Widget guides &amp; fixes</category><description>Customize widgets on a Samsung Galaxy: add and resize them, create widget stacks, change transparency and colour, adjust the grid and fix One UI quirks.</description></item>
+<item><title>Android Widgets Not Updating? 9 Fixes That Work</title><link>https://chiragyo.github.io/glazekit-web/blog/android-widgets-not-updating/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/android-widgets-not-updating/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Widget guides &amp; fixes</category><description>Android widgets not updating, frozen or blank? Fix battery optimisation, background limits, permissions and launcher issues on Pixel, Samsung, Xiaomi and more.</description></item>
+<item><title>Do Widgets Drain Battery on Android? What Actually Uses Power</title><link>https://chiragyo.github.io/glazekit-web/blog/do-widgets-drain-battery/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/do-widgets-drain-battery/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Widget guides &amp; fixes</category><description>Do Android widgets drain battery? What really costs power (network, location, frequent wake-ups), what doesn&#x27;t, and how to spot a battery-hungry widget.</description></item>
+<item><title>KWGT Alternative: Widget Maker vs Ready-Made Widget App</title><link>https://chiragyo.github.io/glazekit-web/blog/kwgt-alternative/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/kwgt-alternative/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Widget guides &amp; fixes</category><description>Looking for a KWGT alternative? Compare a widget maker like KWGT with ready-made widget apps on setup time, flexibility, data, polish and price.</description></item>
+<item><title>Clock Widgets for Android: 10 Styles Worth Your Home Screen</title><link>https://chiragyo.github.io/glazekit-web/blog/clock-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/clock-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Clocks &amp; time</category><description>Ten clock widget styles for Android, from display-font and analog to word, orbit and dual-time clocks, with tips on size, readability and battery.</description></item>
+<item><title>Word Clock Widget for Android: Tell Time in Words</title><link>https://chiragyo.github.io/glazekit-web/blog/word-clock-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/word-clock-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Clocks &amp; time</category><description>What a word clock widget is, how it rounds time to five minutes, how to read the letter grid, and how to style one for an Android home screen.</description></item>
+<item><title>World Clock Widget for Android: Time Zones at a Glance</title><link>https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Clocks &amp; time</category><description>Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.</description></item>
+<item><title>Countdown Widget for Android: Trips, Exams and Big Days</title><link>https://chiragyo.github.io/glazekit-web/blog/countdown-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/countdown-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Clocks &amp; time</category><description>Count down to a trip, exam, wedding or birthday with an Android countdown widget: types of countdowns, setup tips and ideas for days-since counters.</description></item>
+<item><title>Moon Phase Widget for Android: Track the Moon Offline</title><link>https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Sun, moon &amp; sky</category><description>Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.</description></item>
+<item><title>Golden Hour Widget: When Is Golden Hour Today?</title><link>https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Sun, moon &amp; sky</category><description>When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.</description></item>
+<item><title>Prayer Times Widget for Android: Offline, With Methods Explained</title><link>https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Sun, moon &amp; sky</category><description>An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.</description></item>
+<item><title>Sunrise and Sunset Widget for Android: Daylight at a Glance</title><link>https://chiragyo.github.io/glazekit-web/blog/sunrise-sunset-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/sunrise-sunset-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Sun, moon &amp; sky</category><description>See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.</description></item>
+<item><title>Habit Tracker Widget for Android: Build Streaks From Home</title><link>https://chiragyo.github.io/glazekit-web/blog/habit-tracker-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/habit-tracker-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Everyday widgets</category><description>Use a habit tracker widget on Android to tick habits from your home screen: streaks, heatmaps, water and mood trackers, and tips that make habits stick.</description></item>
+<item><title>Battery Widget for Android: Percentage, Health and 80% Alerts</title><link>https://chiragyo.github.io/glazekit-web/blog/battery-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/battery-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Everyday widgets</category><description>Choose a battery widget for Android: percentage rings, 24-hour history, time-left forecasts, battery health and charge-to-80% alerts to protect your battery.</description></item>
+<item><title>Photo Widget for Android: Frames, Collages and Memories</title><link>https://chiragyo.github.io/glazekit-web/blog/photo-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/photo-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Everyday widgets</category><description>Put your photos on your Android home screen: photo frame, collage, polaroid, photo calendar and on-this-day memory widgets, plus privacy and sizing tips.</description></item>
+<item><title>Notes Widget for Android: Sticky Notes and Checklists</title><link>https://chiragyo.github.io/glazekit-web/blog/notes-widget-android/</link>
+<guid isPermaLink="true">https://chiragyo.github.io/glazekit-web/blog/notes-widget-android/</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>Everyday widgets</category><description>Keep sticky notes, checklists and quick thoughts on your Android home screen. Types of notes widgets, interactive checklists and how to stay organised.</description></item>
+</channel></rss>

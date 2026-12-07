@@ -1,0 +1,71 @@
+<!--meta {
+"order": 20,
+"title": "Prayer Times Widget for Android: Offline, With Methods Explained",
+"description": "An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.",
+"keyword": "prayer times widget android",
+"cluster": "sun-moon-sky",
+"date": "2026-12-07",
+"hero": "k_prayer_times",
+"lead": "Daily prayer times follow the sun, so they can be calculated on your phone without the internet. A prayer times widget shows all five times and the next prayer at a glance. Here is how the times are calculated and how to pick the method that matches your community.",
+"answer": "A prayer times widget calculates Fajr, Dhuhr, Asr, Maghrib and Isha from your city's coordinates and the sun's position, using a calculation method (such as Muslim World League, ISNA, Egyptian, Karachi or Umm al-Qura) and an Asr convention (standard or Hanafi). Choose the method your local mosque uses, and compare the times with its timetable.",
+"faqs": [
+ ["Which calculation method should I choose?", "The one your local mosque or community uses. As a rough guide: Umm al-Qura in Saudi Arabia, Egyptian in Egypt, Karachi in Pakistan, India and Bangladesh, ISNA in North America, and Muslim World League in much of Europe and elsewhere. Your mosque's timetable is the final reference."],
+ ["What is the difference between standard and Hanafi Asr?", "Asr begins when an object's shadow equals its length plus its noon shadow (standard, used by the Shafi'i, Maliki and Hanbali schools), or twice its length plus the noon shadow (Hanafi). Hanafi Asr is later."],
+ ["Why are my widget's times a few minutes different from the mosque?", "Mosques may use a different method, add safety minutes (ihtiyat), round times, or set fixed congregation times. Small differences are normal; match the method and compare."],
+ ["Does a prayer times widget need GPS or internet?", "No. It needs your city's latitude and longitude, which can come from an offline city list, and calculates everything on the phone."]
+],
+"related": ["sunrise-sunset-widget-android", "moon-phase-widget-android", "world-clock-widget-android"],
+"cta": {"title": "Prayer times on your home screen, offline", "text": "GlazeKit's Prayer Times widget calculates all five times on your phone with your chosen method and Asr convention, highlights the next prayer and shows the Hijri date.", "widgets": ["k_prayer_times", "k_calendar_systems"]}
+} -->
+
+<h2>How prayer times are calculated</h2>
+<p>Each prayer is tied to a position of the sun:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Prayer</th><th>Defined by</th></tr></thead>
+  <tbody>
+    <tr><td>Fajr</td><td>Dawn: the sun a set angle below the horizon before sunrise (depends on the method)</td></tr>
+    <tr><td>Sunrise</td><td>The upper edge of the sun appears; Fajr ends</td></tr>
+    <tr><td>Dhuhr</td><td>Just after solar noon, when the sun passes its highest point</td></tr>
+    <tr><td>Asr</td><td>When an object's shadow reaches a set length (standard or Hanafi)</td></tr>
+    <tr><td>Maghrib</td><td>Sunset</td></tr>
+    <tr><td>Isha</td><td>Nightfall: the sun a set angle below the horizon, or a fixed time after Maghrib</td></tr>
+  </tbody>
+</table></div>
+<p>Because these depend on latitude, longitude and the date, times change daily and from city to city.</p>
+
+<h2>Calculation methods compared</h2>
+<p>Methods differ mainly in the sun angles used for Fajr and Isha. These are the common conventions, and the values GlazeKit uses:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Method</th><th>Fajr angle</th><th>Isha</th><th>Common in</th></tr></thead>
+  <tbody>
+    <tr><td>Muslim World League (MWL)</td><td>18°</td><td>17°</td><td>Europe, much of the world</td></tr>
+    <tr><td>Islamic Society of North America (ISNA)</td><td>15°</td><td>15°</td><td>USA, Canada</td></tr>
+    <tr><td>Egyptian General Authority of Survey</td><td>19.5°</td><td>17.5°</td><td>Egypt, parts of Africa and the Middle East</td></tr>
+    <tr><td>University of Islamic Sciences, Karachi</td><td>18°</td><td>18°</td><td>Pakistan, India, Bangladesh, Afghanistan</td></tr>
+    <tr><td>Umm al-Qura, Makkah</td><td>18.5°</td><td>90 minutes after Maghrib</td><td>Saudi Arabia</td></tr>
+  </tbody>
+</table></div>
+<p>A larger Fajr angle means an earlier Fajr. That is why the same city can show Fajr times several minutes apart depending on the method.</p>
+
+[[w:k_prayer_times|A prayer times widget with all five prayers and the next one (Maghrib) highlighted.]]
+
+<h2>Standard vs Hanafi Asr</h2>
+<p>Asr begins when the shadow of an object equals its own length plus the length of its shadow at noon (<strong>standard</strong>, a shadow factor of 1), or twice its length plus the noon shadow (<strong>Hanafi</strong>, a factor of 2). Hanafi Asr is therefore later in the afternoon. Choose the convention your school of thought follows.</p>
+
+[[cta]]
+
+<h2>Setting up a prayer times widget</h2>
+<ol>
+  <li><strong>Choose your city.</strong> Accuracy depends on the coordinates. A nearby large city is usually within a minute or two for most places.</li>
+  <li><strong>Choose the method</strong> your mosque uses. GlazeKit starts with a sensible default for your country (for example Karachi in India and Pakistan, ISNA in the USA and Canada) and lets you change it.</li>
+  <li><strong>Choose the Asr convention.</strong></li>
+  <li><strong>Compare with your mosque's timetable</strong> for a few days, and adjust the method if needed.</li>
+</ol>
+
+<h2>Important notes</h2>
+<ul>
+  <li>Calculated times are astronomical estimates. Your local mosque's timetable, which may include safety minutes or fixed congregation times, is the authority.</li>
+  <li>At high latitudes in summer, the sun may not go far enough below the horizon for the standard Fajr and Isha angles; different communities follow different rulings for these days.</li>
+  <li>The Hijri date shown on widgets follows a calculated calendar (such as Umm al-Qura); the start of months in your community may be set by moon sighting and can differ by a day.</li>
+</ul>
+<p>Prayer times follow the same sun maths as sunrise and sunset; see [[a:sunrise-sunset-widget-android|sunrise and sunset widgets]] for day length and twilight, and [[a:moon-phase-widget-android|moon phase widgets]] for the lunar cycle.</p>

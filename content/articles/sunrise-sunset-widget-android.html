@@ -1,0 +1,57 @@
+<!--meta {
+"order": 21,
+"title": "Sunrise and Sunset Widget for Android: Daylight at a Glance",
+"description": "See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.",
+"keyword": "sunrise sunset widget android",
+"cluster": "sun-moon-sky",
+"date": "2026-12-07",
+"hero": "k_sun_moon",
+"lead": "Knowing when the sun rises and sets helps with running, photography, gardening, prayer and simply planning your evening. A sunrise and sunset widget shows today's times, the length of the day and how much daylight you are gaining or losing.",
+"answer": "A sunrise and sunset widget calculates today's sunrise, sunset and day length for your city on your phone, usually drawing the sun's position on an arc. Some also show the daylight change since yesterday, twilight times and the next solstice. No internet is needed, because the sun's position follows exact formulas from the date and your coordinates.",
+"faqs": [
+ ["How is sunrise defined?", "Sunrise is when the upper edge of the sun appears on the horizon. Because the atmosphere bends light, this happens when the sun's centre is about 0.83° below the horizon."],
+ ["Why doesn't the earliest sunrise fall on the longest day?", "Because of the Earth's tilted, elliptical orbit, solar noon drifts through the year. In the northern hemisphere the earliest sunrise comes a few days before the June solstice and the latest sunset a few days after it."],
+ ["Why is my widget's sunrise a minute off from a website?", "Different sources use slightly different coordinates, elevation and rounding. Times for a nearby city can also differ by a minute or two."],
+ ["Does a sunrise widget need location access?", "Not if you choose a city. The widget only needs coordinates, which can come from an offline city list instead of GPS."]
+],
+"related": ["golden-hour-widget", "moon-phase-widget-android", "prayer-times-widget-android"],
+"cta": {"title": "The whole day's light, on glass", "text": "GlazeKit's Sun & Moon, Daylight Trend, 24-Hour Sky Dial, Seasons and Sun Position widgets track daylight for your city, calculated on your phone.", "widgets": ["k_daylight_trend", "k_sky_dial"]}
+} -->
+
+<h2>What a sunrise and sunset widget can show</h2>
+<ul>
+  <li><strong>Sunrise and sunset times</strong> for today.</li>
+  <li><strong>Day length</strong>, and how it changed since yesterday ("+2 m 14 s").</li>
+  <li><strong>The sun's position</strong> on a day arc, right now.</li>
+  <li><strong>Twilight</strong>: dawn and dusk bands before sunrise and after sunset.</li>
+  <li><strong>Seasons</strong>: days to the next solstice or equinox.</li>
+</ul>
+
+[[ws:k_sun_moon,k_daylight_trend|Sun & Moon shows sunrise, sunset and day length; Daylight Trend shows how day length changes through the year.]]
+
+<h2>How sunrise and sunset are calculated</h2>
+<p>From the date, your latitude and longitude, the sun's position can be computed precisely using standard astronomical algorithms (such as those published by NOAA). Sunrise and sunset are defined as the moments when the <em>upper edge</em> of the sun touches the horizon. Because the atmosphere bends sunlight, that happens when the sun's centre is about 0.83° below the horizon, which is why sunrise comes a little earlier than geometry alone would predict.</p>
+
+<h2>Why the times change</h2>
+<p>The Earth's tilt makes days longer in summer and shorter in winter, and the change is fastest around the equinoxes in March and September. Near the equator, day length barely changes all year; far from it, the difference between summer and winter is dramatic, and above the polar circles the sun may not set or rise at all for part of the year.</p>
+<p>One curiosity: the earliest sunrise and the latest sunset do not fall on the longest day. Because solar noon drifts through the year, in the northern hemisphere the earliest sunrise comes a few days before the June solstice and the latest sunset a few days after.</p>
+
+[[cta]]
+
+<h2>Ways to use a daylight widget</h2>
+<ul>
+  <li><strong>Runners and cyclists:</strong> know how much light is left after work.</li>
+  <li><strong>Photographers:</strong> combine with a [[a:golden-hour-widget|golden hour widget]].</li>
+  <li><strong>Gardeners:</strong> watch day length grow in spring.</li>
+  <li><strong>Winter mood:</strong> seeing "+1 minute a day" after the December solstice is a small boost.</li>
+  <li><strong>Prayer:</strong> Fajr, Maghrib and Isha follow the sun; see [[a:prayer-times-widget-android|prayer times widgets]].</li>
+</ul>
+
+<h2>Choosing a widget</h2>
+<ol>
+  <li><strong>Offline calculation</strong>, so it works anywhere and doesn't need location tracking.</li>
+  <li><strong>A city picker</strong>, so you can also check another place, such as where you are travelling.</li>
+  <li><strong>Readable design:</strong> an arc or dial is quicker to read than a list of times.</li>
+  <li><strong>Size:</strong> 2×2 for a sun arc, 4×2 for a trend curve or a full-day dial.</li>
+</ol>
+<p>For the night side of the sky, see [[a:moon-phase-widget-android|moon phase widgets]].</p>

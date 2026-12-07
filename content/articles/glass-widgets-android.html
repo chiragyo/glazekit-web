@@ -1,0 +1,73 @@
+<!--meta {
+"order": 2,
+"title": "Glass Widgets on Android: How the Glassmorphism Look Works",
+"description": "What glass (glassmorphism) widgets are, why Android widgets can't truly blur your wallpaper, and how to get a glass look that stays readable.",
+"keyword": "glass widgets android",
+"cluster": "home-screen-design",
+"date": "2026-12-07",
+"hero": "p_glass_crystal_tube",
+"lead": "Glass widgets, often called glassmorphism widgets, look like frosted panes floating over your wallpaper. On Android the effect is built differently from what you might expect, and knowing how it works helps you pick widgets that look good and stay readable.",
+"answer": "Glass widgets are semi-transparent home screen widgets with a light tint, a soft highlight and a thin bright rim, so the wallpaper shows through like frosted glass. Android widgets cannot blur the wallpaper behind them, so good glass widgets fake the frost with tint, gradient and edge lighting, and use enough opacity to keep text readable.",
+"faqs": [
+ ["Can Android widgets blur the wallpaper behind them?", "No. A home screen widget is drawn by the launcher from a limited set of views and cannot read or blur the pixels of the wallpaper behind it. Glass widgets create the effect with tint, gradients, highlights and edge lines instead."],
+ ["What is glassmorphism?", "A design style built on translucent, frosted panels with soft shadows and a light border, layered over a colourful background. It became popular in interfaces around 2020 and is now common in widgets and wallpapers."],
+ ["Do glass widgets work in dark mode?", "Yes, and they often look best there. A darker tint over a dark wallpaper keeps text crisp; on bright wallpapers, choose a smoky or darker glass so white text keeps its contrast."],
+ ["Which glass look should I start with?", "Start with a neutral, frosted look and change only the accent colour. Coloured glass (green, blue, purple, amber) works best when the wallpaper already contains that colour."]
+],
+"related": ["transparent-widgets-android", "aesthetic-android-home-screen", "dark-android-home-screen"],
+"cta": {"title": "Seven glass looks, real translucency", "text": "GlazeKit's widgets come in Crystal, Emerald, Ocean, Smoke, Amethyst, Amber and Clear, and you can set the opacity of each widget you place.", "widgets": ["p_glass_ocean_analog", "p_glass_ocean_battery"]}
+} -->
+
+<h2>What makes a widget look like glass?</h2>
+<p>Real frosted glass does three things: it lets colour through, it softens detail, and it catches light on its edges. A convincing glass widget imitates all three:</p>
+<ul>
+  <li><strong>Translucent tint.</strong> A coloured or neutral fill at partial opacity, so the wallpaper's colours show through.</li>
+  <li><strong>Highlight.</strong> A soft gradient, brighter at one corner, that reads as light falling on a surface.</li>
+  <li><strong>Rim.</strong> A thin, bright edge line that separates the pane from the background and gives it depth.</li>
+  <li><strong>Shadow.</strong> A faint drop shadow that lifts the widget off the wallpaper.</li>
+</ul>
+
+[[ws:p_glass_crystal_analog,p_glass_crystal_battery|The Crystal look: a light frosted tint, a bright hairline rim and a highlight in the upper corner.]]
+
+<h2>Why Android widgets can't really blur</h2>
+<p>On iOS and in some Android apps you see true background blur, where the panel blurs whatever is behind it. Home screen widgets are different. Android draws a widget inside the launcher from a restricted set of views, and the widget has no access to the wallpaper pixels behind it. That means <strong>no widget app can truly blur your wallpaper</strong>, whatever its screenshots suggest.</p>
+<p>Some apps get around this by asking you to pick your wallpaper inside the app and then baking a blurred crop of it into the widget image. That can look great, but it breaks as soon as you move the widget, change the wallpaper or switch between light and dark mode.</p>
+<p>Honest glass widgets instead use real translucency: the tint, highlight and rim are drawn on top, and your actual wallpaper shows through underneath. It is not blur, but it moves with your wallpaper, survives theme changes and never shows a mismatched crop.</p>
+
+<h2>Glass looks and when to use them</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Look</th><th>Best on</th><th>Feel</th></tr></thead>
+  <tbody>
+    <tr><td>Light frost (e.g. Crystal)</td><td>Dark and mid-tone wallpapers</td><td>Bright, premium, iOS-like</td></tr>
+    <tr><td>Smoky glass (e.g. Smoke)</td><td>Bright, busy or light wallpapers</td><td>Calm, high contrast, neutral</td></tr>
+    <tr><td>Tinted glass (Emerald, Ocean, Amethyst, Amber)</td><td>Wallpapers with that colour family</td><td>Moody, coordinated</td></tr>
+    <tr><td>Clear</td><td>Simple, low-detail wallpapers</td><td>Minimal, almost invisible</td></tr>
+  </tbody>
+</table></div>
+
+[[ws:p_glass_emerald_tube,p_glass_amber_tube|The same clock in Emerald and Amber glass. Tinted looks work best over wallpapers with a matching colour.]]
+
+<h2>Keeping glass widgets readable</h2>
+<p>The danger with any translucent widget is contrast. White text on a frosted panel over a white cloud is unreadable. A few rules keep glass widgets legible:</p>
+<ol>
+  <li><strong>Use enough opacity.</strong> Around 50–80% tint usually keeps text readable while still letting colour through. Lower values only work over very calm, dark wallpapers.</li>
+  <li><strong>Put text on the darker part of the wallpaper.</strong> Move the widget, not just the colour.</li>
+  <li><strong>Check both themes.</strong> A widget that follows the system theme may switch from dark glass to light glass at sunset.</li>
+  <li><strong>Prefer bold type for small text.</strong> Thin weights disappear first on translucent surfaces.</li>
+</ol>
+<p>For more on this, see [[a:transparent-widgets-android|how to get transparent widgets that stay readable]].</p>
+
+[[cta]]
+
+<h2>How to build a glass home screen</h2>
+<ol>
+  <li>Choose a wallpaper with soft gradients or a blurred photo. Glass needs colour behind it to look like glass.</li>
+  <li>Pick one glass look for every widget on the page. Mixing frost and smoke on one screen looks accidental.</li>
+  <li>Use a single accent colour, taken from the wallpaper, for times, dates and progress.</li>
+  <li>Match the corner radius of all widgets.</li>
+  <li>Leave space between widgets so each pane reads as a separate object.</li>
+</ol>
+<p>If you want to see the full process, our [[a:aesthetic-android-home-screen|aesthetic home screen guide]] walks through it step by step.</p>
+
+<h2>Glass widget apps vs widget makers</h2>
+<p>You can build glass widgets yourself in a widget maker such as KWGT, layer by layer, or use an app with ready-made glass designs. Makers give you total control but take time to learn; ready-made apps are faster and usually more polished out of the box. We compare the two in [[a:kwgt-alternative|KWGT vs ready-made widget apps]].</p>

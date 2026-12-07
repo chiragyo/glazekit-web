@@ -1,0 +1,914 @@
+[
+ {
+  "id": "digital_clock",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Digital Clock",
+  "desc": "A crisp, self-updating clock with the date. Six layouts, from stacked to dial."
+ },
+ {
+  "id": "hero_clock",
+  "cat": "CLOCK",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Hero Clock",
+  "desc": "Large editorial time with split, outlined, or vertical numerals."
+ },
+ {
+  "id": "analog_clock",
+  "cat": "CLOCK",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Analog Clock",
+  "desc": "A self-ticking analog face with minimalist, index, numeral, and squircle styles."
+ },
+ {
+  "id": "clock_day",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Clock + Day",
+  "desc": "Time paired with day and date: calendar chip, editorial or greeting layouts."
+ },
+ {
+  "id": "dual_time",
+  "cat": "CLOCK",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Dual Time",
+  "desc": "Two time zones at a glance for home and travel schedules."
+ },
+ {
+  "id": "date_tile",
+  "cat": "CLOCK",
+  "size": "2×2",
+  "min": "1×1",
+  "title": "Date Tile",
+  "desc": "Compact date tile with calendar, typographic, and week-dots variants."
+ },
+ {
+  "id": "word_clock",
+  "cat": "CLOCK",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Word Clock",
+  "desc": "The time written in words on a glowing letter grid, or as one sentence."
+ },
+ {
+  "id": "orbit_clock",
+  "cat": "CLOCK",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Orbit Clock",
+  "desc": "Analog time as planets, comets or an eclipse circling a glass dial."
+ },
+ {
+  "id": "editorial_date",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Editorial Date",
+  "desc": "Magazine-style date with a full-width weekday, week number and day of the year."
+ },
+ {
+  "id": "week_strip",
+  "cat": "CLOCK",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Week Strip",
+  "desc": "This week in seven columns with today highlighted and event dots."
+ },
+ {
+  "id": "next_alarm",
+  "cat": "CLOCK",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Next Alarm",
+  "desc": "Your next alarm and how long until it rings."
+ },
+ {
+  "id": "quick_timer",
+  "cat": "CLOCK",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Quick Timer",
+  "desc": "One-tap timers that ring in your clock app, with a live countdown."
+ },
+ {
+  "id": "bedtime",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Bedtime",
+  "desc": "Bedtimes that end on full sleep cycles before your alarm."
+ },
+ {
+  "id": "calendar_systems",
+  "cat": "CLOCK",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Calendar Systems",
+  "desc": "Today in a second calendar: Hijri, Hebrew, Chinese, Persian and more."
+ },
+ {
+  "id": "time_progress",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Time Progress",
+  "desc": "How much of the day, week, month and year has passed."
+ },
+ {
+  "id": "display_clock",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Display Clock",
+  "desc": "The time in a display typeface (geometric, script, serif, dot-matrix and more), redrawn on the minute."
+ },
+ {
+  "id": "layered_date",
+  "cat": "CLOCK",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Layered Date",
+  "desc": "A huge translucent day number with the month in spaced serif capitals across it."
+ },
+ {
+  "id": "world_clock",
+  "cat": "WORLD",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "World Clock",
+  "desc": "Up to four offline city clocks in list or grid layouts."
+ },
+ {
+  "id": "sun_moon",
+  "cat": "WORLD",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Sun & Moon",
+  "desc": "Offline sunrise, sunset and moon-phase insights for your selected city."
+ },
+ {
+  "id": "day_night_map",
+  "cat": "WORLD",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Day & Night Map",
+  "desc": "A world map with the live day and night line and your cities."
+ },
+ {
+  "id": "meeting_planner",
+  "cat": "WORLD",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Meeting Planner",
+  "desc": "Aligned 24-hour ribbons that show when your cities share working hours."
+ },
+ {
+  "id": "call_window",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Are They Awake?",
+  "desc": "Someone's local time and whether it's a good moment to call."
+ },
+ {
+  "id": "city_time",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "City Time",
+  "desc": "One city's time over a sky that matches its real daylight."
+ },
+ {
+  "id": "sky_dial",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "24-Hour Sky Dial",
+  "desc": "A 24-hour dial shaded with today's real daylight and twilight."
+ },
+ {
+  "id": "golden_hour",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Golden Hour",
+  "desc": "Countdown to golden and blue hour for photographers."
+ },
+ {
+  "id": "daylight_trend",
+  "cat": "WORLD",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Daylight Trend",
+  "desc": "Day length through the year and how much it changed since yesterday."
+ },
+ {
+  "id": "seasons",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Seasons",
+  "desc": "The current season and the next solstice or equinox."
+ },
+ {
+  "id": "moon_calendar",
+  "cat": "WORLD",
+  "size": "4×3",
+  "min": "4×2",
+  "title": "Moon Calendar",
+  "desc": "The moon for every night of the month, computed on your phone."
+ },
+ {
+  "id": "night_sky",
+  "cat": "WORLD",
+  "size": "4×2",
+  "min": "4×2",
+  "title": "Night Sky Tonight",
+  "desc": "Which planets you can see tonight, and where to look."
+ },
+ {
+  "id": "sky_events",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Sky Events",
+  "desc": "The next meteor showers, eclipses and solstices."
+ },
+ {
+  "id": "prayer_times",
+  "cat": "WORLD",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Prayer Times",
+  "desc": "Daily prayer times computed on your phone, next prayer highlighted."
+ },
+ {
+  "id": "sun_position",
+  "cat": "WORLD",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Sun Position",
+  "desc": "Where the sun is right now: height, direction and shadow length."
+ },
+ {
+  "id": "battery_ring",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "1×1",
+  "title": "Battery Ring",
+  "desc": "Battery percentage in ring-style layouts with state-aware accents."
+ },
+ {
+  "id": "battery_bar",
+  "cat": "BATTERY",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Battery Bar",
+  "desc": "Wide battery meter in bar, cells, or liquid-inspired templates."
+ },
+ {
+  "id": "charging_status",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Charging Status",
+  "desc": "Charging source, health, temperature, and time-to-full at a glance."
+ },
+ {
+  "id": "battery_clock",
+  "cat": "BATTERY",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Battery + Clock",
+  "desc": "Pair a live clock with battery level and charging indicators."
+ },
+ {
+  "id": "battery_history",
+  "cat": "BATTERY",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Battery History",
+  "desc": "Your battery level over the last 24 hours, with charging shaded."
+ },
+ {
+  "id": "battery_forecast",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Battery Forecast",
+  "desc": "When your battery will run out, or be full, from how fast it's changing."
+ },
+ {
+  "id": "charge_target",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Charge Target",
+  "desc": "Charge to 80% instead of 100%, with an alert when you reach it."
+ },
+ {
+  "id": "battery_health",
+  "cat": "BATTERY",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Battery Health",
+  "desc": "Battery condition, charge cycles, temperature and voltage."
+ },
+ {
+  "id": "battery_vial",
+  "cat": "BATTERY",
+  "size": "1×2",
+  "min": "1×2",
+  "title": "Battery Vial",
+  "desc": "Your battery as liquid in a glass vial."
+ },
+ {
+  "id": "battery_dots",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Battery Dots",
+  "desc": "One glass bead for every percent of battery."
+ },
+ {
+  "id": "battery_type",
+  "cat": "BATTERY",
+  "size": "2×1",
+  "min": "1×1",
+  "title": "Battery Type",
+  "desc": "Your battery level in a large display typeface."
+ },
+ {
+  "id": "storage",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Storage",
+  "desc": "How much storage you have left."
+ },
+ {
+  "id": "device_dashboard",
+  "cat": "BATTERY",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Device Dashboard",
+  "desc": "Battery, storage, memory and uptime on four glass tiles."
+ },
+ {
+  "id": "status_strip",
+  "cat": "BATTERY",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Status Strip",
+  "desc": "Date, battery, next alarm and storage on one quiet line."
+ },
+ {
+  "id": "battery_portrait",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Battery Portrait",
+  "desc": "Your photo wrapped in a battery ring."
+ },
+ {
+  "id": "device_info",
+  "cat": "BATTERY",
+  "size": "2×1",
+  "min": "2×1",
+  "title": "Device Info",
+  "desc": "Your IP address, device name, Android version, uptime, memory or storage."
+ },
+ {
+  "id": "screen_time",
+  "cat": "BATTERY",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Screen Time",
+  "desc": "Today's screen time and your top apps, with an optional daily limit. Needs Usage access."
+ },
+ {
+  "id": "month_calendar",
+  "cat": "CALENDAR",
+  "size": "4×4",
+  "min": "4×3",
+  "title": "Month Calendar",
+  "desc": "Monthly calendar grid with optional activity heat markers."
+ },
+ {
+  "id": "next_event",
+  "cat": "CALENDAR",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Next Event",
+  "desc": "Your next upcoming calendar event with time and location context."
+ },
+ {
+  "id": "agenda",
+  "cat": "CALENDAR",
+  "size": "4×3",
+  "min": "4×1",
+  "title": "Agenda",
+  "desc": "Scrollable-looking agenda snapshot for upcoming events this week."
+ },
+ {
+  "id": "event_countdown",
+  "cat": "CALENDAR",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Event Countdown",
+  "desc": "Countdown widget with day, progress, and split digit views for your target date."
+ },
+ {
+  "id": "days_counter",
+  "cat": "CALENDAR",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Days Counter",
+  "desc": "Track days since or until a target date with milestone hints."
+ },
+ {
+  "id": "habit_tracker",
+  "cat": "CALENDAR",
+  "size": "4×2",
+  "min": "4×2",
+  "title": "Habit Tracker",
+  "desc": "Interactive habit streak tracker with row and focus templates."
+ },
+ {
+  "id": "day_timeline",
+  "cat": "CALENDAR",
+  "size": "4×3",
+  "min": "4×2",
+  "title": "Day Timeline",
+  "desc": "Today on a time scale, with free time between events."
+ },
+ {
+  "id": "week_glance",
+  "cat": "CALENDAR",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Week at a Glance",
+  "desc": "This week's events in seven columns."
+ },
+ {
+  "id": "mini_month",
+  "cat": "CALENDAR",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Mini Month",
+  "desc": "A compact month with today ringed and event dots."
+ },
+ {
+  "id": "birthdays",
+  "cat": "CALENDAR",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Birthdays",
+  "desc": "Upcoming birthdays and the age they turn."
+ },
+ {
+  "id": "focus_session",
+  "cat": "CALENDAR",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Focus Session",
+  "desc": "A focus timer with breaks that logs your focused minutes."
+ },
+ {
+  "id": "water",
+  "cat": "CALENDAR",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Water",
+  "desc": "Tap to log a glass of water toward your daily goal."
+ },
+ {
+  "id": "tally",
+  "cat": "CALENDAR",
+  "size": "2×1",
+  "min": "1×1",
+  "title": "Tally Counter",
+  "desc": "Count anything with one tap, toward an optional goal."
+ },
+ {
+  "id": "mood_pixels",
+  "cat": "CALENDAR",
+  "size": "4×3",
+  "min": "4×1",
+  "title": "Mood Pixels",
+  "desc": "Log your mood with one tap and see your year in color."
+ },
+ {
+  "id": "habit_heatmap",
+  "cat": "CALENDAR",
+  "size": "4×2",
+  "min": "4×2",
+  "title": "Habit Heatmap",
+  "desc": "One habit's last 20 weeks as a heatmap, with your streak."
+ },
+ {
+  "id": "photo_frame",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Photo Frame",
+  "desc": "Show a favorite photo in full-bleed, gallery mat, or rounded inset layouts."
+ },
+ {
+  "id": "photo_date",
+  "cat": "PHOTO",
+  "size": "4×2",
+  "min": "4×2",
+  "title": "Photo + Date",
+  "desc": "Pair a selected photo with live time and optional date overlays."
+ },
+ {
+  "id": "polaroid",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Polaroid",
+  "desc": "Photo card with caption-first polaroid layouts for memory highlights."
+ },
+ {
+  "id": "photo_shuffle",
+  "cat": "PHOTO",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Photo Shuffle / Collage",
+  "desc": "Rotate through selected photos or display a 2×2 collage at a glance."
+ },
+ {
+  "id": "photo_calendar",
+  "cat": "PHOTO",
+  "size": "2×3",
+  "min": "2×3",
+  "title": "Photo Calendar",
+  "desc": "A wall calendar with your photo, one per month if you like."
+ },
+ {
+  "id": "film_strip",
+  "cat": "PHOTO",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Film Strip",
+  "desc": "Your photos on a 35mm strip or contact sheet. Tap for the next set."
+ },
+ {
+  "id": "shape_frame",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "1×1",
+  "title": "Shape Frame",
+  "desc": "A photo in a circle, arch, heart, flower or other shape with a glass rim."
+ },
+ {
+  "id": "duotone_art",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Duotone Art",
+  "desc": "Your photo redrawn in the widget's own colors."
+ },
+ {
+  "id": "photo_stack",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Photo Stack",
+  "desc": "Up to 10 prints in a stack. Tap to send the top one to the back."
+ },
+ {
+  "id": "memories",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Memories",
+  "desc": "The photo you took on this day in an earlier year."
+ },
+ {
+  "id": "photo_countdown",
+  "cat": "PHOTO",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Photo Countdown",
+  "desc": "Days to your next trip or big day, over your photo."
+ },
+ {
+  "id": "together",
+  "cat": "PHOTO",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Together",
+  "desc": "Two photos, the days you've been together and your next anniversary."
+ },
+ {
+  "id": "little_one",
+  "cat": "PHOTO",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Little One",
+  "desc": "Your child's or pet's age on their photo, with birthdays and milestones."
+ },
+ {
+  "id": "favourite_people",
+  "cat": "PHOTO",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Favorite People",
+  "desc": "Up to five faces. Tap one to call or message."
+ },
+ {
+  "id": "photo_quote",
+  "cat": "PHOTO",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Photo Quote",
+  "desc": "Your photo with a quote in an elegant serif."
+ },
+ {
+  "id": "quote",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Quote",
+  "desc": "Curated public-domain quotes or your own text in editorial and minimal layouts."
+ },
+ {
+  "id": "daily_intention",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Daily Intention",
+  "desc": "Capture today's intention and evening reflection with one-tap quick edit."
+ },
+ {
+  "id": "custom_text",
+  "cat": "TEXT",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Custom Text",
+  "desc": "Headline, label-body, and emoji-caption text cards for personal messages."
+ },
+ {
+  "id": "quick_note",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Quick Note",
+  "desc": "Tap-to-edit sticky note with fast updates from a lightweight dialog."
+ },
+ {
+  "id": "checklist",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Checklist",
+  "desc": "Interactive checklist with per-item toggles and quick list editing."
+ },
+ {
+  "id": "word_of_the_day",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Word of the Day",
+  "desc": "A new word every day with its meaning and an example. Tap for another."
+ },
+ {
+  "id": "flashcards",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Flashcards",
+  "desc": "Your own deck. Tap to flip, then Know or Again."
+ },
+ {
+  "id": "now_reading",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Now Reading",
+  "desc": "Your current book, page and reading streak. Tap to add pages."
+ },
+ {
+  "id": "doodle",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Doodle",
+  "desc": "A drawing you make in the app, in your widget's ink."
+ },
+ {
+  "id": "pinboard",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Pinboard",
+  "desc": "Two to four sticky notes. Tap one to edit it."
+ },
+ {
+  "id": "one_line_a_day",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "One Line a Day",
+  "desc": "A five-year journal: one line today, and this day in earlier years."
+ },
+ {
+  "id": "gratitude",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Gratitude",
+  "desc": "Three good things a day, with a streak and a filling jar."
+ },
+ {
+  "id": "qr_card",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "QR Card",
+  "desc": "An offline QR code for your Wi-Fi, a link, a contact or text."
+ },
+ {
+  "id": "poem_of_the_day",
+  "cat": "TEXT",
+  "size": "4×2",
+  "min": "4×1",
+  "title": "Poem of the Day",
+  "desc": "A short classic poem or haiku each day. Tap for another."
+ },
+ {
+  "id": "affirmations",
+  "cat": "TEXT",
+  "size": "2×2",
+  "min": "2×1",
+  "title": "Affirmations",
+  "desc": "Calm words in large type, curated or your own. Tap for the next."
+ },
+ {
+  "id": "app_shortcut",
+  "cat": "SHORTCUTS",
+  "size": "1×1",
+  "min": "1×1",
+  "title": "App Shortcut",
+  "desc": "One-tap shortcut to a selected app with icon-first styling."
+ },
+ {
+  "id": "app_grid",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "App Grid",
+  "desc": "Launch up to eight apps from a styled mini grid or dock layout."
+ },
+ {
+  "id": "quick_settings",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Quick Settings",
+  "desc": "Fast access to system panels, alarms, and flashlight toggle."
+ },
+ {
+  "id": "search_pill",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Search Pill",
+  "desc": "A glass search bar with voice search and, when available, Lens."
+ },
+ {
+  "id": "media_remote",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Media Remote",
+  "desc": "Previous, play/pause and next for whatever is playing."
+ },
+ {
+  "id": "sound_controls",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Sound Controls",
+  "desc": "Media volume and ring mode at a tap."
+ },
+ {
+  "id": "torch",
+  "cat": "SHORTCUTS",
+  "size": "1×1",
+  "min": "1×1",
+  "title": "Torch",
+  "desc": "A one-tap flashlight that glows when it's on."
+ },
+ {
+  "id": "app_folder",
+  "cat": "SHORTCUTS",
+  "size": "1×1",
+  "min": "1×1",
+  "title": "App Folder",
+  "desc": "A glass folder that opens a grid of up to 12 apps."
+ },
+ {
+  "id": "quick_actions",
+  "cat": "SHORTCUTS",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Quick Actions",
+  "desc": "Alarm, timer, selfie, scan, call or directions home in one tap."
+ },
+ {
+  "id": "places",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "2×1",
+  "title": "Places",
+  "desc": "Your saved places. Tap one for directions."
+ },
+ {
+  "id": "links",
+  "cat": "SHORTCUTS",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Links",
+  "desc": "Your favorite sites as glass tiles."
+ },
+ {
+  "id": "routine_dock",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Routine Dock",
+  "desc": "A dock whose apps change with the time of day."
+ },
+ {
+  "id": "focus_mode",
+  "cat": "SHORTCUTS",
+  "size": "2×1",
+  "min": "2×1",
+  "title": "Focus Mode",
+  "desc": "Do Not Disturb on or off, until a time you choose."
+ },
+ {
+  "id": "quick_capture",
+  "cat": "SHORTCUTS",
+  "size": "4×1",
+  "min": "4×1",
+  "title": "Quick Capture",
+  "desc": "Tap to jot a note, task or journal line straight away."
+ },
+ {
+  "id": "calculator",
+  "cat": "SHORTCUTS",
+  "size": "3×3",
+  "min": "2×2",
+  "title": "Calculator",
+  "desc": "A glass keypad calculator with a running result."
+ },
+ {
+  "id": "toggle_tile",
+  "cat": "SHORTCUTS",
+  "size": "1×1",
+  "min": "1×1",
+  "title": "Toggle Tile",
+  "desc": "One control per tile: torch, sound, Wi-Fi, Bluetooth, location and more."
+ },
+ {
+  "id": "decision_dice",
+  "cat": "FUN",
+  "size": "2×2",
+  "min": "1×1",
+  "title": "Decision Dice",
+  "desc": "Roll a die, flip a coin or pick from your list."
+ },
+ {
+  "id": "tic_tac_toe",
+  "cat": "FUN",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Tic-Tac-Toe",
+  "desc": "Play noughts and crosses against your phone, right on the home screen."
+ },
+ {
+  "id": "spin_wheel",
+  "cat": "FUN",
+  "size": "2×2",
+  "min": "2×2",
+  "title": "Spin Wheel",
+  "desc": "Spin for yes or no, dinner, a number or your own choices."
+ },
+ {
+  "id": "truth_dare",
+  "cat": "FUN",
+  "size": "4×2",
+  "min": "2×1",
+  "title": "Truth or Dare",
+  "desc": "Party prompts written for the app: family-friendly or for friends."
+ }
+]

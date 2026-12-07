@@ -1,0 +1,66 @@
+<!--meta {
+"order": 3,
+"title": "How to Get Transparent Widgets on Android",
+"description": "Make your Android widgets transparent without losing readability: built-in transparency settings, launcher limits, and the opacity levels that work.",
+"keyword": "transparent widgets android",
+"cluster": "home-screen-design",
+"date": "2026-12-07",
+"hero": "p_glass_clear_tube",
+"lead": "Transparent widgets let your wallpaper do the talking. The catch is that a widget with no background is only readable on the right wallpaper. Here is how to make widgets transparent on Android, and how to choose the right amount of transparency.",
+"answer": "Open the widget's settings (touch and hold the widget, then tap Settings or the pencil icon) and lower its background or opacity slider. Not every widget offers this; Samsung's own widgets have a transparency setting, Google's mostly follow your theme, and third-party widget apps usually let you set opacity per widget. Keep some tint behind text so it stays readable.",
+"faqs": [
+ ["Why can't I make some widgets fully transparent?", "The app that makes the widget decides which settings it offers. Some apps cap transparency so text stays readable, and Samsung notes that since One UI 7 some widgets restrict how transparent they can be."],
+ ["What opacity is best for widgets?", "For text widgets, a tint of roughly 50–80% keeps text readable on most wallpapers. Fully transparent widgets only work on very plain, dark or light wallpapers with strong contrast to the text colour."],
+ ["Do transparent widgets use less battery?", "No. Transparency is a drawing detail; it does not change how often a widget updates, which is what affects battery."],
+ ["How do I make a clock widget transparent?", "Use a clock widget that offers background opacity or a clear style, then pick a text colour that contrasts with the area of the wallpaper behind it."]
+],
+"related": ["glass-widgets-android", "samsung-widget-customization", "match-widgets-to-wallpaper"],
+"cta": {"title": "Set the opacity of every widget", "text": "In GlazeKit each widget you place has its own glass look and opacity, from almost clear to solid, with a live preview over your own wallpaper.", "widgets": ["p_glass_clear_analog", "p_glass_clear_battery"]}
+} -->
+
+<h2>Three ways to get transparent widgets</h2>
+<h3>1. The widget's own settings</h3>
+<p>Many widgets have a background or transparency option. Touch and hold the widget on your home screen and look for <strong>Settings</strong>, a pencil icon or the app's name. Inside, look for words like <em>background</em>, <em>opacity</em>, <em>transparency</em> or <em>style</em>.</p>
+<ul>
+  <li><strong>Samsung (One UI):</strong> Samsung's own widgets (clock, weather, calendar and others) have a background colour and transparency setting in their widget settings. See [[a:samsung-widget-customization|our Samsung widget guide]] for the steps.</li>
+  <li><strong>Pixel:</strong> Google's widgets mostly follow your Material You colours and do not offer a transparency slider.</li>
+  <li><strong>Third-party widget apps:</strong> most offer opacity per widget or per style.</li>
+</ul>
+
+<h3>2. A widget app with transparent or glass styles</h3>
+<p>If the widgets you use do not offer transparency, switch to a widget app that does. Look for an app that lets you set opacity <em>per widget</em>, not just globally, because the right amount depends on where each widget sits on your wallpaper.</p>
+
+<h3>3. Build your own</h3>
+<p>Widget makers such as KWGT let you build a widget with no background at all. It takes longer, but you control every layer. Read [[a:kwgt-alternative|KWGT vs ready-made widget apps]] to decide whether that is worth it for you.</p>
+
+<h2>How much transparency is too much?</h2>
+<p>Readable text needs contrast. Accessibility guidelines (WCAG) recommend a contrast ratio of at least 4.5:1 for normal text. On a fully transparent widget, the contrast depends entirely on what is behind the text, which changes when you change the wallpaper.</p>
+
+[[ws:p_glass_clear_heatmap,p_glass_smoke_heatmap|The same widget in a clear look and a smoky look. The smoky tint keeps every label readable on more wallpapers.]]
+
+<div class="table-wrap"><table>
+  <thead><tr><th>Background</th><th>Works for</th><th>Risk</th></tr></thead>
+  <tbody>
+    <tr><td>0% (no background)</td><td>Big clocks on a plain, dark wallpaper</td><td>Unreadable on busy or mixed wallpapers</td></tr>
+    <tr><td>20–40%</td><td>Large text, simple wallpapers</td><td>Small labels get lost</td></tr>
+    <tr><td>50–80%</td><td>Most widgets on most wallpapers</td><td>Low: the tint acts as a scrim</td></tr>
+    <tr><td>90–100%</td><td>Dense widgets (calendars, lists)</td><td>Looks heavy; wallpaper hidden</td></tr>
+  </tbody>
+</table></div>
+
+[[cta]]
+
+<h2>Tips for transparent widgets that look intentional</h2>
+<ol>
+  <li><strong>Use transparency for big things.</strong> A large clock or date can float on the wallpaper; a calendar grid or a to-do list needs a background.</li>
+  <li><strong>Place text over calm areas.</strong> Skies, gradients and out-of-focus areas are ideal.</li>
+  <li><strong>Add a subtle shadow.</strong> If the app offers a text shadow or a rim, it rescues readability on mixed wallpapers.</li>
+  <li><strong>Pick a text colour from the wallpaper.</strong> A light tone of the wallpaper's main colour often looks better than pure white.</li>
+  <li><strong>Test at night.</strong> Dark mode can flip text colours and break a setup that looked fine in the day.</li>
+</ol>
+
+<h2>Transparent vs glass widgets</h2>
+<p>Transparent widgets remove the background; glass widgets keep a translucent, tinted background with a highlight and rim. Glass is more forgiving because the tint guarantees some contrast. If transparent widgets keep failing you on certain wallpapers, a light glass look is the compromise. Learn more in [[a:glass-widgets-android|how glass widgets work on Android]].</p>
+
+<h2>Why your launcher may still show a box</h2>
+<p>Some launchers draw a shape or a shadow around widgets, and some add padding. If you still see a box after setting a widget to transparent, check your launcher's settings for widget padding or "widget background" options, and try resizing the widget so its content fills the cell. On many phones the launcher also rounds widget corners to match the system style.</p>

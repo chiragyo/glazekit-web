@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moon Phase Widget for Android: Track the Moon Offline | GlazeKit</title>
+<meta name="description" content="Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.">
+<link rel="canonical" href="https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060606">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GlazeKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Moon Phase Widget for Android: Track the Moon Offline | GlazeKit">
+<meta property="og:description" content="Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.">
+<meta property="og:url" content="https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/">
+<meta property="og:image" content="https://chiragyo.github.io/glazekit-web/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GlazeKit glass widgets on an Android home screen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/glazekit-web/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/glazekit-web/assets/icon.png">
+<link rel="alternate" type="application/rss+xml" title="GlazeKit guides" href="https://chiragyo.github.io/glazekit-web/blog/feed.xml">
+<link rel="preload" href="/glazekit-web/assets/fonts/bebas-neue-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/glazekit-web/assets/site.css?v=2026-12-07">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/glazekit-web/assets/site.js?v=2026-12-07" defer></script>
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:modified_time" content="2026-12-07">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Moon Phase Widget for Android: Track the Moon Offline","description":"Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.","mainEntityOfPage":"https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/","url":"https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://chiragyo.github.io/glazekit-web/assets/img/w/k_moon_calendar.webp","https://chiragyo.github.io/glazekit-web/assets/og-image.jpg"],"author":{"@type":"Person","name":"Chirag Prajapati","url":"https://chiragyo.github.io/glazekit-web/"},"publisher":{"@type":"Organization","name":"Mrityonjaya Games","url":"https://chiragyo.github.io/glazekit-web/","logo":"https://chiragyo.github.io/glazekit-web/assets/icon-512.png","email":"team.mrityonjayagames@gmail.com"},"keywords":"moon phase widget android","articleSection":"Sun, moon & sky","inLanguage":"en","about":{"@type":"MobileApplication","name":"GlazeKit","operatingSystem":"Android","url":"https://chiragyo.github.io/glazekit-web/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glazekit-web/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://chiragyo.github.io/glazekit-web/blog/"},{"@type":"ListItem","position":3,"name":"Sun, moon & sky","item":"https://chiragyo.github.io/glazekit-web/blog/topics/sun-moon-sky/"},{"@type":"ListItem","position":4,"name":"Moon Phase Widget for Android: Track the Moon Offline"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does a moon phase widget need internet or GPS?","acceptedAnswer":{"@type":"Answer","text":"No. The phase depends only on the date and time. Moonrise and moonset depend on your location, which can come from a city you choose instead of GPS."}},{"@type":"Question","name":"How long is a lunar cycle?","acceptedAnswer":{"@type":"Answer","text":"The synodic month, from one new moon to the next, averages about 29.53 days. That is why full moons drift by a day or two each calendar month."}},{"@type":"Question","name":"What does illumination percentage mean?","acceptedAnswer":{"@type":"Answer","text":"It is the share of the moon's visible disc that is lit by the sun. A full moon is close to 100%, a quarter moon about 50%, a new moon close to 0%."}},{"@type":"Question","name":"Why is the moon sometimes up in the daytime?","acceptedAnswer":{"@type":"Answer","text":"The moon rises about 50 minutes later each day on average, so for much of its cycle it is above the horizon during daylight."}}]}</script>
+</head>
+<body class="is-article">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30">GlazeKit</a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="nav-link" href="/glazekit-web/widgets/">Widgets</a><a class="nav-link" href="/glazekit-web/#looks">Glass looks</a><a class="nav-link" href="/glazekit-web/blog/" aria-current="page">Guides</a><a class="nav-link" href="/glazekit-web/#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap article-wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/glazekit-web/">Home</a></li><li><a href="/glazekit-web/blog/">Guides</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></li><li aria-current="page">Moon Phase Widget for Android: Track the Moon Offline</li></ol></nav>
+<article class="article">
+  <header class="art-head">
+    <p class="eyebrow"><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></p>
+    <h1>Moon Phase Widget for Android: Track the Moon Offline</h1>
+    <p class="art-lead">The moon's phase is pure astronomy, which means your phone can calculate it exactly without the internet. A moon phase widget puts tonight's moon, its brightness and the next full moon on your home screen. Here is what to look for and how to read it.</p>
+    <p class="art-meta">By Chirag Prajapati, developer of GlazeKit · <time datetime="2026-12-07">7 December 2026</time> · 3 min read</p>
+  </header>
+  <figure class="wall art-hero"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_moon_calendar.webp" width="624" height="528" alt="Moon Calendar widget from GlazeKit" fetchpriority="high"></div></figure>
+  <div class="answer" role="note"><p class="answer-h">Quick answer</p><p>A moon phase widget calculates tonight's phase and illumination on your phone from the date and time, and can show moonrise and moonset for your chosen city, the next full and new moon, and a calendar of the month's phases. It needs no internet connection, because the moon's cycle (about 29.5 days) is predictable.</p></div>
+  <div class="art-grid">
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#how-moon-phase-widgets-work">How moon phase widgets work</a></li><li><a href="#the-eight-phases">The eight phases</a></li><li><a href="#what-a-good-moon-widget-shows">What a good moon widget shows</a></li><li><a href="#the-moon-every-night-offline">The moon, every night, offline</a></li><li><a href="#who-uses-moon-widgets">Who uses moon widgets</a></li><li><a href="#tips">Tips</a></li></ol></nav>
+    <div class="prose">
+<h2 id="how-moon-phase-widgets-work">How moon phase widgets work</h2>
+<p>The moon's position relative to the sun and Earth follows well-known orbital formulas. From the current date and time, your phone can calculate how much of the moon is lit and whether it is waxing (growing) or waning (shrinking). That is why a good moon widget works in airplane mode.</p>
+<p>Two things depend on where you are: <strong>moonrise and moonset times</strong>, and which way the lit side appears (in the southern hemisphere the moon looks flipped compared to the north). Widgets get your location from GPS or, more privately, from a city you pick.</p>
+
+<h2 id="the-eight-phases">The eight phases</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Phase</th><th>Illumination</th><th>When to see it</th></tr></thead>
+  <tbody>
+    <tr><td>New moon</td><td>~0%</td><td>Not visible; darkest skies</td></tr>
+    <tr><td>Waxing crescent</td><td>1–49%</td><td>Evening, after sunset, in the west</td></tr>
+    <tr><td>First quarter</td><td>~50%</td><td>Afternoon and evening</td></tr>
+    <tr><td>Waxing gibbous</td><td>51–99%</td><td>Most of the evening and night</td></tr>
+    <tr><td>Full moon</td><td>~100%</td><td>All night, rising around sunset</td></tr>
+    <tr><td>Waning gibbous</td><td>99–51%</td><td>Late evening to morning</td></tr>
+    <tr><td>Last quarter</td><td>~50%</td><td>After midnight and in the morning</td></tr>
+    <tr><td>Waning crescent</td><td>49–1%</td><td>Before sunrise, in the east</td></tr>
+  </tbody>
+</table></div>
+
+<figure class="wall single"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_moon_calendar.webp" width="624" height="528" alt="Moon Calendar widget from GlazeKit" loading="lazy" decoding="async"></div><figcaption>A moon calendar widget: tonight's waning crescent with its illumination, rise and set times, and the next nights as rendered discs.</figcaption></figure>
+
+<h2 id="what-a-good-moon-widget-shows">What a good moon widget shows</h2>
+<ul>
+  <li><strong>Tonight's phase</strong> as a rendered moon, not just an icon.</li>
+  <li><strong>Illumination %</strong> and whether it is waxing or waning.</li>
+  <li><strong>Moonrise and moonset</strong> for your city.</li>
+  <li><strong>Next full and new moon</strong> dates.</li>
+  <li><strong>A month or two-week view</strong> for planning night photography, fishing, gardening by the moon or stargazing.</li>
+</ul>
+
+<aside class="cta-box" aria-label="Get GlazeKit">
+  <div class="cta-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_moon_calendar.webp" width="624" height="528" alt="Moon Calendar widget from GlazeKit" loading="lazy" decoding="async"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_moon.webp" width="624" height="344" alt="Sun &amp; Moon widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+  <div class="cta-copy">
+    <p class="eyebrow">Try it on your phone</p>
+    <h2 class="cta-title" id="the-moon-every-night-offline">The moon, every night, offline</h2>
+    <p>GlazeKit's Moon Calendar shows every night of the month as a rendered disc, and Sun & Moon shows tonight's phase, illumination and next full moon for your city.</p>
+    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Darticle-moon-phase-widget-android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get GlazeKit on Google Play</a>
+    <p class="cta-note">One-time purchase · No ads · No subscription · Android 8.0+</p>
+  </div>
+</aside>
+
+<h2 id="who-uses-moon-widgets">Who uses moon widgets</h2>
+<ul>
+  <li><strong>Stargazers:</strong> plan around the new moon for the darkest skies. A night-sky widget adds which planets are visible.</li>
+  <li><strong>Photographers:</strong> a full moon rising at sunset is a classic shot; combine with a <a href="/glazekit-web/blog/golden-hour-widget/">golden hour widget</a>.</li>
+  <li><strong>Lunar calendars:</strong> many religious and cultural calendars follow the moon. A calendar-systems widget can show the Hijri, Hebrew or Chinese date alongside.</li>
+  <li><strong>Anyone who likes a beautiful sky:</strong> a moon widget on a dark wallpaper is simply lovely. See <a href="/glazekit-web/blog/dark-android-home-screen/">dark home screen ideas</a>.</li>
+</ul>
+
+<h2 id="tips">Tips</h2>
+<ol>
+  <li>Pick your city, not just a time zone, so rise and set times are right.</li>
+  <li>Use a 4×2 widget if you want both tonight's moon and the coming nights.</li>
+  <li>Pair it with a sunrise and sunset widget to see the whole sky's schedule: <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">sunrise and sunset widgets</a>.</li>
+</ol>
+
+<section class="art-faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Does a moon phase widget need internet or GPS?</summary><p>No. The phase depends only on the date and time. Moonrise and moonset depend on your location, which can come from a city you choose instead of GPS.</p></details><details><summary>How long is a lunar cycle?</summary><p>The synodic month, from one new moon to the next, averages about 29.53 days. That is why full moons drift by a day or two each calendar month.</p></details><details><summary>What does illumination percentage mean?</summary><p>It is the share of the moon's visible disc that is lit by the sun. A full moon is close to 100%, a quarter moon about 50%, a new moon close to 0%.</p></details><details><summary>Why is the moon sometimes up in the daytime?</summary><p>The moon rises about 50 minutes later each day on average, so for much of its cycle it is above the horizon during daylight.</p></details></section>
+    </div>
+  </div>
+</article>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h" class="h3">Keep reading</h2><div class="post-grid"><article class="post-card" data-search="sunrise and sunset widget for android: daylight at a glance see sunrise, sunset, day length and daylight change on your android home screen. how sunrise is defined, why it shifts, and widgets that track it offline. sunrise sunset widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_moon.webp" width="624" height="344" alt="Sun &amp; Moon widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Sunrise and Sunset Widget for Android: Daylight at a Glance</h3><p>See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.</p></div>
+  </a>
+</article><article class="post-card" data-search="golden hour widget: when is golden hour today? when is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your android home screen. golden hour widget sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/golden-hour-widget/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_golden_hour.webp" width="304" height="344" alt="Golden Hour widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Golden Hour Widget: When Is Golden Hour Today?</h3><p>When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.</p></div>
+  </a>
+</article><article class="post-card" data-search="dark android home screen ideas: widgets for black wallpapers dark android home screen ideas: black and near-black wallpapers, widgets that glow without glaring, accent colours that work, and setups for night use. dark android home screen ideas home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/dark-android-home-screen/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/p_glass_smoke_tube.webp" width="624" height="344" alt="Clock widget in the Smoke glass look" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>Dark Android Home Screen Ideas: Widgets for Black Wallpapers</h3><p>Dark Android home screen ideas: black and near-black wallpapers, widgets that glow without glaring, accent colours that work, and setups for night use.</p></div>
+  </a>
+</article></div></section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30" loading="lazy">GlazeKit</a>
+        <p>114 glass home screen widgets for Android. One-time purchase, no ads, no account.</p>
+        <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Google Play</a>
+      </div>
+      <nav aria-label="Widgets"><h2>Widgets</h2><ul><li><a href="/glazekit-web/widgets/#clock">Clock & Date</a></li><li><a href="/glazekit-web/widgets/#world">World & Sky</a></li><li><a href="/glazekit-web/widgets/#battery">Battery & Device</a></li><li><a href="/glazekit-web/widgets/#calendar">Calendar & Productivity</a></li><li><a href="/glazekit-web/widgets/#photo">Photo & Memories</a></li><li><a href="/glazekit-web/widgets/#text">Text & Notes</a></li><li><a href="/glazekit-web/widgets/#shortcuts">Shortcuts & Tools</a></li><li><a href="/glazekit-web/widgets/#fun">Fun & Games</a></li></ul></nav>
+      <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="/glazekit-web/blog/">All guides</a></li><li><a href="/glazekit-web/blog/topics/home-screen-design/">Home screen design</a></li><li><a href="/glazekit-web/blog/topics/widget-guides/">Widget guides & fixes</a></li><li><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks & time</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon & sky</a></li><li><a href="/glazekit-web/blog/topics/everyday-widgets/">Everyday widgets</a></li></ul></nav>
+      <nav aria-label="About"><h2>About</h2><ul>
+        <li><a href="/glazekit-web/#faq">FAQ</a></li>
+        <li><a href="/glazekit-web/privacy/">Privacy Policy</a></li>
+        <li><a href="/glazekit-web/terms/">Terms &amp; Conditions</a></li>
+        <li><a href="mailto:team.mrityonjayagames@gmail.com">Support</a></li>
+        <li><a href="/glazekit-web/blog/feed.xml">RSS feed</a></li>
+      </ul></nav>
+    </div>
+    <p class="fine">© 2026 Chirag Prajapati. Made in Ahmedabad, India. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

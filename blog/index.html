@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Android Widget Guides: Home Screen Setup, Fixes &amp; Ideas | GlazeKit</title>
+<meta name="description" content="Practical guides to Android home screen widgets: add, resize and fix widgets, plus aesthetic, minimalist and dark setup ideas.">
+<link rel="canonical" href="https://chiragyo.github.io/glazekit-web/blog/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060606">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlazeKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Android Widget Guides: Home Screen Setup, Fixes &amp; Ideas | GlazeKit">
+<meta property="og:description" content="Practical guides to Android home screen widgets: add, resize and fix widgets, plus aesthetic, minimalist and dark setup ideas.">
+<meta property="og:url" content="https://chiragyo.github.io/glazekit-web/blog/">
+<meta property="og:image" content="https://chiragyo.github.io/glazekit-web/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GlazeKit glass widgets on an Android home screen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/glazekit-web/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/glazekit-web/assets/icon.png">
+<link rel="alternate" type="application/rss+xml" title="GlazeKit guides" href="https://chiragyo.github.io/glazekit-web/blog/feed.xml">
+<link rel="preload" href="/glazekit-web/assets/fonts/bebas-neue-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/glazekit-web/assets/site.css?v=2026-12-07">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/glazekit-web/assets/site.js?v=2026-12-07" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glazekit-web/"},{"@type":"ListItem","position":2,"name":"Guides"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"GlazeKit guides","url":"https://chiragyo.github.io/glazekit-web/blog/","hasPart":[{"@type":"BlogPosting","headline":"How to Make an Aesthetic Android Home Screen","url":"https://chiragyo.github.io/glazekit-web/blog/aesthetic-android-home-screen/"},{"@type":"BlogPosting","headline":"Glass Widgets on Android: How the Glassmorphism Look Works","url":"https://chiragyo.github.io/glazekit-web/blog/glass-widgets-android/"},{"@type":"BlogPosting","headline":"How to Get Transparent Widgets on Android","url":"https://chiragyo.github.io/glazekit-web/blog/transparent-widgets-android/"},{"@type":"BlogPosting","headline":"Minimalist Android Home Screen: 9 Rules for a Calm Setup","url":"https://chiragyo.github.io/glazekit-web/blog/minimalist-android-home-screen/"},{"@type":"BlogPosting","headline":"Dark Android Home Screen Ideas: Widgets for Black Wallpapers","url":"https://chiragyo.github.io/glazekit-web/blog/dark-android-home-screen/"},{"@type":"BlogPosting","headline":"How to Match Widgets to Your Wallpaper","url":"https://chiragyo.github.io/glazekit-web/blog/match-widgets-to-wallpaper/"},{"@type":"BlogPosting","headline":"Android Home Screen Layout Ideas: 7 Grid Plans","url":"https://chiragyo.github.io/glazekit-web/blog/android-home-screen-layout-ideas/"},{"@type":"BlogPosting","headline":"How to Add Widgets on Android: Pixel, Samsung, Xiaomi & More","url":"https://chiragyo.github.io/glazekit-web/blog/how-to-add-widgets-android/"},{"@type":"BlogPosting","headline":"How to Resize Widgets on Android (and When You Can't)","url":"https://chiragyo.github.io/glazekit-web/blog/how-to-resize-widgets-android/"},{"@type":"BlogPosting","headline":"Customize Widgets on Samsung Galaxy (One UI)","url":"https://chiragyo.github.io/glazekit-web/blog/samsung-widget-customization/"},{"@type":"BlogPosting","headline":"Android Widgets Not Updating? 9 Fixes That Work","url":"https://chiragyo.github.io/glazekit-web/blog/android-widgets-not-updating/"},{"@type":"BlogPosting","headline":"Do Widgets Drain Battery on Android? What Actually Uses Power","url":"https://chiragyo.github.io/glazekit-web/blog/do-widgets-drain-battery/"},{"@type":"BlogPosting","headline":"KWGT Alternative: Widget Maker vs Ready-Made Widget App","url":"https://chiragyo.github.io/glazekit-web/blog/kwgt-alternative/"},{"@type":"BlogPosting","headline":"Clock Widgets for Android: 10 Styles Worth Your Home Screen","url":"https://chiragyo.github.io/glazekit-web/blog/clock-widget-android/"},{"@type":"BlogPosting","headline":"Word Clock Widget for Android: Tell Time in Words","url":"https://chiragyo.github.io/glazekit-web/blog/word-clock-widget-android/"},{"@type":"BlogPosting","headline":"World Clock Widget for Android: Time Zones at a Glance","url":"https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/"},{"@type":"BlogPosting","headline":"Countdown Widget for Android: Trips, Exams and Big Days","url":"https://chiragyo.github.io/glazekit-web/blog/countdown-widget-android/"},{"@type":"BlogPosting","headline":"Moon Phase Widget for Android: Track the Moon Offline","url":"https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/"},{"@type":"BlogPosting","headline":"Golden Hour Widget: When Is Golden Hour Today?","url":"https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/"},{"@type":"BlogPosting","headline":"Prayer Times Widget for Android: Offline, With Methods Explained","url":"https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/"},{"@type":"BlogPosting","headline":"Sunrise and Sunset Widget for Android: Daylight at a Glance","url":"https://chiragyo.github.io/glazekit-web/blog/sunrise-sunset-widget-android/"},{"@type":"BlogPosting","headline":"Habit Tracker Widget for Android: Build Streaks From Home","url":"https://chiragyo.github.io/glazekit-web/blog/habit-tracker-widget-android/"},{"@type":"BlogPosting","headline":"Battery Widget for Android: Percentage, Health and 80% Alerts","url":"https://chiragyo.github.io/glazekit-web/blog/battery-widget-android/"},{"@type":"BlogPosting","headline":"Photo Widget for Android: Frames, Collages and Memories","url":"https://chiragyo.github.io/glazekit-web/blog/photo-widget-android/"},{"@type":"BlogPosting","headline":"Notes Widget for Android: Sticky Notes and Checklists","url":"https://chiragyo.github.io/glazekit-web/blog/notes-widget-android/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30">GlazeKit</a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="nav-link" href="/glazekit-web/widgets/">Widgets</a><a class="nav-link" href="/glazekit-web/#looks">Glass looks</a><a class="nav-link" href="/glazekit-web/blog/" aria-current="page">Guides</a><a class="nav-link" href="/glazekit-web/#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/glazekit-web/">Home</a></li><li aria-current="page">Guides</li></ol></nav>
+<header class="hub-head">
+  <p class="eyebrow">GlazeKit guides</p>
+  <h1 class="display">Android widget <span class="y">guides</span></h1>
+  <p class="lead">Practical, tested guides to Android home screen widgets: how to add, resize and fix them, and how to
+  build a calm, good-looking setup that is useful at a glance. 25 guides in 5 topics.</p>
+  <div class="search-row">
+    <label class="search"><span class="sr-only">Search guides</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" id="q" placeholder="Search guides, e.g. resize, moon, Samsung" autocomplete="off" data-search-input=".post-card">
+    </label>
+    <div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-filter="" aria-pressed="true">All</button><button type="button" class="chip" data-filter="home-screen-design" aria-pressed="false">Home screen design</button><button type="button" class="chip" data-filter="widget-guides" aria-pressed="false">Widget guides &amp; fixes</button><button type="button" class="chip" data-filter="clocks-and-time" aria-pressed="false">Clocks &amp; time</button><button type="button" class="chip" data-filter="sun-moon-sky" aria-pressed="false">Sun, moon &amp; sky</button><button type="button" class="chip" data-filter="everyday-widgets" aria-pressed="false">Everyday widgets</button></div>
+  </div>
+  <p class="search-empty" hidden>No guide matches that search. Try a shorter word.</p>
+</header>
+<section class="cluster" data-cluster-section="home-screen-design" aria-labelledby="c-home-screen-design">
+  <div class="cluster-head"><h2 id="c-home-screen-design" class="h3"><a href="/glazekit-web/blog/topics/home-screen-design/">Home screen design</a></h2><p>Aesthetic, minimalist and dark Android setups: layouts, colour and glass widgets that stay readable.</p></div>
+  <div class="post-grid"><article class="post-card" data-search="how to make an aesthetic android home screen a step-by-step guide to an aesthetic android home screen: pick a wallpaper, set a palette, choose a few good widgets and lay them out on a calm grid. aesthetic android home screen home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/aesthetic-android-home-screen/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/p_glass_amethyst_tube.webp" width="624" height="344" alt="Clock widget in the Amethyst glass look" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 4 min read</p>
+    <h3>How to Make an Aesthetic Android Home Screen</h3><p>A step-by-step guide to an aesthetic Android home screen: pick a wallpaper, set a palette, choose a few good widgets and lay them out on a calm grid.</p></div>
+  </a>
+</article><article class="post-card" data-search="glass widgets on android: how the glassmorphism look works what glass (glassmorphism) widgets are, why android widgets can&#x27;t truly blur your wallpaper, and how to get a glass look that stays readable. glass widgets android home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/glass-widgets-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/p_glass_crystal_tube.webp" width="624" height="344" alt="Clock widget in the Crystal glass look" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>Glass Widgets on Android: How the Glassmorphism Look Works</h3><p>What glass (glassmorphism) widgets are, why Android widgets can&#x27;t truly blur your wallpaper, and how to get a glass look that stays readable.</p></div>
+  </a>
+</article><article class="post-card" data-search="how to get transparent widgets on android make your android widgets transparent without losing readability: built-in transparency settings, launcher limits, and the opacity levels that work. transparent widgets android home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/transparent-widgets-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/p_glass_clear_tube.webp" width="624" height="344" alt="Clock widget in the Clear glass look" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>How to Get Transparent Widgets on Android</h3><p>Make your Android widgets transparent without losing readability: built-in transparency settings, launcher limits, and the opacity levels that work.</p></div>
+  </a>
+</article><article class="post-card" data-search="minimalist android home screen: 9 rules for a calm setup nine practical rules for a minimalist android home screen: fewer icons, one focal widget, monochrome colour and a layout that keeps you off your phone. minimalist android home screen home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/minimalist-android-home-screen/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_layered_date.webp" width="624" height="344" alt="Layered Date widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>Minimalist Android Home Screen: 9 Rules for a Calm Setup</h3><p>Nine practical rules for a minimalist Android home screen: fewer icons, one focal widget, monochrome colour and a layout that keeps you off your phone.</p></div>
+  </a>
+</article><article class="post-card" data-search="dark android home screen ideas: widgets for black wallpapers dark android home screen ideas: black and near-black wallpapers, widgets that glow without glaring, accent colours that work, and setups for night use. dark android home screen ideas home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/dark-android-home-screen/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/p_glass_smoke_tube.webp" width="624" height="344" alt="Clock widget in the Smoke glass look" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>Dark Android Home Screen Ideas: Widgets for Black Wallpapers</h3><p>Dark Android home screen ideas: black and near-black wallpapers, widgets that glow without glaring, accent colours that work, and setups for night use.</p></div>
+  </a>
+</article><article class="post-card" data-search="how to match widgets to your wallpaper match your android widgets to your wallpaper: pull a palette from the image, choose the right widget tint and accent, and keep text readable. match widgets to wallpaper home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/match-widgets-to-wallpaper/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/p_glass_emerald_tube.webp" width="624" height="344" alt="Clock widget in the Emerald glass look" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>How to Match Widgets to Your Wallpaper</h3><p>Match your Android widgets to your wallpaper: pull a palette from the image, choose the right widget tint and accent, and keep text readable.</p></div>
+  </a>
+</article><article class="post-card" data-search="android home screen layout ideas: 7 grid plans seven android home screen layout ideas with exact widget sizes for a 4×5 or 4×6 grid: focus, planner, photo, traveller, student, night and gamer setups. android home screen layout ideas home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/android-home-screen-layout-ideas/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_day_night_map.webp" width="624" height="344" alt="Day &amp; Night Map widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>Android Home Screen Layout Ideas: 7 Grid Plans</h3><p>Seven Android home screen layout ideas with exact widget sizes for a 4×5 or 4×6 grid: focus, planner, photo, traveller, student, night and gamer setups.</p></div>
+  </a>
+</article></div>
+</section><section class="cluster" data-cluster-section="widget-guides" aria-labelledby="c-widget-guides">
+  <div class="cluster-head"><h2 id="c-widget-guides" class="h3"><a href="/glazekit-web/blog/topics/widget-guides/">Widget guides &amp; fixes</a></h2><p>Adding, resizing and fixing Android widgets on Pixel, Samsung, Xiaomi, vivo and other launchers.</p></div>
+  <div class="post-grid"><article class="post-card" data-search="how to add widgets on android: pixel, samsung, xiaomi &amp; more how to add widgets to your android home screen on pixel, samsung, xiaomi, oneplus, vivo and other launchers, plus what to do when a widget won&#x27;t add. how to add widgets on android widget guides &amp; fixes" data-cluster="widget-guides">
+  <a href="/glazekit-web/blog/how-to-add-widgets-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_clock_day.webp" width="624" height="344" alt="Clock + Day widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Widget guides &amp; fixes · 3 min read</p>
+    <h3>How to Add Widgets on Android: Pixel, Samsung, Xiaomi &amp; More</h3><p>How to add widgets to your Android home screen on Pixel, Samsung, Xiaomi, OnePlus, vivo and other launchers, plus what to do when a widget won&#x27;t add.</p></div>
+  </a>
+</article><article class="post-card" data-search="how to resize widgets on android (and when you can&#x27;t) resize android widgets on pixel, samsung and other launchers, and fix widgets that won&#x27;t resize, look cropped or leave gaps because of launcher padding. how to resize widgets on android widget guides &amp; fixes" data-cluster="widget-guides">
+  <a href="/glazekit-web/blog/how-to-resize-widgets-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_hero_clock.webp" width="304" height="344" alt="Hero Clock widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Widget guides &amp; fixes · 3 min read</p>
+    <h3>How to Resize Widgets on Android (and When You Can&#x27;t)</h3><p>Resize Android widgets on Pixel, Samsung and other launchers, and fix widgets that won&#x27;t resize, look cropped or leave gaps because of launcher padding.</p></div>
+  </a>
+</article><article class="post-card" data-search="customize widgets on samsung galaxy (one ui) customize widgets on a samsung galaxy: add and resize them, create widget stacks, change transparency and colour, adjust the grid and fix one ui quirks. customize widgets samsung widget guides &amp; fixes" data-cluster="widget-guides">
+  <a href="/glazekit-web/blog/samsung-widget-customization/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_battery_clock.webp" width="624" height="160" alt="Battery + Clock widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Widget guides &amp; fixes · 3 min read</p>
+    <h3>Customize Widgets on Samsung Galaxy (One UI)</h3><p>Customize widgets on a Samsung Galaxy: add and resize them, create widget stacks, change transparency and colour, adjust the grid and fix One UI quirks.</p></div>
+  </a>
+</article><article class="post-card" data-search="android widgets not updating? 9 fixes that work android widgets not updating, frozen or blank? fix battery optimisation, background limits, permissions and launcher issues on pixel, samsung, xiaomi and more. android widgets not updating widget guides &amp; fixes" data-cluster="widget-guides">
+  <a href="/glazekit-web/blog/android-widgets-not-updating/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_next_alarm.webp" width="304" height="344" alt="Next Alarm widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Widget guides &amp; fixes · 3 min read</p>
+    <h3>Android Widgets Not Updating? 9 Fixes That Work</h3><p>Android widgets not updating, frozen or blank? Fix battery optimisation, background limits, permissions and launcher issues on Pixel, Samsung, Xiaomi and more.</p></div>
+  </a>
+</article><article class="post-card" data-search="do widgets drain battery on android? what actually uses power do android widgets drain battery? what really costs power (network, location, frequent wake-ups), what doesn&#x27;t, and how to spot a battery-hungry widget. do widgets drain battery android widget guides &amp; fixes" data-cluster="widget-guides">
+  <a href="/glazekit-web/blog/do-widgets-drain-battery/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_device_dashboard.webp" width="624" height="344" alt="Device Dashboard widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Widget guides &amp; fixes · 3 min read</p>
+    <h3>Do Widgets Drain Battery on Android? What Actually Uses Power</h3><p>Do Android widgets drain battery? What really costs power (network, location, frequent wake-ups), what doesn&#x27;t, and how to spot a battery-hungry widget.</p></div>
+  </a>
+</article><article class="post-card" data-search="kwgt alternative: widget maker vs ready-made widget app looking for a kwgt alternative? compare a widget maker like kwgt with ready-made widget apps on setup time, flexibility, data, polish and price. kwgt alternative widget guides &amp; fixes" data-cluster="widget-guides">
+  <a href="/glazekit-web/blog/kwgt-alternative/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_orbit_clock.webp" width="304" height="344" alt="Orbit Clock widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Widget guides &amp; fixes · 3 min read</p>
+    <h3>KWGT Alternative: Widget Maker vs Ready-Made Widget App</h3><p>Looking for a KWGT alternative? Compare a widget maker like KWGT with ready-made widget apps on setup time, flexibility, data, polish and price.</p></div>
+  </a>
+</article></div>
+</section><section class="cluster" data-cluster-section="clocks-and-time" aria-labelledby="c-clocks-and-time">
+  <div class="cluster-head"><h2 id="c-clocks-and-time" class="h3"><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks &amp; time</a></h2><p>Clock, word clock, world clock and countdown widgets, and how to choose between them.</p></div>
+  <div class="post-grid"><article class="post-card" data-search="clock widgets for android: 10 styles worth your home screen ten clock widget styles for android, from display-font and analog to word, orbit and dual-time clocks, with tips on size, readability and battery. clock widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/clock-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/c_display_tube.webp" width="624" height="344" alt="Display Clock widget, tube design" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>Clock Widgets for Android: 10 Styles Worth Your Home Screen</h3><p>Ten clock widget styles for Android, from display-font and analog to word, orbit and dual-time clocks, with tips on size, readability and battery.</p></div>
+  </a>
+</article><article class="post-card" data-search="word clock widget for android: tell time in words what a word clock widget is, how it rounds time to five minutes, how to read the letter grid, and how to style one for an android home screen. word clock widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/word-clock-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_word_clock.webp" width="304" height="344" alt="Word Clock widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>Word Clock Widget for Android: Tell Time in Words</h3><p>What a word clock widget is, how it rounds time to five minutes, how to read the letter grid, and how to style one for an Android home screen.</p></div>
+  </a>
+</article><article class="post-card" data-search="world clock widget for android: time zones at a glance use a world clock widget on android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map. world clock widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/world-clock-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_meeting_planner.webp" width="624" height="344" alt="Meeting Planner widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>World Clock Widget for Android: Time Zones at a Glance</h3><p>Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.</p></div>
+  </a>
+</article><article class="post-card" data-search="countdown widget for android: trips, exams and big days count down to a trip, exam, wedding or birthday with an android countdown widget: types of countdowns, setup tips and ideas for days-since counters. countdown widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/countdown-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_event_countdown.webp" width="304" height="344" alt="Event Countdown widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>Countdown Widget for Android: Trips, Exams and Big Days</h3><p>Count down to a trip, exam, wedding or birthday with an Android countdown widget: types of countdowns, setup tips and ideas for days-since counters.</p></div>
+  </a>
+</article></div>
+</section><section class="cluster" data-cluster-section="sun-moon-sky" aria-labelledby="c-sun-moon-sky">
+  <div class="cluster-head"><h2 id="c-sun-moon-sky" class="h3"><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></h2><p>Moon phases, golden hour, sunrise, sunset and prayer times, computed on your phone.</p></div>
+  <div class="post-grid"><article class="post-card" data-search="moon phase widget for android: track the moon offline track the moon from your android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon. moon phase widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/moon-phase-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_moon_calendar.webp" width="624" height="528" alt="Moon Calendar widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Moon Phase Widget for Android: Track the Moon Offline</h3><p>Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.</p></div>
+  </a>
+</article><article class="post-card" data-search="golden hour widget: when is golden hour today? when is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your android home screen. golden hour widget sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/golden-hour-widget/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_golden_hour.webp" width="304" height="344" alt="Golden Hour widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Golden Hour Widget: When Is Golden Hour Today?</h3><p>When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.</p></div>
+  </a>
+</article><article class="post-card" data-search="prayer times widget for android: offline, with methods explained an offline prayer times widget for android: how fajr, asr and isha are calculated, the mwl, isna, egyptian, karachi and umm al-qura methods, and hanafi asr. prayer times widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/prayer-times-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_prayer_times.webp" width="624" height="160" alt="Prayer Times widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Prayer Times Widget for Android: Offline, With Methods Explained</h3><p>An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.</p></div>
+  </a>
+</article><article class="post-card" data-search="sunrise and sunset widget for android: daylight at a glance see sunrise, sunset, day length and daylight change on your android home screen. how sunrise is defined, why it shifts, and widgets that track it offline. sunrise sunset widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_moon.webp" width="624" height="344" alt="Sun &amp; Moon widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Sunrise and Sunset Widget for Android: Daylight at a Glance</h3><p>See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.</p></div>
+  </a>
+</article></div>
+</section><section class="cluster" data-cluster-section="everyday-widgets" aria-labelledby="c-everyday-widgets">
+  <div class="cluster-head"><h2 id="c-everyday-widgets" class="h3"><a href="/glazekit-web/blog/topics/everyday-widgets/">Everyday widgets</a></h2><p>Habits, notes, photos and battery widgets that are useful at a glance.</p></div>
+  <div class="post-grid"><article class="post-card" data-search="habit tracker widget for android: build streaks from home use a habit tracker widget on android to tick habits from your home screen: streaks, heatmaps, water and mood trackers, and tips that make habits stick. habit tracker widget android everyday widgets" data-cluster="everyday-widgets">
+  <a href="/glazekit-web/blog/habit-tracker-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_habit_heatmap.webp" width="624" height="344" alt="Habit Heatmap widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Everyday widgets · 3 min read</p>
+    <h3>Habit Tracker Widget for Android: Build Streaks From Home</h3><p>Use a habit tracker widget on Android to tick habits from your home screen: streaks, heatmaps, water and mood trackers, and tips that make habits stick.</p></div>
+  </a>
+</article><article class="post-card" data-search="battery widget for android: percentage, health and 80% alerts choose a battery widget for android: percentage rings, 24-hour history, time-left forecasts, battery health and charge-to-80% alerts to protect your battery. battery widget android everyday widgets" data-cluster="everyday-widgets">
+  <a href="/glazekit-web/blog/battery-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_battery_vial.webp" width="144" height="344" alt="Battery Vial widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Everyday widgets · 3 min read</p>
+    <h3>Battery Widget for Android: Percentage, Health and 80% Alerts</h3><p>Choose a battery widget for Android: percentage rings, 24-hour history, time-left forecasts, battery health and charge-to-80% alerts to protect your battery.</p></div>
+  </a>
+</article><article class="post-card" data-search="photo widget for android: frames, collages and memories put your photos on your android home screen: photo frame, collage, polaroid, photo calendar and on-this-day memory widgets, plus privacy and sizing tips. photo widget android everyday widgets" data-cluster="everyday-widgets">
+  <a href="/glazekit-web/blog/photo-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_film_strip.webp" width="624" height="160" alt="Film Strip widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Everyday widgets · 3 min read</p>
+    <h3>Photo Widget for Android: Frames, Collages and Memories</h3><p>Put your photos on your Android home screen: photo frame, collage, polaroid, photo calendar and on-this-day memory widgets, plus privacy and sizing tips.</p></div>
+  </a>
+</article><article class="post-card" data-search="notes widget for android: sticky notes and checklists keep sticky notes, checklists and quick thoughts on your android home screen. types of notes widgets, interactive checklists and how to stay organised. notes widget android everyday widgets" data-cluster="everyday-widgets">
+  <a href="/glazekit-web/blog/notes-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_quick_note.webp" width="304" height="344" alt="Quick Note widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Everyday widgets · 3 min read</p>
+    <h3>Notes Widget for Android: Sticky Notes and Checklists</h3><p>Keep sticky notes, checklists and quick thoughts on your Android home screen. Types of notes widgets, interactive checklists and how to stay organised.</p></div>
+  </a>
+</article></div>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30" loading="lazy">GlazeKit</a>
+        <p>114 glass home screen widgets for Android. One-time purchase, no ads, no account.</p>
+        <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Google Play</a>
+      </div>
+      <nav aria-label="Widgets"><h2>Widgets</h2><ul><li><a href="/glazekit-web/widgets/#clock">Clock & Date</a></li><li><a href="/glazekit-web/widgets/#world">World & Sky</a></li><li><a href="/glazekit-web/widgets/#battery">Battery & Device</a></li><li><a href="/glazekit-web/widgets/#calendar">Calendar & Productivity</a></li><li><a href="/glazekit-web/widgets/#photo">Photo & Memories</a></li><li><a href="/glazekit-web/widgets/#text">Text & Notes</a></li><li><a href="/glazekit-web/widgets/#shortcuts">Shortcuts & Tools</a></li><li><a href="/glazekit-web/widgets/#fun">Fun & Games</a></li></ul></nav>
+      <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="/glazekit-web/blog/">All guides</a></li><li><a href="/glazekit-web/blog/topics/home-screen-design/">Home screen design</a></li><li><a href="/glazekit-web/blog/topics/widget-guides/">Widget guides & fixes</a></li><li><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks & time</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon & sky</a></li><li><a href="/glazekit-web/blog/topics/everyday-widgets/">Everyday widgets</a></li></ul></nav>
+      <nav aria-label="About"><h2>About</h2><ul>
+        <li><a href="/glazekit-web/#faq">FAQ</a></li>
+        <li><a href="/glazekit-web/privacy/">Privacy Policy</a></li>
+        <li><a href="/glazekit-web/terms/">Terms &amp; Conditions</a></li>
+        <li><a href="mailto:team.mrityonjayagames@gmail.com">Support</a></li>
+        <li><a href="/glazekit-web/blog/feed.xml">RSS feed</a></li>
+      </ul></nav>
+    </div>
+    <p class="fine">© 2026 Chirag Prajapati. Made in Ahmedabad, India. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

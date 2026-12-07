@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Clock Widget for Android: Time Zones at a Glance | GlazeKit</title>
+<meta name="description" content="Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.">
+<link rel="canonical" href="https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060606">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GlazeKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="World Clock Widget for Android: Time Zones at a Glance | GlazeKit">
+<meta property="og:description" content="Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.">
+<meta property="og:url" content="https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/">
+<meta property="og:image" content="https://chiragyo.github.io/glazekit-web/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GlazeKit glass widgets on an Android home screen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/glazekit-web/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/glazekit-web/assets/icon.png">
+<link rel="alternate" type="application/rss+xml" title="GlazeKit guides" href="https://chiragyo.github.io/glazekit-web/blog/feed.xml">
+<link rel="preload" href="/glazekit-web/assets/fonts/bebas-neue-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/glazekit-web/assets/site.css?v=2026-12-07">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/glazekit-web/assets/site.js?v=2026-12-07" defer></script>
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:modified_time" content="2026-12-07">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"World Clock Widget for Android: Time Zones at a Glance","description":"Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.","mainEntityOfPage":"https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/","url":"https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://chiragyo.github.io/glazekit-web/assets/img/w/k_meeting_planner.webp","https://chiragyo.github.io/glazekit-web/assets/og-image.jpg"],"author":{"@type":"Person","name":"Chirag Prajapati","url":"https://chiragyo.github.io/glazekit-web/"},"publisher":{"@type":"Organization","name":"Mrityonjaya Games","url":"https://chiragyo.github.io/glazekit-web/","logo":"https://chiragyo.github.io/glazekit-web/assets/icon-512.png","email":"team.mrityonjayagames@gmail.com"},"keywords":"world clock widget android","articleSection":"Clocks & time","inLanguage":"en","about":{"@type":"MobileApplication","name":"GlazeKit","operatingSystem":"Android","url":"https://chiragyo.github.io/glazekit-web/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glazekit-web/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://chiragyo.github.io/glazekit-web/blog/"},{"@type":"ListItem","position":3,"name":"Clocks & time","item":"https://chiragyo.github.io/glazekit-web/blog/topics/clocks-and-time/"},{"@type":"ListItem","position":4,"name":"World Clock Widget for Android: Time Zones at a Glance"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do world clock widgets adjust for daylight saving time?","acceptedAnswer":{"@type":"Answer","text":"Yes, if they use the phone's built-in time-zone database, which Android updates through system updates. You don't need to change anything when clocks go forward or back."}},{"@type":"Question","name":"Does a world clock widget need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Time zones are calculated on your phone. Only widgets that also show weather for each city need a connection."}},{"@type":"Question","name":"How many cities can a world clock widget show?","acceptedAnswer":{"@type":"Answer","text":"Usually two to four on a 4×2 widget. More cities make each one small; consider a second widget instead."}},{"@type":"Question","name":"What is the best way to find a meeting time across time zones?","acceptedAnswer":{"@type":"Answer","text":"Use a meeting planner that shows each city's day as a ribbon, with working hours highlighted, so you can see the overlap at a glance."}}]}</script>
+</head>
+<body class="is-article">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30">GlazeKit</a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="nav-link" href="/glazekit-web/widgets/">Widgets</a><a class="nav-link" href="/glazekit-web/#looks">Glass looks</a><a class="nav-link" href="/glazekit-web/blog/" aria-current="page">Guides</a><a class="nav-link" href="/glazekit-web/#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap article-wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/glazekit-web/">Home</a></li><li><a href="/glazekit-web/blog/">Guides</a></li><li><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks &amp; time</a></li><li aria-current="page">World Clock Widget for Android: Time Zones at a Glance</li></ol></nav>
+<article class="article">
+  <header class="art-head">
+    <p class="eyebrow"><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks &amp; time</a></p>
+    <h1>World Clock Widget for Android: Time Zones at a Glance</h1>
+    <p class="art-lead">If you work with people in other countries, or have family far away, you do time-zone maths every day. A world clock widget does it for you, and the best ones go further: they show when everyone is awake, and when your working hours overlap.</p>
+    <p class="art-meta">By Chirag Prajapati, developer of GlazeKit · <time datetime="2026-12-07">7 December 2026</time> · 3 min read</p>
+  </header>
+  <figure class="wall art-hero"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_meeting_planner.webp" width="624" height="344" alt="Meeting Planner widget from GlazeKit" fetchpriority="high"></div></figure>
+  <div class="answer" role="note"><p class="answer-h">Quick answer</p><p>Add a world clock widget with the cities you care about (most show two to four), and for teams, a meeting planner widget that lines up each city's 24 hours and highlights shared working hours. World clock widgets use your phone's time-zone database, so they handle daylight saving time automatically and work offline.</p></div>
+  <div class="art-grid">
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#types-of-world-clock-widgets">Types of world clock widgets</a></li><li><a href="#world-clock-meeting-planner-and-more">World clock, meeting planner and more</a></li><li><a href="#how-to-set-up-a-world-clock-widget">How to set up a world clock widget</a></li><li><a href="#tips-for-remote-teams">Tips for remote teams</a></li><li><a href="#offline-and-private">Offline and private</a></li></ol></nav>
+    <div class="prose">
+<h2 id="types-of-world-clock-widgets">Types of world clock widgets</h2>
+<h3>City list or grid</h3>
+<p>Two to four cities with their local time, often with a day or night icon and the offset from your time ("+5 h 30 m"). The classic, compact option.</p>
+
+<figure class="wall single"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_world_clock.webp" width="624" height="344" alt="World Clock widget from GlazeKit" loading="lazy" decoding="async"></div><figcaption>A world clock widget with London, New York and Tokyo and a day or night icon for each.</figcaption></figure>
+
+<h3>Dual time</h3>
+<p>Just two places, home and away, side by side, with a "+1 day" chip when the other city is already in tomorrow.</p>
+
+<h3>Meeting planner</h3>
+<p>The most useful widget for remote teams. Each city gets a 24-hour ribbon; working hours glow, night is dimmed, and a single "now" line runs across all of them. The overlap where everyone is at work is obvious at a glance.</p>
+
+<h3>Day and night map</h3>
+<p>A world map with the real line between day and night, updated through the day, and your cities as dots. Part clock, part decoration.</p>
+
+<figure class="wall"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_day_night_map.webp" width="624" height="344" alt="Day &amp; Night Map widget from GlazeKit" loading="lazy" decoding="async"><img class="wimg" src="/glazekit-web/assets/img/w/k_city_time.webp" width="304" height="344" alt="City Time widget from GlazeKit" loading="lazy" decoding="async"></div><figcaption>A day-and-night world map and a single city clock whose sky matches that city's real daylight.</figcaption></figure>
+
+<h3>"Are they awake?"</h3>
+<p>One person, their city and a simple status: asleep, waking, working, evening. Perfect for a partner, parent or friend abroad, especially if tapping it starts a call.</p>
+
+<aside class="cta-box" aria-label="Get GlazeKit">
+  <div class="cta-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_world_clock.webp" width="624" height="344" alt="World Clock widget from GlazeKit" loading="lazy" decoding="async"><img class="wimg" src="/glazekit-web/assets/img/w/k_day_night_map.webp" width="624" height="344" alt="Day &amp; Night Map widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+  <div class="cta-copy">
+    <p class="eyebrow">Try it on your phone</p>
+    <h2 class="cta-title" id="world-clock-meeting-planner-and-more">World clock, meeting planner and more</h2>
+    <p>GlazeKit's World & Sky widgets include a world clock for up to four cities, a meeting planner, Are They Awake?, City Time and a live day-and-night map, all offline.</p>
+    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Darticle-world-clock-widget-android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get GlazeKit on Google Play</a>
+    <p class="cta-note">One-time purchase · No ads · No subscription · Android 8.0+</p>
+  </div>
+</aside>
+
+<h2 id="how-to-set-up-a-world-clock-widget">How to set up a world clock widget</h2>
+<ol>
+  <li>Add the widget (touch and hold the home screen → Widgets). See <a href="/glazekit-web/blog/how-to-add-widgets-android/">how to add widgets</a> if you need help.</li>
+  <li>Choose cities in the widget's setup. Pick the city, not just the time zone, because some countries have several zones and different daylight-saving rules.</li>
+  <li>Order cities from west to east, or by importance.</li>
+  <li>Give it a 4×2 space so names and times stay readable.</li>
+</ol>
+
+<h2 id="tips-for-remote-teams">Tips for remote teams</h2>
+<ul>
+  <li><strong>Think in overlaps, not offsets.</strong> "We overlap 2–4 PM my time" is more useful than "they're 9 hours behind".</li>
+  <li><strong>Watch the daylight-saving weeks.</strong> Europe and North America change clocks on different dates, so for a few weeks each spring and autumn the gap between them shifts by an hour. A widget that uses the phone's time-zone database handles this for you.</li>
+  <li><strong>Include your own city.</strong> Seeing your own ribbon next to theirs makes the overlap obvious.</li>
+</ul>
+
+<h2 id="offline-and-private">Offline and private</h2>
+<p>Time zones are calculated by your phone from its built-in time-zone database, which Android keeps up to date through system updates. A world clock widget doesn't need your location or an internet connection, and a well-built one keeps ticking even when its app isn't running. For more clock ideas, see <a href="/glazekit-web/blog/clock-widget-android/">clock widget styles</a>, and for sunrise and sunset in each city, <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">sunrise and sunset widgets</a>.</p>
+
+<section class="art-faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Do world clock widgets adjust for daylight saving time?</summary><p>Yes, if they use the phone's built-in time-zone database, which Android updates through system updates. You don't need to change anything when clocks go forward or back.</p></details><details><summary>Does a world clock widget need the internet?</summary><p>No. Time zones are calculated on your phone. Only widgets that also show weather for each city need a connection.</p></details><details><summary>How many cities can a world clock widget show?</summary><p>Usually two to four on a 4×2 widget. More cities make each one small; consider a second widget instead.</p></details><details><summary>What is the best way to find a meeting time across time zones?</summary><p>Use a meeting planner that shows each city's day as a ribbon, with working hours highlighted, so you can see the overlap at a glance.</p></details></section>
+    </div>
+  </div>
+</article>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h" class="h3">Keep reading</h2><div class="post-grid"><article class="post-card" data-search="clock widgets for android: 10 styles worth your home screen ten clock widget styles for android, from display-font and analog to word, orbit and dual-time clocks, with tips on size, readability and battery. clock widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/clock-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/c_display_tube.webp" width="624" height="344" alt="Display Clock widget, tube design" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>Clock Widgets for Android: 10 Styles Worth Your Home Screen</h3><p>Ten clock widget styles for Android, from display-font and analog to word, orbit and dual-time clocks, with tips on size, readability and battery.</p></div>
+  </a>
+</article><article class="post-card" data-search="sunrise and sunset widget for android: daylight at a glance see sunrise, sunset, day length and daylight change on your android home screen. how sunrise is defined, why it shifts, and widgets that track it offline. sunrise sunset widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_moon.webp" width="624" height="344" alt="Sun &amp; Moon widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Sunrise and Sunset Widget for Android: Daylight at a Glance</h3><p>See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.</p></div>
+  </a>
+</article><article class="post-card" data-search="android home screen layout ideas: 7 grid plans seven android home screen layout ideas with exact widget sizes for a 4×5 or 4×6 grid: focus, planner, photo, traveller, student, night and gamer setups. android home screen layout ideas home screen design" data-cluster="home-screen-design">
+  <a href="/glazekit-web/blog/android-home-screen-layout-ideas/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_day_night_map.webp" width="624" height="344" alt="Day &amp; Night Map widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Home screen design · 3 min read</p>
+    <h3>Android Home Screen Layout Ideas: 7 Grid Plans</h3><p>Seven Android home screen layout ideas with exact widget sizes for a 4×5 or 4×6 grid: focus, planner, photo, traveller, student, night and gamer setups.</p></div>
+  </a>
+</article></div></section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30" loading="lazy">GlazeKit</a>
+        <p>114 glass home screen widgets for Android. One-time purchase, no ads, no account.</p>
+        <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Google Play</a>
+      </div>
+      <nav aria-label="Widgets"><h2>Widgets</h2><ul><li><a href="/glazekit-web/widgets/#clock">Clock & Date</a></li><li><a href="/glazekit-web/widgets/#world">World & Sky</a></li><li><a href="/glazekit-web/widgets/#battery">Battery & Device</a></li><li><a href="/glazekit-web/widgets/#calendar">Calendar & Productivity</a></li><li><a href="/glazekit-web/widgets/#photo">Photo & Memories</a></li><li><a href="/glazekit-web/widgets/#text">Text & Notes</a></li><li><a href="/glazekit-web/widgets/#shortcuts">Shortcuts & Tools</a></li><li><a href="/glazekit-web/widgets/#fun">Fun & Games</a></li></ul></nav>
+      <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="/glazekit-web/blog/">All guides</a></li><li><a href="/glazekit-web/blog/topics/home-screen-design/">Home screen design</a></li><li><a href="/glazekit-web/blog/topics/widget-guides/">Widget guides & fixes</a></li><li><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks & time</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon & sky</a></li><li><a href="/glazekit-web/blog/topics/everyday-widgets/">Everyday widgets</a></li></ul></nav>
+      <nav aria-label="About"><h2>About</h2><ul>
+        <li><a href="/glazekit-web/#faq">FAQ</a></li>
+        <li><a href="/glazekit-web/privacy/">Privacy Policy</a></li>
+        <li><a href="/glazekit-web/terms/">Terms &amp; Conditions</a></li>
+        <li><a href="mailto:team.mrityonjayagames@gmail.com">Support</a></li>
+        <li><a href="/glazekit-web/blog/feed.xml">RSS feed</a></li>
+      </ul></nav>
+    </div>
+    <p class="fine">© 2026 Chirag Prajapati. Made in Ahmedabad, India. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

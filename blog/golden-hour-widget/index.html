@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Golden Hour Widget: When Is Golden Hour Today? | GlazeKit</title>
+<meta name="description" content="When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.">
+<link rel="canonical" href="https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060606">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GlazeKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Golden Hour Widget: When Is Golden Hour Today? | GlazeKit">
+<meta property="og:description" content="When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.">
+<meta property="og:url" content="https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/">
+<meta property="og:image" content="https://chiragyo.github.io/glazekit-web/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GlazeKit glass widgets on an Android home screen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/glazekit-web/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/glazekit-web/assets/icon.png">
+<link rel="alternate" type="application/rss+xml" title="GlazeKit guides" href="https://chiragyo.github.io/glazekit-web/blog/feed.xml">
+<link rel="preload" href="/glazekit-web/assets/fonts/bebas-neue-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/glazekit-web/assets/site.css?v=2026-12-07">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/glazekit-web/assets/site.js?v=2026-12-07" defer></script>
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:modified_time" content="2026-12-07">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Golden Hour Widget: When Is Golden Hour Today?","description":"When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.","mainEntityOfPage":"https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/","url":"https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://chiragyo.github.io/glazekit-web/assets/img/w/k_golden_hour.webp","https://chiragyo.github.io/glazekit-web/assets/og-image.jpg"],"author":{"@type":"Person","name":"Chirag Prajapati","url":"https://chiragyo.github.io/glazekit-web/"},"publisher":{"@type":"Organization","name":"Mrityonjaya Games","url":"https://chiragyo.github.io/glazekit-web/","logo":"https://chiragyo.github.io/glazekit-web/assets/icon-512.png","email":"team.mrityonjayagames@gmail.com"},"keywords":"golden hour widget","articleSection":"Sun, moon & sky","inLanguage":"en","about":{"@type":"MobileApplication","name":"GlazeKit","operatingSystem":"Android","url":"https://chiragyo.github.io/glazekit-web/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glazekit-web/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://chiragyo.github.io/glazekit-web/blog/"},{"@type":"ListItem","position":3,"name":"Sun, moon & sky","item":"https://chiragyo.github.io/glazekit-web/blog/topics/sun-moon-sky/"},{"@type":"ListItem","position":4,"name":"Golden Hour Widget: When Is Golden Hour Today?"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does golden hour last?","acceptedAnswer":{"@type":"Answer","text":"Near the equator it can be 20–30 minutes; at higher latitudes it can last more than an hour, especially in winter. In summer far from the equator, the sun may never get high enough for a clear separation."}},{"@type":"Question","name":"What is blue hour?","acceptedAnswer":{"@type":"Answer","text":"Blue hour is the twilight just before sunrise and after sunset, when the sun is a little further below the horizon (commonly about 4° to 6° below) and the sky turns deep blue."}},{"@type":"Question","name":"Is golden hour the same as sunset?","acceptedAnswer":{"@type":"Answer","text":"No. Sunset is a single moment; golden hour is the period around it while the sun is low. The evening golden hour starts before sunset and ends shortly after."}},{"@type":"Question","name":"Does a golden hour widget need GPS?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. It needs your latitude and longitude, which can come from a city you choose. GlazeKit uses a city picked from an offline list."}}]}</script>
+</head>
+<body class="is-article">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30">GlazeKit</a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="nav-link" href="/glazekit-web/widgets/">Widgets</a><a class="nav-link" href="/glazekit-web/#looks">Glass looks</a><a class="nav-link" href="/glazekit-web/blog/" aria-current="page">Guides</a><a class="nav-link" href="/glazekit-web/#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap article-wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/glazekit-web/">Home</a></li><li><a href="/glazekit-web/blog/">Guides</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></li><li aria-current="page">Golden Hour Widget: When Is Golden Hour Today?</li></ol></nav>
+<article class="article">
+  <header class="art-head">
+    <p class="eyebrow"><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></p>
+    <h1>Golden Hour Widget: When Is Golden Hour Today?</h1>
+    <p class="art-lead">Golden hour is the short window after sunrise and before sunset when light is warm, soft and flattering. It changes every day and depends on where you are, which makes it perfect for a widget. Here is how golden hour is defined and how to use a widget to never miss it.</p>
+    <p class="art-meta">By Chirag Prajapati, developer of GlazeKit · <time datetime="2026-12-07">7 December 2026</time> · 3 min read</p>
+  </header>
+  <figure class="wall art-hero"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_golden_hour.webp" width="304" height="344" alt="Golden Hour widget from GlazeKit" fetchpriority="high"></div></figure>
+  <div class="answer" role="note"><p class="answer-h">Quick answer</p><p>Golden hour is when the sun is low, roughly between 6° above and 4° below the horizon, giving warm, soft light just after sunrise and just before sunset. Its exact time and length depend on your location and the date. A golden hour widget calculates both windows for your city on your phone and shows a countdown to the next one.</p></div>
+  <div class="art-grid">
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#how-golden-hour-is-defined">How golden hour is defined</a></li><li><a href="#why-golden-hour-changes-with-place-and-season">Why golden hour changes with place and season</a></li><li><a href="#using-a-golden-hour-widget">Using a golden hour widget</a></li><li><a href="#golden-hour-counted-down">Golden hour, counted down</a></li><li><a href="#golden-hour-photography-tips">Golden hour photography tips</a></li><li><a href="#calculated-on-your-phone">Calculated on your phone</a></li></ol></nav>
+    <div class="prose">
+<h2 id="how-golden-hour-is-defined">How golden hour is defined</h2>
+<p>There is no single official definition, but photographers and astronomy apps use the sun's <strong>elevation</strong>, its angle above the horizon. A common definition, and the one GlazeKit uses, is:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Light</th><th>Sun elevation</th><th>Look</th></tr></thead>
+  <tbody>
+    <tr><td>Golden hour</td><td>From +6° down to −4°</td><td>Warm, soft, long shadows</td></tr>
+    <tr><td>Blue hour</td><td>From −4° down to −6°</td><td>Deep blue sky, city lights</td></tr>
+    <tr><td>Sunrise / sunset</td><td>About −0.83° (upper edge of the sun on the horizon)</td><td>The moment the sun appears or disappears</td></tr>
+  </tbody>
+</table></div>
+<p>Because the definition is an angle, the clock time changes every day and in every city. That is why a fixed "one hour after sunrise" rule is unreliable.</p>
+
+<figure class="wall single"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_golden_hour.webp" width="304" height="344" alt="Golden Hour widget from GlazeKit" loading="lazy" decoding="async"></div><figcaption>A golden hour widget counting down to the evening window, with the sun's arc and the start and end times.</figcaption></figure>
+
+<h2 id="why-golden-hour-changes-with-place-and-season">Why golden hour changes with place and season</h2>
+<p>Near the equator the sun rises and sets steeply, so it passes through the golden band quickly: golden hour can be well under an hour. Further from the equator the sun's path is shallower, so golden hour lasts longer, especially in winter. In high-latitude summers, the sun may never get far enough below the horizon for a proper blue hour, and a good widget will tell you so instead of showing wrong times.</p>
+
+<h2 id="using-a-golden-hour-widget">Using a golden hour widget</h2>
+<ol>
+  <li>Choose your city in the widget's settings so it calculates for your latitude and longitude.</li>
+  <li>Glance at the countdown: "Golden hour in 1 h 20 m".</li>
+  <li>Check today's timeline view to see blue, golden, day, golden and blue bands at once.</li>
+  <li>Use the direction view to know where the sun will be, so you can plan the angle of your shot.</li>
+</ol>
+
+<aside class="cta-box" aria-label="Get GlazeKit">
+  <div class="cta-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_golden_hour.webp" width="304" height="344" alt="Golden Hour widget from GlazeKit" loading="lazy" decoding="async"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_position.webp" width="304" height="344" alt="Sun Position widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+  <div class="cta-copy">
+    <p class="eyebrow">Try it on your phone</p>
+    <h2 class="cta-title" id="golden-hour-counted-down">Golden hour, counted down</h2>
+    <p>GlazeKit's Golden Hour widget shows the next golden and blue hour for your city with a countdown, today's light bands or the sun's direction, all calculated on your phone.</p>
+    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Darticle-golden-hour-widget"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get GlazeKit on Google Play</a>
+    <p class="cta-note">One-time purchase · No ads · No subscription · Android 8.0+</p>
+  </div>
+</aside>
+
+<h2 id="golden-hour-photography-tips">Golden hour photography tips</h2>
+<ul>
+  <li><strong>Arrive early.</strong> The best light can be the first or last ten minutes.</li>
+  <li><strong>Backlight for glow,</strong> side-light for texture, front-light for even colour.</li>
+  <li><strong>Watch the clouds.</strong> A clear horizon gives the cleanest golden light; high clouds can light up after sunset.</li>
+  <li><strong>Stay for blue hour.</strong> Just after golden hour ends, cityscapes with lights on look best.</li>
+  <li><strong>Check the moon,</strong> a rising full moon near sunset is a bonus. See <a href="/glazekit-web/blog/moon-phase-widget-android/">moon phase widgets</a>.</li>
+</ul>
+
+<h2 id="calculated-on-your-phone">Calculated on your phone</h2>
+<p>Golden hour depends only on the sun's position, which follows precise formulas from the date, time and your coordinates. A widget can work it out entirely offline, with no account and no location tracking. For sunrise, sunset and day length, see <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">sunrise and sunset widgets</a>.</p>
+
+<section class="art-faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>How long does golden hour last?</summary><p>Near the equator it can be 20–30 minutes; at higher latitudes it can last more than an hour, especially in winter. In summer far from the equator, the sun may never get high enough for a clear separation.</p></details><details><summary>What is blue hour?</summary><p>Blue hour is the twilight just before sunrise and after sunset, when the sun is a little further below the horizon (commonly about 4° to 6° below) and the sky turns deep blue.</p></details><details><summary>Is golden hour the same as sunset?</summary><p>No. Sunset is a single moment; golden hour is the period around it while the sun is low. The evening golden hour starts before sunset and ends shortly after.</p></details><details><summary>Does a golden hour widget need GPS?</summary><p>Not necessarily. It needs your latitude and longitude, which can come from a city you choose. GlazeKit uses a city picked from an offline list.</p></details></section>
+    </div>
+  </div>
+</article>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h" class="h3">Keep reading</h2><div class="post-grid"><article class="post-card" data-search="sunrise and sunset widget for android: daylight at a glance see sunrise, sunset, day length and daylight change on your android home screen. how sunrise is defined, why it shifts, and widgets that track it offline. sunrise sunset widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_moon.webp" width="624" height="344" alt="Sun &amp; Moon widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Sunrise and Sunset Widget for Android: Daylight at a Glance</h3><p>See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.</p></div>
+  </a>
+</article><article class="post-card" data-search="moon phase widget for android: track the moon offline track the moon from your android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon. moon phase widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/moon-phase-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_moon_calendar.webp" width="624" height="528" alt="Moon Calendar widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Moon Phase Widget for Android: Track the Moon Offline</h3><p>Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.</p></div>
+  </a>
+</article><article class="post-card" data-search="world clock widget for android: time zones at a glance use a world clock widget on android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map. world clock widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/world-clock-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_meeting_planner.webp" width="624" height="344" alt="Meeting Planner widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>World Clock Widget for Android: Time Zones at a Glance</h3><p>Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.</p></div>
+  </a>
+</article></div></section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30" loading="lazy">GlazeKit</a>
+        <p>114 glass home screen widgets for Android. One-time purchase, no ads, no account.</p>
+        <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Google Play</a>
+      </div>
+      <nav aria-label="Widgets"><h2>Widgets</h2><ul><li><a href="/glazekit-web/widgets/#clock">Clock & Date</a></li><li><a href="/glazekit-web/widgets/#world">World & Sky</a></li><li><a href="/glazekit-web/widgets/#battery">Battery & Device</a></li><li><a href="/glazekit-web/widgets/#calendar">Calendar & Productivity</a></li><li><a href="/glazekit-web/widgets/#photo">Photo & Memories</a></li><li><a href="/glazekit-web/widgets/#text">Text & Notes</a></li><li><a href="/glazekit-web/widgets/#shortcuts">Shortcuts & Tools</a></li><li><a href="/glazekit-web/widgets/#fun">Fun & Games</a></li></ul></nav>
+      <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="/glazekit-web/blog/">All guides</a></li><li><a href="/glazekit-web/blog/topics/home-screen-design/">Home screen design</a></li><li><a href="/glazekit-web/blog/topics/widget-guides/">Widget guides & fixes</a></li><li><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks & time</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon & sky</a></li><li><a href="/glazekit-web/blog/topics/everyday-widgets/">Everyday widgets</a></li></ul></nav>
+      <nav aria-label="About"><h2>About</h2><ul>
+        <li><a href="/glazekit-web/#faq">FAQ</a></li>
+        <li><a href="/glazekit-web/privacy/">Privacy Policy</a></li>
+        <li><a href="/glazekit-web/terms/">Terms &amp; Conditions</a></li>
+        <li><a href="mailto:team.mrityonjayagames@gmail.com">Support</a></li>
+        <li><a href="/glazekit-web/blog/feed.xml">RSS feed</a></li>
+      </ul></nav>
+    </div>
+    <p class="fine">© 2026 Chirag Prajapati. Made in Ahmedabad, India. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

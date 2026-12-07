@@ -1,0 +1,742 @@
+{
+"c_alarm_segment": [
+304,
+344
+],
+"c_analog_corner": [
+304,
+344
+],
+"c_analog_date_window": [
+304,
+344
+],
+"c_analog_dots": [
+304,
+344
+],
+"c_analog_full_numerals": [
+304,
+344
+],
+"c_bedtime_soft": [
+624,
+344
+],
+"c_digital_block": [
+624,
+344
+],
+"c_display_chrome": [
+624,
+344
+],
+"c_display_day_roll": [
+624,
+344
+],
+"c_display_dot_ends": [
+624,
+344
+],
+"c_display_dotted": [
+624,
+344
+],
+"c_display_facet": [
+624,
+344
+],
+"c_display_framed": [
+624,
+344
+],
+"c_display_inline": [
+624,
+344
+],
+"c_display_modular": [
+624,
+344
+],
+"c_display_outline": [
+624,
+344
+],
+"c_display_rolling": [
+624,
+344
+],
+"c_display_script": [
+624,
+344
+],
+"c_display_segment": [
+624,
+344
+],
+"c_display_slash": [
+624,
+344
+],
+"c_display_soft": [
+624,
+344
+],
+"c_display_split_tone": [
+624,
+344
+],
+"c_display_stripe": [
+624,
+344
+],
+"c_display_tall": [
+624,
+344
+],
+"c_display_tube": [
+624,
+344
+],
+"c_display_wireframe": [
+624,
+344
+],
+"c_hero_poster": [
+304,
+344
+],
+"c_hero_tiles": [
+304,
+344
+],
+"k_affirmations": [
+304,
+344
+],
+"k_agenda": [
+624,
+528
+],
+"k_analog_clock": [
+304,
+344
+],
+"k_app_folder": [
+144,
+160
+],
+"k_app_grid": [
+624,
+160
+],
+"k_app_shortcut": [
+144,
+160
+],
+"k_battery_bar": [
+624,
+160
+],
+"k_battery_clock": [
+624,
+160
+],
+"k_battery_dots": [
+304,
+344
+],
+"k_battery_forecast": [
+304,
+344
+],
+"k_battery_health": [
+624,
+344
+],
+"k_battery_history": [
+624,
+344
+],
+"k_battery_portrait": [
+304,
+344
+],
+"k_battery_ring": [
+304,
+344
+],
+"k_battery_type": [
+304,
+160
+],
+"k_battery_vial": [
+144,
+344
+],
+"k_bedtime": [
+624,
+344
+],
+"k_birthdays": [
+624,
+344
+],
+"k_calculator": [
+464,
+528
+],
+"k_calendar_systems": [
+624,
+160
+],
+"k_call_window": [
+304,
+344
+],
+"k_charge_target": [
+304,
+344
+],
+"k_charging_status": [
+304,
+344
+],
+"k_checklist": [
+304,
+344
+],
+"k_city_time": [
+304,
+344
+],
+"k_clock_day": [
+624,
+344
+],
+"k_custom_text": [
+624,
+160
+],
+"k_daily_intention": [
+624,
+344
+],
+"k_date_tile": [
+304,
+344
+],
+"k_day_night_map": [
+624,
+344
+],
+"k_day_night_map_world": [
+624,
+344
+],
+"k_day_timeline": [
+624,
+528
+],
+"k_daylight_trend": [
+624,
+344
+],
+"k_days_counter": [
+304,
+344
+],
+"k_decision_dice": [
+304,
+344
+],
+"k_device_dashboard": [
+624,
+344
+],
+"k_device_info": [
+304,
+160
+],
+"k_digital_clock": [
+624,
+344
+],
+"k_display_clock": [
+624,
+344
+],
+"k_doodle": [
+304,
+344
+],
+"k_dual_time": [
+624,
+160
+],
+"k_duotone_art": [
+304,
+344
+],
+"k_editorial_date": [
+624,
+344
+],
+"k_event_countdown": [
+304,
+344
+],
+"k_favourite_people": [
+624,
+160
+],
+"k_film_strip": [
+624,
+160
+],
+"k_flashcards": [
+304,
+344
+],
+"k_focus_mode": [
+304,
+160
+],
+"k_focus_session": [
+304,
+344
+],
+"k_golden_hour": [
+304,
+344
+],
+"k_gratitude": [
+304,
+344
+],
+"k_habit_heatmap": [
+624,
+344
+],
+"k_habit_tracker": [
+624,
+344
+],
+"k_hero_clock": [
+304,
+344
+],
+"k_layered_date": [
+624,
+344
+],
+"k_links": [
+624,
+344
+],
+"k_little_one": [
+304,
+344
+],
+"k_media_remote": [
+624,
+160
+],
+"k_meeting_planner": [
+624,
+344
+],
+"k_memories": [
+304,
+344
+],
+"k_mini_month": [
+304,
+344
+],
+"k_month_calendar": [
+624,
+712
+],
+"k_mood_pixels": [
+624,
+528
+],
+"k_moon_calendar": [
+624,
+528
+],
+"k_next_alarm": [
+304,
+344
+],
+"k_next_event": [
+624,
+160
+],
+"k_night_sky": [
+624,
+344
+],
+"k_now_reading": [
+624,
+344
+],
+"k_one_line_a_day": [
+624,
+344
+],
+"k_orbit_clock": [
+304,
+344
+],
+"k_photo_calendar": [
+304,
+528
+],
+"k_photo_countdown": [
+624,
+344
+],
+"k_photo_date": [
+624,
+344
+],
+"k_photo_frame": [
+304,
+344
+],
+"k_photo_quote": [
+624,
+344
+],
+"k_photo_shuffle": [
+624,
+344
+],
+"k_photo_stack": [
+304,
+344
+],
+"k_pinboard": [
+624,
+344
+],
+"k_places": [
+624,
+160
+],
+"k_poem_of_the_day": [
+624,
+344
+],
+"k_polaroid": [
+304,
+344
+],
+"k_prayer_times": [
+624,
+160
+],
+"k_qr_card": [
+304,
+344
+],
+"k_quick_actions": [
+624,
+344
+],
+"k_quick_capture": [
+624,
+160
+],
+"k_quick_note": [
+304,
+344
+],
+"k_quick_settings": [
+624,
+160
+],
+"k_quick_timer": [
+624,
+160
+],
+"k_quote": [
+624,
+344
+],
+"k_routine_dock": [
+624,
+160
+],
+"k_screen_time": [
+304,
+344
+],
+"k_search_pill": [
+624,
+160
+],
+"k_seasons": [
+304,
+344
+],
+"k_shape_frame": [
+304,
+344
+],
+"k_sky_dial": [
+304,
+344
+],
+"k_sky_events": [
+304,
+344
+],
+"k_sound_controls": [
+624,
+160
+],
+"k_spin_wheel": [
+304,
+344
+],
+"k_status_strip": [
+624,
+160
+],
+"k_storage": [
+304,
+344
+],
+"k_sun_moon": [
+624,
+344
+],
+"k_sun_position": [
+304,
+344
+],
+"k_tally": [
+304,
+160
+],
+"k_tic_tac_toe": [
+304,
+344
+],
+"k_time_progress": [
+624,
+344
+],
+"k_together": [
+624,
+344
+],
+"k_toggle_tile": [
+144,
+160
+],
+"k_torch": [
+144,
+160
+],
+"k_truth_dare": [
+624,
+344
+],
+"k_water": [
+304,
+344
+],
+"k_week_glance": [
+624,
+344
+],
+"k_week_strip": [
+624,
+160
+],
+"k_word_clock": [
+304,
+344
+],
+"k_word_of_the_day": [
+624,
+344
+],
+"k_world_clock": [
+624,
+344
+],
+"p_glass_amber_analog": [
+304,
+344
+],
+"p_glass_amber_battery": [
+304,
+344
+],
+"p_glass_amber_day_roll": [
+624,
+344
+],
+"p_glass_amber_heatmap": [
+624,
+344
+],
+"p_glass_amber_slash": [
+624,
+344
+],
+"p_glass_amber_tube": [
+624,
+344
+],
+"p_glass_amethyst_analog": [
+304,
+344
+],
+"p_glass_amethyst_battery": [
+304,
+344
+],
+"p_glass_amethyst_day_roll": [
+624,
+344
+],
+"p_glass_amethyst_heatmap": [
+624,
+344
+],
+"p_glass_amethyst_slash": [
+624,
+344
+],
+"p_glass_amethyst_tube": [
+624,
+344
+],
+"p_glass_clear_analog": [
+304,
+344
+],
+"p_glass_clear_battery": [
+304,
+344
+],
+"p_glass_clear_day_roll": [
+624,
+344
+],
+"p_glass_clear_heatmap": [
+624,
+344
+],
+"p_glass_clear_slash": [
+624,
+344
+],
+"p_glass_clear_tube": [
+624,
+344
+],
+"p_glass_crystal_analog": [
+304,
+344
+],
+"p_glass_crystal_battery": [
+304,
+344
+],
+"p_glass_crystal_day_roll": [
+624,
+344
+],
+"p_glass_crystal_heatmap": [
+624,
+344
+],
+"p_glass_crystal_slash": [
+624,
+344
+],
+"p_glass_crystal_tube": [
+624,
+344
+],
+"p_glass_emerald_analog": [
+304,
+344
+],
+"p_glass_emerald_battery": [
+304,
+344
+],
+"p_glass_emerald_day_roll": [
+624,
+344
+],
+"p_glass_emerald_heatmap": [
+624,
+344
+],
+"p_glass_emerald_slash": [
+624,
+344
+],
+"p_glass_emerald_tube": [
+624,
+344
+],
+"p_glass_ocean_analog": [
+304,
+344
+],
+"p_glass_ocean_battery": [
+304,
+344
+],
+"p_glass_ocean_day_roll": [
+624,
+344
+],
+"p_glass_ocean_heatmap": [
+624,
+344
+],
+"p_glass_ocean_slash": [
+624,
+344
+],
+"p_glass_ocean_tube": [
+624,
+344
+],
+"p_glass_smoke_analog": [
+304,
+344
+],
+"p_glass_smoke_battery": [
+304,
+344
+],
+"p_glass_smoke_day_roll": [
+624,
+344
+],
+"p_glass_smoke_heatmap": [
+624,
+344
+],
+"p_glass_smoke_slash": [
+624,
+344
+],
+"p_glass_smoke_tube": [
+624,
+344
+]
+}

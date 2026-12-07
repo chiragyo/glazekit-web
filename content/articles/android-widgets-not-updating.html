@@ -1,0 +1,69 @@
+<!--meta {
+"order": 11,
+"title": "Android Widgets Not Updating? 9 Fixes That Work",
+"description": "Android widgets not updating, frozen or blank? Fix battery optimisation, background limits, permissions and launcher issues on Pixel, Samsung, Xiaomi and more.",
+"keyword": "android widgets not updating",
+"cluster": "widget-guides",
+"date": "2026-12-07",
+"hero": "k_next_alarm",
+"lead": "A widget that shows yesterday's date or a frozen battery level is worse than no widget at all. Almost always the cause is the phone's battery management stopping the app in the background. Here is how to find the cause and fix it.",
+"answer": "Set the widget's app to Unrestricted battery use (Settings → Apps → the app → Battery), remove it from any sleeping or restricted list, make sure it has the permissions the widget needs, then remove and re-add the widget. On Xiaomi phones also enable Autostart. If a clock is frozen, the widget is probably drawing the time itself instead of using Android's self-updating clock.",
+"faqs": [
+ ["Why do widgets stop updating on Xiaomi phones?", "MIUI and HyperOS are aggressive about stopping background apps. Enable Autostart for the app and set its battery saver to No restrictions in the app's settings."],
+ ["Does restarting the phone fix widgets?", "Sometimes, because it resets scheduled updates. If widgets freeze again later, the cause is usually battery management and needs one of the setting changes above."],
+ ["Why does my widget show 'Can't load widget'?", "The launcher couldn't draw it, often after an app update or when the app was moved to an SD card. Remove the widget and add it again; if it persists, update or reinstall the app."],
+ ["Will setting an app to Unrestricted drain my battery?", "Only if the app itself does a lot of background work. A well-built widget app updates rarely, so allowing it to run has little effect."]
+],
+"related": ["do-widgets-drain-battery", "samsung-widget-customization", "how-to-add-widgets-android"],
+"cta": {"title": "Widgets designed to stay current", "text": "GlazeKit's clocks tick with Android's own clock views, so they keep time even when the app isn't running; other widgets refresh only when something changes.", "widgets": ["k_digital_clock", "k_battery_ring"]}
+} -->
+
+<h2>First: what kind of "not updating"?</h2>
+<p>Different symptoms have different causes. Find yours:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Symptom</th><th>Likely cause</th><th>Go to</th></tr></thead>
+  <tbody>
+    <tr><td>Clock shows the wrong time</td><td>The widget draws time itself and isn't being woken</td><td>Fix 6</td></tr>
+    <tr><td>Data is hours old (battery, calendar, steps)</td><td>Battery optimisation or background limits</td><td>Fixes 1–3</td></tr>
+    <tr><td>Widget shows "Tap to allow" or is empty</td><td>Missing permission</td><td>Fix 4</td></tr>
+    <tr><td>"Can't load widget" or grey box</td><td>Launcher lost the widget</td><td>Fix 5</td></tr>
+    <tr><td>Works until you restart</td><td>App not allowed to start after boot</td><td>Fixes 2–3</td></tr>
+  </tbody>
+</table></div>
+
+<h2>1. Turn off battery optimisation for the app</h2>
+<p>On Android 12 and newer: <strong>Settings → Apps → [the app] → App battery usage</strong> (or <em>Battery</em>) → <strong>Unrestricted</strong>. On older versions, look for <em>Battery optimisation</em> and choose <em>Don't optimise</em>. The exact path varies by phone, but searching Settings for "battery optimisation" usually finds it.</p>
+
+<h2>2. Check manufacturer background limits</h2>
+<ul>
+  <li><strong>Samsung:</strong> Settings → Battery → Background usage limits. Remove the app from <em>Sleeping apps</em> and <em>Deep sleeping apps</em>; add it to <em>Never sleeping apps</em> if problems continue. Also consider turning off <em>Put unused apps to sleep</em>.</li>
+  <li><strong>Xiaomi, Redmi, POCO:</strong> open the app's settings and turn on <strong>Autostart</strong>, then set <em>Battery saver</em> to <strong>No restrictions</strong>.</li>
+  <li><strong>OnePlus, OPPO, realme:</strong> in the app's battery settings, allow background activity and auto-launch if offered.</li>
+  <li><strong>vivo, iQOO:</strong> look for background power consumption or high background power usage settings and allow the app.</li>
+  <li><strong>Huawei, Honor:</strong> in App launch, switch the app to manual management and allow auto-launch and background running.</li>
+</ul>
+
+<h2>3. Don't swipe the app away from Recents</h2>
+<p>On some phones, clearing an app from the recent apps screen stops its scheduled work until you open it again. If you clear all apps out of habit, lock the widget's app in Recents (often by pulling it down or tapping a lock icon).</p>
+
+[[cta]]
+
+<h2>4. Grant the permissions the widget needs</h2>
+<p>Calendar widgets need calendar access, screen-time widgets need usage access, and alerts need notification permission. Open the app and look for a "tap to allow" state on the widget, or check <strong>Settings → Apps → [the app] → Permissions</strong>.</p>
+
+<h2>5. Remove and re-add the widget</h2>
+<p>After an app update, a phone migration or a launcher change, a widget can lose its connection to the app. Remove it (touch and hold → Remove) and add it again. Also make sure the app is installed on internal storage: widgets from apps on SD cards may fail to load.</p>
+
+<h2>6. Frozen clock? Check how the widget keeps time</h2>
+<p>Android has built-in clock views that widgets can use, and the system updates them every minute without waking the app. Widgets built this way keep correct time even when their app is asleep. Widgets that draw the time as a picture (often to use a custom font) have to be woken every minute; if the system delays that, the time freezes. If accuracy matters most, use a clock widget that relies on Android's own clock views.</p>
+<p>Some apps let custom-font clocks use an exact "Alarms &amp; reminders" permission to redraw on the minute. Check that the permission is allowed in <strong>Settings → Apps → Special app access → Alarms &amp; reminders</strong>.</p>
+
+<h2>7. Understand normal update intervals</h2>
+<p>Not every widget is meant to update constantly. Android limits how often a widget can be refreshed on a schedule (the standard minimum is 30 minutes), and many apps update less often to save battery. A battery widget usually updates when the level changes; a calendar updates when events change and at midnight. Small delays are normal; hours of stale data are not.</p>
+
+<h2>8. Update the app, launcher and system</h2>
+<p>Widget bugs are often fixed in updates. Update the widget's app in Google Play, and your launcher (on Samsung, One UI Home updates through the Galaxy Store or system updates).</p>
+
+<h2>9. Restart, then reinstall as a last resort</h2>
+<p>A restart clears stuck scheduled jobs. If nothing works, back up the app's data if it offers a backup, reinstall it and add the widgets again.</p>
+<p>Worried that allowing background activity will cost battery? It rarely does for widget apps. See [[a:do-widgets-drain-battery|do widgets drain battery]] for the details.</p>

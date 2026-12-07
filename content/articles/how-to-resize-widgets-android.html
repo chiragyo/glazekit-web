@@ -1,0 +1,60 @@
+<!--meta {
+"order": 9,
+"title": "How to Resize Widgets on Android (and When You Can't)",
+"description": "Resize Android widgets on Pixel, Samsung and other launchers, and fix widgets that won't resize, look cropped or leave gaps because of launcher padding.",
+"keyword": "how to resize widgets on android",
+"cluster": "widget-guides",
+"date": "2026-12-07",
+"hero": "k_hero_clock",
+"lead": "Most Android widgets can be made bigger or smaller, and many show more information as they grow. Resizing is one gesture, but some widgets and launchers set limits. Here is how it works and how to get around the common problems.",
+"answer": "Touch and hold the widget, then let go: a frame with handles (dots or bars) appears around it. Drag a handle to resize, then tap outside the widget to finish. If no handles appear, the widget has a fixed size, or your launcher does not support resizing that widget.",
+"faqs": [
+ ["Why won't my widget resize?", "The app sets a minimum and maximum size for each widget, and some widgets have only one size. Some launchers also block resizing in their simplified modes."],
+ ["Why is there empty space around my widget?", "Launchers add padding around widgets, and cell sizes differ between phones. Try resizing by one cell, or change the home screen grid so cells fit the widget better."],
+ ["Can I make a widget smaller than one cell?", "No. One cell is the smallest unit on the home screen grid. A denser grid (for example 5×6 instead of 4×5) makes each cell smaller."],
+ ["Does resizing change what the widget shows?", "Often, yes. Responsive widgets add or remove content as they grow, such as more calendar days, more cities or a larger photo."]
+],
+"related": ["how-to-add-widgets-android", "android-home-screen-layout-ideas", "samsung-widget-customization"],
+"cta": {"title": "Widgets that show more as they grow", "text": "Every GlazeKit widget has responsive layouts: make it bigger and it adds detail instead of just scaling up.", "widgets": ["k_hero_clock", "k_week_glance"]}
+} -->
+
+<h2>How to resize a widget</h2>
+<ol>
+  <li><strong>Touch and hold</strong> the widget until the home screen enters edit mode or a menu appears.</li>
+  <li><strong>Let go.</strong> A frame with handles appears around the widget. On some phones you tap a resize option in the menu instead.</li>
+  <li><strong>Drag a handle</strong> outward to make it bigger or inward to make it smaller. The widget snaps to whole grid cells.</li>
+  <li><strong>Tap outside</strong> the widget to save.</li>
+</ol>
+
+<h3>On Pixel phones</h3>
+<p>Touch and hold the widget, release, and drag the rounded handles on its edges.</p>
+<h3>On Samsung phones</h3>
+<p>Touch and hold the widget; a frame with a dot on each edge appears. Drag a dot. Samsung's support pages note that only widgets that support resizing show the frame.</p>
+<h3>On Xiaomi, OnePlus, vivo and others</h3>
+<p>The gesture is the same: touch and hold, then look for handles or a resize option in the pop-up menu. Some launchers only show handles after you release your finger.</p>
+
+[[ws:k_week_strip,k_week_glance|The same week shown at 4×1 and 4×2: larger widgets can show more.]]
+
+<h2>Why a widget won't resize</h2>
+<ul>
+  <li><strong>The widget has a fixed size.</strong> Developers choose each widget's minimum and maximum size. A 1×1 toggle, for example, may only come in one size.</li>
+  <li><strong>The widget is already at its limit.</strong> Handles stop moving when you hit the minimum or maximum.</li>
+  <li><strong>There's no room.</strong> Neighbouring icons or widgets block the space. Move them first.</li>
+  <li><strong>Launcher mode.</strong> "Easy mode", "simple mode" and some kids' modes lock widget sizes.</li>
+  <li><strong>Old launcher versions.</strong> Update your launcher (for Samsung, update One UI Home through the Galaxy Store or a system update).</li>
+</ul>
+
+[[cta]]
+
+<h2>Fixing gaps, crops and padding</h2>
+<p>The same widget can look slightly different on different phones because launchers decide how big a cell is and how much padding to put around widgets. If your widget looks cropped or floats in empty space:</p>
+<ol>
+  <li><strong>Resize by one cell</strong> in each direction and compare. Responsive widgets often have a layout that fits better at a neighbouring size.</li>
+  <li><strong>Change the grid.</strong> In home screen settings, a different grid changes the shape of each cell. 4×5 cells are taller; 5×5 cells are narrower.</li>
+  <li><strong>Check the widget's own padding or margin setting</strong>, if it has one.</li>
+  <li><strong>Re-add the widget.</strong> Some widgets read their size only when they are placed.</li>
+</ol>
+
+<h2>Widgets that change with size</h2>
+<p>Modern Android widgets can be responsive: the app provides different layouts for different sizes, and the launcher picks the one that fits. A clock might show just the time at 2×1, the date at 4×1 and the next alarm at 4×2; a calendar might go from a single day to a full month. If a widget looks too sparse, try making it larger before swapping it out.</p>
+<p>For layouts with exact sizes to copy, see [[a:android-home-screen-layout-ideas|Android home screen layout ideas]].</p>

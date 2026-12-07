@@ -1,0 +1,55 @@
+# GlazeKit
+
+> GlazeKit is a paid Android app (one-time purchase on Google Play, package com.glazekit.app) with 114 glass-style home
+> screen widgets in 8 categories. Each placed widget can be styled on its own. No ads, no subscription, no in-app
+> purchases, no account; every widget works offline. Android 8.0 or later. English, Spanish, Portuguese, German, French, Hindi.
+
+Facts:
+- Widget styles: 7 built-in glass looks (Crystal, Emerald, Ocean, Smoke, Amethyst, Amber, Clear) plus clear, minimal, gradient, paper and Material You styles; adjustable opacity, colours, accent, fonts, corners and layout.
+- Android widgets cannot blur the wallpaper behind them; GlazeKit's glass is a crafted tint, highlight and rim.
+- Sun, moon, golden hour and prayer times are calculated on the phone from a city chosen from a bundled offline list; no GPS needed.
+- Clocks tick using Android's own clock views; no widget uses the internet. Optional anonymous usage and crash reports can be turned off in Settings.
+- Publisher on Google Play: Mrityonjaya Games. Developer: Chirag Prajapati, Ahmedabad, India. Support: team.mrityonjayagames@gmail.com.
+
+Widget categories:
+- Clock & Date (17): Digital, analog, word, orbit and display-font clocks, dates, alarms and timers.
+- World & Sky (15): World time, meeting planner, sun, moon, golden hour and prayer times, calculated on your phone.
+- Battery & Device (17): Battery rings, vials, history, forecast and health, storage and device stats.
+- Calendar & Productivity (15): Month, week and agenda views, countdowns, habits, focus, water and mood.
+- Photo & Memories (15): Frames, polaroids, collages, photo calendar, film strip, shapes and memories.
+- Text & Notes (15): Notes, checklists, quotes, word of the day, flashcards, doodles and journals.
+- Shortcuts & Tools (16): App folders, search, quick settings, torch, media, calculator and quick capture.
+- Fun & Games (4): Tic-tac-toe, spin wheel, decision dice and truth or dare, right on your home screen.
+
+## Key pages
+- [Home](https://chiragyo.github.io/glazekit-web/): what GlazeKit is, glass looks, FAQ
+- [All 114 widgets](https://chiragyo.github.io/glazekit-web/widgets/): the full catalogue with real renders
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.glazekit.app)
+- [Privacy Policy](https://chiragyo.github.io/glazekit-web/privacy/)
+
+## Guides
+- [How to Make an Aesthetic Android Home Screen](https://chiragyo.github.io/glazekit-web/blog/aesthetic-android-home-screen/): A step-by-step guide to an aesthetic Android home screen: pick a wallpaper, set a palette, choose a few good widgets and lay them out on a calm grid.
+- [Glass Widgets on Android: How the Glassmorphism Look Works](https://chiragyo.github.io/glazekit-web/blog/glass-widgets-android/): What glass (glassmorphism) widgets are, why Android widgets can't truly blur your wallpaper, and how to get a glass look that stays readable.
+- [How to Get Transparent Widgets on Android](https://chiragyo.github.io/glazekit-web/blog/transparent-widgets-android/): Make your Android widgets transparent without losing readability: built-in transparency settings, launcher limits, and the opacity levels that work.
+- [Minimalist Android Home Screen: 9 Rules for a Calm Setup](https://chiragyo.github.io/glazekit-web/blog/minimalist-android-home-screen/): Nine practical rules for a minimalist Android home screen: fewer icons, one focal widget, monochrome colour and a layout that keeps you off your phone.
+- [Dark Android Home Screen Ideas: Widgets for Black Wallpapers](https://chiragyo.github.io/glazekit-web/blog/dark-android-home-screen/): Dark Android home screen ideas: black and near-black wallpapers, widgets that glow without glaring, accent colours that work, and setups for night use.
+- [How to Match Widgets to Your Wallpaper](https://chiragyo.github.io/glazekit-web/blog/match-widgets-to-wallpaper/): Match your Android widgets to your wallpaper: pull a palette from the image, choose the right widget tint and accent, and keep text readable.
+- [Android Home Screen Layout Ideas: 7 Grid Plans](https://chiragyo.github.io/glazekit-web/blog/android-home-screen-layout-ideas/): Seven Android home screen layout ideas with exact widget sizes for a 4×5 or 4×6 grid: focus, planner, photo, traveller, student, night and gamer setups.
+- [How to Add Widgets on Android: Pixel, Samsung, Xiaomi & More](https://chiragyo.github.io/glazekit-web/blog/how-to-add-widgets-android/): How to add widgets to your Android home screen on Pixel, Samsung, Xiaomi, OnePlus, vivo and other launchers, plus what to do when a widget won't add.
+- [How to Resize Widgets on Android (and When You Can't)](https://chiragyo.github.io/glazekit-web/blog/how-to-resize-widgets-android/): Resize Android widgets on Pixel, Samsung and other launchers, and fix widgets that won't resize, look cropped or leave gaps because of launcher padding.
+- [Customize Widgets on Samsung Galaxy (One UI)](https://chiragyo.github.io/glazekit-web/blog/samsung-widget-customization/): Customize widgets on a Samsung Galaxy: add and resize them, create widget stacks, change transparency and colour, adjust the grid and fix One UI quirks.
+- [Android Widgets Not Updating? 9 Fixes That Work](https://chiragyo.github.io/glazekit-web/blog/android-widgets-not-updating/): Android widgets not updating, frozen or blank? Fix battery optimisation, background limits, permissions and launcher issues on Pixel, Samsung, Xiaomi and more.
+- [Do Widgets Drain Battery on Android? What Actually Uses Power](https://chiragyo.github.io/glazekit-web/blog/do-widgets-drain-battery/): Do Android widgets drain battery? What really costs power (network, location, frequent wake-ups), what doesn't, and how to spot a battery-hungry widget.
+- [KWGT Alternative: Widget Maker vs Ready-Made Widget App](https://chiragyo.github.io/glazekit-web/blog/kwgt-alternative/): Looking for a KWGT alternative? Compare a widget maker like KWGT with ready-made widget apps on setup time, flexibility, data, polish and price.
+- [Clock Widgets for Android: 10 Styles Worth Your Home Screen](https://chiragyo.github.io/glazekit-web/blog/clock-widget-android/): Ten clock widget styles for Android, from display-font and analog to word, orbit and dual-time clocks, with tips on size, readability and battery.
+- [Word Clock Widget for Android: Tell Time in Words](https://chiragyo.github.io/glazekit-web/blog/word-clock-widget-android/): What a word clock widget is, how it rounds time to five minutes, how to read the letter grid, and how to style one for an Android home screen.
+- [World Clock Widget for Android: Time Zones at a Glance](https://chiragyo.github.io/glazekit-web/blog/world-clock-widget-android/): Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.
+- [Countdown Widget for Android: Trips, Exams and Big Days](https://chiragyo.github.io/glazekit-web/blog/countdown-widget-android/): Count down to a trip, exam, wedding or birthday with an Android countdown widget: types of countdowns, setup tips and ideas for days-since counters.
+- [Moon Phase Widget for Android: Track the Moon Offline](https://chiragyo.github.io/glazekit-web/blog/moon-phase-widget-android/): Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.
+- [Golden Hour Widget: When Is Golden Hour Today?](https://chiragyo.github.io/glazekit-web/blog/golden-hour-widget/): When is golden hour, how is it calculated, and how a golden hour widget shows the next golden and blue hour for your city on your Android home screen.
+- [Prayer Times Widget for Android: Offline, With Methods Explained](https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/): An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.
+- [Sunrise and Sunset Widget for Android: Daylight at a Glance](https://chiragyo.github.io/glazekit-web/blog/sunrise-sunset-widget-android/): See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.
+- [Habit Tracker Widget for Android: Build Streaks From Home](https://chiragyo.github.io/glazekit-web/blog/habit-tracker-widget-android/): Use a habit tracker widget on Android to tick habits from your home screen: streaks, heatmaps, water and mood trackers, and tips that make habits stick.
+- [Battery Widget for Android: Percentage, Health and 80% Alerts](https://chiragyo.github.io/glazekit-web/blog/battery-widget-android/): Choose a battery widget for Android: percentage rings, 24-hour history, time-left forecasts, battery health and charge-to-80% alerts to protect your battery.
+- [Photo Widget for Android: Frames, Collages and Memories](https://chiragyo.github.io/glazekit-web/blog/photo-widget-android/): Put your photos on your Android home screen: photo frame, collage, polaroid, photo calendar and on-this-day memory widgets, plus privacy and sizing tips.
+- [Notes Widget for Android: Sticky Notes and Checklists](https://chiragyo.github.io/glazekit-web/blog/notes-widget-android/): Keep sticky notes, checklists and quick thoughts on your Android home screen. Types of notes widgets, interactive checklists and how to stay organised.

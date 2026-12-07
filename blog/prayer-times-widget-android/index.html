@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prayer Times Widget for Android: Offline, With Methods Explained</title>
+<meta name="description" content="An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.">
+<link rel="canonical" href="https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060606">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GlazeKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Prayer Times Widget for Android: Offline, With Methods Explained">
+<meta property="og:description" content="An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.">
+<meta property="og:url" content="https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/">
+<meta property="og:image" content="https://chiragyo.github.io/glazekit-web/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GlazeKit glass widgets on an Android home screen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/glazekit-web/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/glazekit-web/assets/icon.png">
+<link rel="alternate" type="application/rss+xml" title="GlazeKit guides" href="https://chiragyo.github.io/glazekit-web/blog/feed.xml">
+<link rel="preload" href="/glazekit-web/assets/fonts/bebas-neue-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/glazekit-web/assets/site.css?v=2026-12-07">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/glazekit-web/assets/site.js?v=2026-12-07" defer></script>
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:modified_time" content="2026-12-07">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Prayer Times Widget for Android: Offline, With Methods Explained","description":"An offline prayer times widget for Android: how Fajr, Asr and Isha are calculated, the MWL, ISNA, Egyptian, Karachi and Umm al-Qura methods, and Hanafi Asr.","mainEntityOfPage":"https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/","url":"https://chiragyo.github.io/glazekit-web/blog/prayer-times-widget-android/","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://chiragyo.github.io/glazekit-web/assets/img/w/k_prayer_times.webp","https://chiragyo.github.io/glazekit-web/assets/og-image.jpg"],"author":{"@type":"Person","name":"Chirag Prajapati","url":"https://chiragyo.github.io/glazekit-web/"},"publisher":{"@type":"Organization","name":"Mrityonjaya Games","url":"https://chiragyo.github.io/glazekit-web/","logo":"https://chiragyo.github.io/glazekit-web/assets/icon-512.png","email":"team.mrityonjayagames@gmail.com"},"keywords":"prayer times widget android","articleSection":"Sun, moon & sky","inLanguage":"en","about":{"@type":"MobileApplication","name":"GlazeKit","operatingSystem":"Android","url":"https://chiragyo.github.io/glazekit-web/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glazekit-web/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://chiragyo.github.io/glazekit-web/blog/"},{"@type":"ListItem","position":3,"name":"Sun, moon & sky","item":"https://chiragyo.github.io/glazekit-web/blog/topics/sun-moon-sky/"},{"@type":"ListItem","position":4,"name":"Prayer Times Widget for Android: Offline, With Methods Explained"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which calculation method should I choose?","acceptedAnswer":{"@type":"Answer","text":"The one your local mosque or community uses. As a rough guide: Umm al-Qura in Saudi Arabia, Egyptian in Egypt, Karachi in Pakistan, India and Bangladesh, ISNA in North America, and Muslim World League in much of Europe and elsewhere. Your mosque's timetable is the final reference."}},{"@type":"Question","name":"What is the difference between standard and Hanafi Asr?","acceptedAnswer":{"@type":"Answer","text":"Asr begins when an object's shadow equals its length plus its noon shadow (standard, used by the Shafi'i, Maliki and Hanbali schools), or twice its length plus the noon shadow (Hanafi). Hanafi Asr is later."}},{"@type":"Question","name":"Why are my widget's times a few minutes different from the mosque?","acceptedAnswer":{"@type":"Answer","text":"Mosques may use a different method, add safety minutes (ihtiyat), round times, or set fixed congregation times. Small differences are normal; match the method and compare."}},{"@type":"Question","name":"Does a prayer times widget need GPS or internet?","acceptedAnswer":{"@type":"Answer","text":"No. It needs your city's latitude and longitude, which can come from an offline city list, and calculates everything on the phone."}}]}</script>
+</head>
+<body class="is-article">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30">GlazeKit</a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="nav-link" href="/glazekit-web/widgets/">Widgets</a><a class="nav-link" href="/glazekit-web/#looks">Glass looks</a><a class="nav-link" href="/glazekit-web/blog/" aria-current="page">Guides</a><a class="nav-link" href="/glazekit-web/#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap article-wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/glazekit-web/">Home</a></li><li><a href="/glazekit-web/blog/">Guides</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></li><li aria-current="page">Prayer Times Widget for Android: Offline, With Methods Explained</li></ol></nav>
+<article class="article">
+  <header class="art-head">
+    <p class="eyebrow"><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon &amp; sky</a></p>
+    <h1>Prayer Times Widget for Android: Offline, With Methods Explained</h1>
+    <p class="art-lead">Daily prayer times follow the sun, so they can be calculated on your phone without the internet. A prayer times widget shows all five times and the next prayer at a glance. Here is how the times are calculated and how to pick the method that matches your community.</p>
+    <p class="art-meta">By Chirag Prajapati, developer of GlazeKit · <time datetime="2026-12-07">7 December 2026</time> · 3 min read</p>
+  </header>
+  <figure class="wall art-hero"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_prayer_times.webp" width="624" height="160" alt="Prayer Times widget from GlazeKit" fetchpriority="high"></div></figure>
+  <div class="answer" role="note"><p class="answer-h">Quick answer</p><p>A prayer times widget calculates Fajr, Dhuhr, Asr, Maghrib and Isha from your city's coordinates and the sun's position, using a calculation method (such as Muslim World League, ISNA, Egyptian, Karachi or Umm al-Qura) and an Asr convention (standard or Hanafi). Choose the method your local mosque uses, and compare the times with its timetable.</p></div>
+  <div class="art-grid">
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#how-prayer-times-are-calculated">How prayer times are calculated</a></li><li><a href="#calculation-methods-compared">Calculation methods compared</a></li><li><a href="#standard-vs-hanafi-asr">Standard vs Hanafi Asr</a></li><li><a href="#prayer-times-on-your-home-screen-offline">Prayer times on your home screen, offline</a></li><li><a href="#setting-up-a-prayer-times-widget">Setting up a prayer times widget</a></li><li><a href="#important-notes">Important notes</a></li></ol></nav>
+    <div class="prose">
+<h2 id="how-prayer-times-are-calculated">How prayer times are calculated</h2>
+<p>Each prayer is tied to a position of the sun:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Prayer</th><th>Defined by</th></tr></thead>
+  <tbody>
+    <tr><td>Fajr</td><td>Dawn: the sun a set angle below the horizon before sunrise (depends on the method)</td></tr>
+    <tr><td>Sunrise</td><td>The upper edge of the sun appears; Fajr ends</td></tr>
+    <tr><td>Dhuhr</td><td>Just after solar noon, when the sun passes its highest point</td></tr>
+    <tr><td>Asr</td><td>When an object's shadow reaches a set length (standard or Hanafi)</td></tr>
+    <tr><td>Maghrib</td><td>Sunset</td></tr>
+    <tr><td>Isha</td><td>Nightfall: the sun a set angle below the horizon, or a fixed time after Maghrib</td></tr>
+  </tbody>
+</table></div>
+<p>Because these depend on latitude, longitude and the date, times change daily and from city to city.</p>
+
+<h2 id="calculation-methods-compared">Calculation methods compared</h2>
+<p>Methods differ mainly in the sun angles used for Fajr and Isha. These are the common conventions, and the values GlazeKit uses:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Method</th><th>Fajr angle</th><th>Isha</th><th>Common in</th></tr></thead>
+  <tbody>
+    <tr><td>Muslim World League (MWL)</td><td>18°</td><td>17°</td><td>Europe, much of the world</td></tr>
+    <tr><td>Islamic Society of North America (ISNA)</td><td>15°</td><td>15°</td><td>USA, Canada</td></tr>
+    <tr><td>Egyptian General Authority of Survey</td><td>19.5°</td><td>17.5°</td><td>Egypt, parts of Africa and the Middle East</td></tr>
+    <tr><td>University of Islamic Sciences, Karachi</td><td>18°</td><td>18°</td><td>Pakistan, India, Bangladesh, Afghanistan</td></tr>
+    <tr><td>Umm al-Qura, Makkah</td><td>18.5°</td><td>90 minutes after Maghrib</td><td>Saudi Arabia</td></tr>
+  </tbody>
+</table></div>
+<p>A larger Fajr angle means an earlier Fajr. That is why the same city can show Fajr times several minutes apart depending on the method.</p>
+
+<figure class="wall single"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_prayer_times.webp" width="624" height="160" alt="Prayer Times widget from GlazeKit" loading="lazy" decoding="async"></div><figcaption>A prayer times widget with all five prayers and the next one (Maghrib) highlighted.</figcaption></figure>
+
+<h2 id="standard-vs-hanafi-asr">Standard vs Hanafi Asr</h2>
+<p>Asr begins when the shadow of an object equals its own length plus the length of its shadow at noon (<strong>standard</strong>, a shadow factor of 1), or twice its length plus the noon shadow (<strong>Hanafi</strong>, a factor of 2). Hanafi Asr is therefore later in the afternoon. Choose the convention your school of thought follows.</p>
+
+<aside class="cta-box" aria-label="Get GlazeKit">
+  <div class="cta-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_prayer_times.webp" width="624" height="160" alt="Prayer Times widget from GlazeKit" loading="lazy" decoding="async"><img class="wimg" src="/glazekit-web/assets/img/w/k_calendar_systems.webp" width="624" height="160" alt="Calendar Systems widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+  <div class="cta-copy">
+    <p class="eyebrow">Try it on your phone</p>
+    <h2 class="cta-title" id="prayer-times-on-your-home-screen-offline">Prayer times on your home screen, offline</h2>
+    <p>GlazeKit's Prayer Times widget calculates all five times on your phone with your chosen method and Asr convention, highlights the next prayer and shows the Hijri date.</p>
+    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Darticle-prayer-times-widget-android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get GlazeKit on Google Play</a>
+    <p class="cta-note">One-time purchase · No ads · No subscription · Android 8.0+</p>
+  </div>
+</aside>
+
+<h2 id="setting-up-a-prayer-times-widget">Setting up a prayer times widget</h2>
+<ol>
+  <li><strong>Choose your city.</strong> Accuracy depends on the coordinates. A nearby large city is usually within a minute or two for most places.</li>
+  <li><strong>Choose the method</strong> your mosque uses. GlazeKit starts with a sensible default for your country (for example Karachi in India and Pakistan, ISNA in the USA and Canada) and lets you change it.</li>
+  <li><strong>Choose the Asr convention.</strong></li>
+  <li><strong>Compare with your mosque's timetable</strong> for a few days, and adjust the method if needed.</li>
+</ol>
+
+<h2 id="important-notes">Important notes</h2>
+<ul>
+  <li>Calculated times are astronomical estimates. Your local mosque's timetable, which may include safety minutes or fixed congregation times, is the authority.</li>
+  <li>At high latitudes in summer, the sun may not go far enough below the horizon for the standard Fajr and Isha angles; different communities follow different rulings for these days.</li>
+  <li>The Hijri date shown on widgets follows a calculated calendar (such as Umm al-Qura); the start of months in your community may be set by moon sighting and can differ by a day.</li>
+</ul>
+<p>Prayer times follow the same sun maths as sunrise and sunset; see <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">sunrise and sunset widgets</a> for day length and twilight, and <a href="/glazekit-web/blog/moon-phase-widget-android/">moon phase widgets</a> for the lunar cycle.</p>
+
+<section class="art-faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Which calculation method should I choose?</summary><p>The one your local mosque or community uses. As a rough guide: Umm al-Qura in Saudi Arabia, Egyptian in Egypt, Karachi in Pakistan, India and Bangladesh, ISNA in North America, and Muslim World League in much of Europe and elsewhere. Your mosque's timetable is the final reference.</p></details><details><summary>What is the difference between standard and Hanafi Asr?</summary><p>Asr begins when an object's shadow equals its length plus its noon shadow (standard, used by the Shafi'i, Maliki and Hanbali schools), or twice its length plus the noon shadow (Hanafi). Hanafi Asr is later.</p></details><details><summary>Why are my widget&#x27;s times a few minutes different from the mosque?</summary><p>Mosques may use a different method, add safety minutes (ihtiyat), round times, or set fixed congregation times. Small differences are normal; match the method and compare.</p></details><details><summary>Does a prayer times widget need GPS or internet?</summary><p>No. It needs your city's latitude and longitude, which can come from an offline city list, and calculates everything on the phone.</p></details></section>
+    </div>
+  </div>
+</article>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h" class="h3">Keep reading</h2><div class="post-grid"><article class="post-card" data-search="sunrise and sunset widget for android: daylight at a glance see sunrise, sunset, day length and daylight change on your android home screen. how sunrise is defined, why it shifts, and widgets that track it offline. sunrise sunset widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/sunrise-sunset-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_sun_moon.webp" width="624" height="344" alt="Sun &amp; Moon widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Sunrise and Sunset Widget for Android: Daylight at a Glance</h3><p>See sunrise, sunset, day length and daylight change on your Android home screen. How sunrise is defined, why it shifts, and widgets that track it offline.</p></div>
+  </a>
+</article><article class="post-card" data-search="moon phase widget for android: track the moon offline track the moon from your android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon. moon phase widget android sun, moon &amp; sky" data-cluster="sun-moon-sky">
+  <a href="/glazekit-web/blog/moon-phase-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_moon_calendar.webp" width="624" height="528" alt="Moon Calendar widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Sun, moon &amp; sky · 3 min read</p>
+    <h3>Moon Phase Widget for Android: Track the Moon Offline</h3><p>Track the moon from your Android home screen: how moon phase widgets work offline, the eight phases, illumination, moonrise times and the next full moon.</p></div>
+  </a>
+</article><article class="post-card" data-search="world clock widget for android: time zones at a glance use a world clock widget on android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map. world clock widget android clocks &amp; time" data-cluster="clocks-and-time">
+  <a href="/glazekit-web/blog/world-clock-widget-android/">
+    <div class="post-art"><div class="wall-in"><img class="wimg" src="/glazekit-web/assets/img/w/k_meeting_planner.webp" width="624" height="344" alt="Meeting Planner widget from GlazeKit" loading="lazy" decoding="async"></div></div>
+    <div class="post-body"><p class="post-meta">Clocks &amp; time · 3 min read</p>
+    <h3>World Clock Widget for Android: Time Zones at a Glance</h3><p>Use a world clock widget on Android to track time zones: city clocks, a meeting planner that finds shared working hours, and a live day and night map.</p></div>
+  </a>
+</article></div></section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/glazekit-web/"><img src="/glazekit-web/assets/icon.png" alt="" width="30" height="30" loading="lazy">GlazeKit</a>
+        <p>114 glass home screen widgets for Android. One-time purchase, no ads, no account.</p>
+        <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.glazekit.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Google Play</a>
+      </div>
+      <nav aria-label="Widgets"><h2>Widgets</h2><ul><li><a href="/glazekit-web/widgets/#clock">Clock & Date</a></li><li><a href="/glazekit-web/widgets/#world">World & Sky</a></li><li><a href="/glazekit-web/widgets/#battery">Battery & Device</a></li><li><a href="/glazekit-web/widgets/#calendar">Calendar & Productivity</a></li><li><a href="/glazekit-web/widgets/#photo">Photo & Memories</a></li><li><a href="/glazekit-web/widgets/#text">Text & Notes</a></li><li><a href="/glazekit-web/widgets/#shortcuts">Shortcuts & Tools</a></li><li><a href="/glazekit-web/widgets/#fun">Fun & Games</a></li></ul></nav>
+      <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="/glazekit-web/blog/">All guides</a></li><li><a href="/glazekit-web/blog/topics/home-screen-design/">Home screen design</a></li><li><a href="/glazekit-web/blog/topics/widget-guides/">Widget guides & fixes</a></li><li><a href="/glazekit-web/blog/topics/clocks-and-time/">Clocks & time</a></li><li><a href="/glazekit-web/blog/topics/sun-moon-sky/">Sun, moon & sky</a></li><li><a href="/glazekit-web/blog/topics/everyday-widgets/">Everyday widgets</a></li></ul></nav>
+      <nav aria-label="About"><h2>About</h2><ul>
+        <li><a href="/glazekit-web/#faq">FAQ</a></li>
+        <li><a href="/glazekit-web/privacy/">Privacy Policy</a></li>
+        <li><a href="/glazekit-web/terms/">Terms &amp; Conditions</a></li>
+        <li><a href="mailto:team.mrityonjayagames@gmail.com">Support</a></li>
+        <li><a href="/glazekit-web/blog/feed.xml">RSS feed</a></li>
+      </ul></nav>
+    </div>
+    <p class="fine">© 2026 Chirag Prajapati. Made in Ahmedabad, India. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
